@@ -1,5 +1,571 @@
 [
  {
+  "id": "espnnews-50637064",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-11-29T21:04:33Z",
+  "text": "Atlanta Falcons vs. Minnesota Vikings: Game Highlights. Atlanta Falcons vs. Minnesota Vikings: Game Highlights",
+  "url": "https://www.espn.com/video/clip/_/id/50637064/game-highlights",
+  "teams": [
+   "MIN",
+   "ATL"
+  ],
+  "facts": {
+   "id": "espnnews-50637064",
+   "team": "MIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50636193",
+  "source": "ESPN",
+  "author": "DJ Bien-Aime",
+  "time": "2026-11-29T20:22:30Z",
+  "text": "Texans All-Pro DE Will Anderson ruled out after being poked in eye. Texans All-Pro defensive end Will Anderson Jr. was ruled out of Sunday's game against the Ravens after getting poked in the eye in the first quarter.",
+  "url": "https://www.espn.com/nfl/story/_/id/50636193/texans-all-pro-de-anderson-ruled-being-poked-eye",
+  "teams": [
+   "HOU"
+  ],
+  "facts": {
+   "id": "espnnews-50636193",
+   "team": "HOU",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50634772",
+  "source": "ESPN",
+  "author": "Nate Taylor",
+  "time": "2026-11-29T20:16:18Z",
+  "text": "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker. Chiefs coach Andy Reid told reporters that the team is changing kickers: Justin Tucker will kick Thursday night against the Rams instead of Harrison Butker.",
+  "url": "https://www.espn.com/nfl/story/_/id/50634772/chiefs-benching-struggling-kicker-butker-favor-tucker",
+  "teams": [
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50634772",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50634255",
+  "source": "ESPN",
+  "author": "DJ Bien-Aime",
+  "time": "2026-11-29T20:08:50Z",
+  "text": "Sources: Texans OT Blake Fisher inactive due to assault accusation in video. Texans offensive tackle Blake Fisher is inactive against the Ravens after being accused of assaulting multiple women, sources told ESPN.",
+  "url": "https://www.espn.com/nfl/story/_/id/50634255/sources-texans-fisher-inactive-assault-accusation",
+  "teams": [
+   "HOU"
+  ],
+  "facts": {
+   "id": "espnnews-50634255",
+   "team": "HOU",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50633042",
+  "source": "ESPN",
+  "author": "NFL Nation",
+  "time": "2026-11-29T20:06:23Z",
+  "text": "Week 12 NFL highlights: Best plays, moments, touchdowns, more. Check here for all of the top moments, TDs and analysis from Sunday's games.",
+  "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026",
+  "teams": [
+   "ARI",
+   "BAL",
+   "CAR",
+   "CIN",
+   "HOU",
+   "IND",
+   "JAX",
+   "LV",
+   "LAC",
+   "MIA",
+   "MIN",
+   "NO",
+   "NYG",
+   "NYJ",
+   "SF",
+   "TB",
+   "TEN",
+   "WAS",
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50633042",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-df3019da0976f",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-11-29T17:54:40.905Z",
+  "text": "Chiefs HC Andy Reid told reporters that the team is changing kickers: Justin Tucker will kick Thursday night vs. the Rams instead of Harrison Butker.",
+  "url": "https://www.espn.com/contributor/adam-schefter/df3019da0976f",
+  "teams": [
+   "KC",
+   "LA"
+  ],
+  "facts": {
+   "id": "espn-df3019da0976f",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50629780",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-11-29T17:30:11Z",
+  "text": "Todd Monken defends Browns' decision to start Deshaun Watson. Todd Monken defends Browns' decision to start Deshaun Watson ",
+  "url": "https://www.espn.com/video/clip/_/id/50629780/todd-monken-defends-browns-decision-start-deshaun-watson",
+  "teams": [
+   "CLE"
+  ],
+  "facts": {
+   "id": "espnnews-50629780",
+   "team": "CLE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50633582",
+  "source": "ESPN",
+  "author": "Ben Baby",
+  "time": "2026-11-29T17:17:08Z",
+  "text": "Bengals WR Tee Higgins inactive against Saints due to hamstring injury. Bengals wide receiver Tee Higgins is inactive for Sunday's game against the Saints because of a hamstring injury.",
+  "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
+  "teams": [
+   "CIN"
+  ],
+  "facts": {
+   "id": "espnnews-50633582",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50629839",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-11-29T17:14:49Z",
+  "text": "How Joe Burrow's mechanics have evolved. How Joe Burrow's mechanics have evolved ",
+  "url": "https://www.espn.com/video/clip/_/id/50629839/how-joe-burrow-mechanics-evolved",
+  "teams": [
+   "CIN"
+  ],
+  "facts": {
+   "id": "espnnews-50629839",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50626626",
+  "source": "ESPN",
+  "author": "Ben Baby",
+  "time": "2026-11-29T16:38:12Z",
+  "text": "Bengals activate WR Andrei Iosivas from IR after missing 8 games. Andrei Iosivas was officially activated from injured reserve Saturday, the team announced.",
+  "url": "https://www.espn.com/nfl/story/_/id/50626626/bengals-activate-wr-andrei-iosivas-ir-missing-8-games",
+  "teams": [
+   "CIN"
+  ],
+  "facts": {
+   "id": "espnnews-50626626",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-265bf84f4e15b",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-11-29T16:32:39.942Z",
+  "text": "Bengals WR Tee Higgins is inactive today vs. the Saints due to his hamstring injury.",
+  "url": "https://www.espn.com/contributor/adam-schefter/265bf84f4e15b",
+  "teams": [
+   "CIN",
+   "NO"
+  ],
+  "facts": {
+   "id": "espn-265bf84f4e15b",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50624736",
+  "source": "ESPN",
+  "author": "Ian Rapoport and Adam Schefter",
+  "time": "2026-11-29T16:28:20Z",
+  "text": "Aaron Rodgers has no suitors; sources detail QB's messy split with Steelers. Aaron Rodgers has no clear and obvious landing spots with new teams, as sources break down the quarterback's messy split with the Steelers.",
+  "url": "https://www.espn.com/nfl/story/_/id/50624736/sources-aaron-rodgers-no-suitors-steelers-split",
+  "teams": [
+   "PIT"
+  ],
+  "facts": {
+   "id": "espnnews-50624736",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50633318",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-11-29T16:24:34Z",
+  "text": "Rex Ryan questions any team that would sign Aaron Rodgers. Rex Ryan questions any team that would sign Aaron Rodgers ",
+  "url": "https://www.espn.com/video/clip/_/id/50633318/rex-ryan-questions-team-sign-aaron-rodgers",
+  "teams": [
+   "PIT"
+  ],
+  "facts": {
+   "id": "espnnews-50633318",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50618726",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-11-29T15:08:50Z",
+  "text": "Reggie Wayne's 'I scored a touchdown' story: SB XLI. Reggie Wayne's 'I scored a touchdown' story: SB XLI",
+  "url": "https://www.espn.com/video/clip/_/id/50618726/sb-xli",
+  "teams": [
+   "IND"
+  ],
+  "facts": {
+   "id": "espnnews-50618726",
+   "team": "IND",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50616453",
+  "source": "ESPN",
+  "author": "Mike Reiss",
+  "time": "2026-11-29T14:04:37Z",
+  "text": "Patriots OC Josh McDaniels has done it before: Can he guide QB Tommy DeVito now?. Turning to a backup quarterback is nothing new for the Patriots offensive coordinator, who did it successfully in 2008 and 2016.",
+  "url": "https://www.espn.com/nfl/story/_/id/50616453/patriots-josh-mcdaniels-tommy-devito-starting-chargers",
+  "teams": [
+   "NE"
+  ],
+  "facts": {
+   "id": "espnnews-50616453",
+   "team": "NE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50624170",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-11-29T13:57:49Z",
+  "text": "Sources: Commanders eye Week 14 game vs. Texans for Brandon Aiyuk debut. The Commanders are targeting their Dec. 13 game against the Texans for Brandon Aiyuk's return, sources told ESPN.",
+  "url": "https://www.espn.com/nfl/story/_/id/50624170/sources-commanders-eye-week-14-brandon-aiyuk-debut",
+  "teams": [
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50624170",
+   "team": "WAS",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50631132",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-11-29T13:42:01Z",
+  "text": "NFL expected to review catch rules again after recent controversial calls. The NFL is expected to hold more discussions this offseason about what constitutes a catch after recent plays involving Rashee Rice and Parker Washington.",
+  "url": "https://www.espn.com/nfl/story/_/id/50631132/nfl-expected-review-catch-rules-controversial-plays",
+  "teams": [
+   "JAX",
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50631132",
+   "team": "JAX",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-2ddfd6c43dec7",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-11-29T13:31:54.286Z",
+  "text": "The Commanders are targeting their Dec. 13 game against the Texans for Brandon Aiyuk's return, though Washington is not ruling out the unlikely possibility that the receiver could play next week against the Titans, league sources told ESPN.",
+  "url": "https://www.espn.com/contributor/adam-schefter/2ddfd6c43dec7",
+  "teams": [
+   "WAS",
+   "TEN",
+   "HOU"
+  ],
+  "facts": {
+   "id": "espn-2ddfd6c43dec7",
+   "team": "WAS",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50625118",
+  "source": "ESPN",
+  "author": "Mike Reiss",
+  "time": "2026-11-29T12:03:34Z",
+  "text": "Patriots star WR A.J. Brown placed on IR in latest setback. The New England Patriots placed WR A.J. Brown on injured reserve Saturday, meaning he will miss at least the next four games.",
+  "url": "https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback",
+  "teams": [
+   "NE"
+  ],
+  "facts": {
+   "id": "espnnews-50625118",
+   "team": "NE",
+   "player": null,
+   "position": null,
+   "status": "injured reserve",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50119009",
+  "source": "ESPN",
+  "author": "ESPN staff",
+  "time": "2026-11-29T11:45:29Z",
+  "text": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage. The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
+  "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings",
+  "teams": [
+   "ARI",
+   "ATL",
+   "BAL",
+   "BUF",
+   "CAR",
+   "CHI",
+   "CIN",
+   "CLE",
+   "DAL",
+   "DEN",
+   "DET",
+   "GB",
+   "HOU",
+   "IND",
+   "JAX",
+   "KC",
+   "LV",
+   "LAC",
+   "LA",
+   "MIA",
+   "MIN",
+   "NE",
+   "NO",
+   "NYG",
+   "NYJ",
+   "PHI",
+   "PIT",
+   "SF",
+   "SEA",
+   "TB",
+   "TEN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50119009",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50453172",
+  "source": "ESPN",
+  "author": "Pamela Maldonado",
+  "time": "2026-11-29T11:25:53Z",
+  "text": "Betting Raiders-Browns: Tips, analysis and top prop plays. Odds, analysis and recommended plays to help you bet the Raiders-Browns matchup on Sunday night.",
+  "url": "https://www.espn.com/espn/betting/story/_/id/50453172/nfl-week-12-odds-raiders-browns-betting-preview-props",
+  "teams": [
+   "LV",
+   "CLE"
+  ],
+  "facts": {
+   "id": "espnnews-50453172",
+   "team": "LV",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50613461",
+  "source": "ESPN",
+  "author": "Rich Cimini",
+  "time": "2026-11-29T11:00:06Z",
+  "text": "David Bailey on cusp on breaking Hugh Douglas' Jets rookie sack record. Douglas, a self-described fan of pass rushing, said he follows Bailey closely and admires his game.",
+  "url": "https://www.espn.com/nfl/story/_/id/50613461/jets-hugh-douglas-record-rookie-david-bailey",
+  "teams": [
+   "NYJ"
+  ],
+  "facts": {
+   "id": "espnnews-50613461",
+   "team": "NYJ",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50573763",
+  "source": "ESPN",
+  "author": "Sarah Barshop",
+  "time": "2026-11-29T11:00:01Z",
+  "text": "Ranking the top 10 individual offensive performances (non-QB) in Super Bowl history. We listed 10 non-QBs who changed the momentum of the game on offense. Spoiler alert: Jerry Rice makes several appearances on the list.",
+  "url": "https://www.espn.com/nfl/story/_/id/50573763/top-10-super-bowl-individual-offensive-performances-non-qb",
+  "teams": [
+   "SF",
+   "WAS",
+   "LV",
+   "DEN",
+   "NE",
+   "PIT",
+   "GB"
+  ],
+  "facts": {
+   "id": "espnnews-50573763",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-c56a490a875ad",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-11-28T21:04:23.48Z",
+  "text": "Patriots are placing WR AJ Brown on injured reserve, sidelining him a minimum of four weeks.",
+  "url": "https://www.espn.com/contributor/adam-schefter/c56a490a875ad",
+  "teams": [
+   "NE"
+  ],
+  "facts": {
+   "id": "espn-c56a490a875ad",
+   "team": "NE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50623254",
   "source": "ESPN",
   "author": "Mike Kaye",
@@ -5932,530 +6498,6 @@
   "facts": {
    "id": "espnnews-50043976",
    "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50564475",
-  "source": "ESPN",
-  "author": "Brooke Pryor",
-  "time": "2026-11-22T20:30:06Z",
-  "text": "Steelers WR DK Metcalf ejected from game against Eagles. Steelers wide receiver DK Metcalf was ejected in the third quarter of Sunday's game against the Eagles for unsportsmanlike conduct.",
-  "url": "https://www.espn.com/nfl/story/_/id/50564475/steelers-wr-dk-metcalf-ejected-game-eagles",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50564475",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-bd6e35ebedb14",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-22T20:10:46.827Z",
-  "text": "Steelers WR DK Metcalf has been ejected for unsportsmanlike conduct.",
-  "url": "https://www.espn.com/contributor/adam-schefter/bd6e35ebedb14",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espn-bd6e35ebedb14",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50562956",
-  "source": "ESPN",
-  "author": "NFL Nation",
-  "time": "2026-11-22T19:45:20Z",
-  "text": "Week 11 NFL highlights: Best plays, moments, touchdowns, more. Check here for all of the top moments, TDs and analysis from games at the Cowboys, Chiefs, Eagles, Panthers and more.",
-  "url": "https://www.espn.com/nfl/story/_/id/50562956/week-11-highlights-sunday-best-plays-touchdowns-2026",
-  "teams": [
-   "ARI",
-   "BAL",
-   "BUF",
-   "CAR",
-   "CHI",
-   "CIN",
-   "DEN",
-   "DET",
-   "HOU",
-   "IND",
-   "JAX",
-   "KC",
-   "LV",
-   "LAC",
-   "MIA",
-   "MIN",
-   "NO",
-   "NYG",
-   "NYJ",
-   "PHI",
-   "PIT",
-   "SF",
-   "TB",
-   "TEN",
-   "WAS",
-   "DAL"
-  ],
-  "facts": {
-   "id": "espnnews-50562956",
-   "team": "ARI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50563590",
-  "source": "ESPN",
-  "author": "Nate Taylor",
-  "time": "2026-11-22T19:43:45Z",
-  "text": "Travis Kelce passes Rob Gronkowski on TDs by TE list, alone in third all time. Travis Kelce has passed Rob Gronkowski for third place for the most total touchdowns, including playoffs, by a tight end in league history.",
-  "url": "https://www.espn.com/nfl/story/_/id/50563590/kelce-passes-gronkowski-most-tds-te-including-playoffs",
-  "teams": [
-   "KC"
-  ],
-  "facts": {
-   "id": "espnnews-50563590",
-   "team": "KC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50561778",
-  "source": "ESPN",
-  "author": "Jeff Legwold",
-  "time": "2026-11-22T19:39:58Z",
-  "text": "Tom Jackson, Broncos star LB and Hall of Fame broadcaster at ESPN, dies at 75. Tom Jackson, a foundational player on the Broncos \"Orange Crush\" defense and a fixture at ESPN as a Hall of Fame broadcaster, has died. He was 75.",
-  "url": "https://www.espn.com/nfl/story/_/id/50561778/tom-jackson-broncos-star-espn-legend-dies-75",
-  "teams": [
-   "DEN"
-  ],
-  "facts": {
-   "id": "espnnews-50561778",
-   "team": "DEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50563922",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-22T19:32:31Z",
-  "text": "Why Tom Jackson was such a special person. Why Tom Jackson was such a special person",
-  "url": "https://www.espn.com/video/clip/_/id/50563922/why-tom-jackson-was-such-special-person",
-  "teams": [
-   "DEN"
-  ],
-  "facts": {
-   "id": "espnnews-50563922",
-   "team": "DEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-49881131",
-  "source": "ESPN",
-  "author": "Mel Kiper Jr. and Jordan Reid",
-  "time": "2026-11-22T18:16:58Z",
-  "text": "2027 NFL draft questions, latest intel, risers, CFB standouts. Leonard Moore, Ashton Hampton and Ellis Robinson IV all in the top 10? And Jeremiah Smith and Charlie Becker both in the top five? Here's our draft spin off CFB Week 12.",
-  "url": "https://www.espn.com/nfl/draft2027/story/_/id/49881131/2027-nfl-draft-risers-questions-college-football-prospects",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-49881131",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50547526",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-22T18:06:26Z",
-  "text": "I Scored a Touchdown: Emmitt Smith Super Bowl XXVIII. I Scored a Touchdown: Emmitt Smith Super Bowl XXVIII",
-  "url": "https://www.espn.com/video/clip/_/id/50547526/emmitt-smith-super-bowl-xxviii",
-  "teams": [
-   "DAL"
-  ],
-  "facts": {
-   "id": "espnnews-50547526",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50559070",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-22T16:46:00Z",
-  "text": "'Receiving Trust': Behind Lawrence and Washington's elite partnership. 'Receiving Trust': Behind Lawrence and Washington's elite partnership",
-  "url": "https://www.espn.com/video/clip/_/id/50559070/lawrence-washington-elite-partnership",
-  "teams": [
-   "JAX"
-  ],
-  "facts": {
-   "id": "espnnews-50559070",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50550285",
-  "source": "ESPN",
-  "author": "Ian Rapoport",
-  "time": "2026-11-22T16:35:18Z",
-  "text": "Sources: Bucs' Baker Mayfield has plantar fasciitis, determined to keep playing. Baker Mayfield is dealing with a painful case of plantar fasciitis, sources told NFL Network, an injury that the Bucs QB is determined to play through.",
-  "url": "https://www.espn.com/nfl/story/_/id/50550285/sources-buccaneers-qb-baker-mayfield-plantar-fasciitis",
-  "teams": [
-   "TB"
-  ],
-  "facts": {
-   "id": "espnnews-50550285",
-   "team": "TB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50562283",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-22T16:22:29Z",
-  "text": "Randy Moss honors the late Tom Jackson with emotional tribute. Randy Moss honors the late Tom Jackson with emotional tribute",
-  "url": "https://www.espn.com/video/clip/_/id/50562283/randy-moss-honors-late-tom-jackson-emotional-tribute",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50562283",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50551004",
-  "source": "ESPN",
-  "author": "Ian Rapoport",
-  "time": "2026-11-22T16:20:24Z",
-  "text": "Sources: Colts shut down Alec Pierce for season, plan for WR's return in 2027. The Colts are shutting down Alec Pierce for the rest of the season and are planning for the WR to return fully healthy in 2027, sources told NFL Network.",
-  "url": "https://www.espn.com/nfl/story/_/id/50551004/sources-colts-shutting-alec-pierce-rest-season",
-  "teams": [
-   "IND"
-  ],
-  "facts": {
-   "id": "espnnews-50551004",
-   "team": "IND",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50557919",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-22T16:12:17Z",
-  "text": "Kirk Cousins on pace to make history as 1st QB to play 18 regular-season games. Vikings quarterback Kirk Cousins is poised to become the first quarterback in the modern era to play 18 regular-season games.",
-  "url": "https://www.espn.com/nfl/story/_/id/50557919/vikings-qb-kirk-cousins-pace-make-nfl-history",
-  "teams": [
-   "MIN"
-  ],
-  "facts": {
-   "id": "espnnews-50557919",
-   "team": "MIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50558496",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-22T16:03:48Z",
-  "text": "Police investigating whether Titans DE Harrell assaulted driver before crash. Police are investigating whether Titans DE Jaylen Harrell assaulted a rideshare driver before a serious car crash that left him hospitalized.",
-  "url": "https://www.espn.com/nfl/story/_/id/50558496/police-probing-whether-titans-de-harrell-assaulted-driver",
-  "teams": [
-   "TEN"
-  ],
-  "facts": {
-   "id": "espnnews-50558496",
-   "team": "TEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50562182",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-22T15:32:34Z",
-  "text": "Chris Berman pays emotional tribute to 'best friend' Tom Jackson. Chris Berman pays emotional tribute to 'best friend' Tom Jackson",
-  "url": "https://www.espn.com/video/clip/_/id/50562182/chris-berman-pays-emotional-tribute-best-friend-tom-jackson",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50562182",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50557657",
-  "source": "ESPN",
-  "author": "Adam Schefter and Ian Rapoport",
-  "time": "2026-11-22T15:07:28Z",
-  "text": "Sources: Ex-Colts QB Daniel Jones likely to wait before signing with new team. If Daniel Jones clear waivers and becomes a free agent, the QB is unlikely to sign immediately, preferring to wait for the right opportunity, sources said.",
-  "url": "https://www.espn.com/nfl/story/_/id/50557657/sources-daniel-jones-likely-wait-joining-new-team",
-  "teams": [
-   "IND"
-  ],
-  "facts": {
-   "id": "espnnews-50557657",
-   "team": "IND",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50544188",
-  "source": "ESPN",
-  "author": "Mike Reiss",
-  "time": "2026-11-22T11:59:26Z",
-  "text": "How Patriots' top 10 earners have fared: A.J. Brown, Christian Gonzalez, more. The Patriots' 5-5 record reflects what happens when a team's highest-paid players don't perform well. Let's look closer at the top 10 earners in New England.",
-  "url": "https://www.espn.com/nfl/story/_/id/50544188/new-england-patriots-highest-paid-players-2026",
-  "teams": [
-   "NE"
-  ],
-  "facts": {
-   "id": "espnnews-50544188",
-   "team": "NE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50511549",
-  "source": "ESPN",
-  "author": "Pamela Maldonado",
-  "time": "2026-11-22T11:32:20Z",
-  "text": "Best bets for Vikings-49ers: Tips, analysis and our top prop plays. Odds, analysis and recommended plays to help you bet Sunday night's Vikings-49ers game.",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50511549/nfl-week-11-odds-vikings-49ers-betting-preview-props",
-  "teams": [
-   "MIN",
-   "SF"
-  ],
-  "facts": {
-   "id": "espnnews-50511549",
-   "team": "MIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50543176",
-  "source": "ESPN",
-  "author": "Rich Cimini",
-  "time": "2026-11-22T11:00:01Z",
-  "text": "Why the Jets' next two games have major implications on the 2027 draft. At two wins, New York will play two of the three remaining one-win teams in Weeks 11 and 12.",
-  "url": "https://www.espn.com/nfl/story/_/id/50543176/jets-face-chargers-dolphins-impact-2027-draft",
-  "teams": [
-   "NYJ"
-  ],
-  "facts": {
-   "id": "espnnews-50543176",
-   "team": "NYJ",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50558032",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-22T06:46:57Z",
-  "text": "Dolphins' defensive line hit hard by season-ending injuries. Marcel Louis-Jacques explains how three season-ending injuries put pressure on Kenneth Grant ahead of the Bills matchup.",
-  "url": "https://www.espn.com/video/clip/_/id/50558032/dolphins-defensive-line-hit-hard-season-ending-injuries",
-  "teams": [
-   "MIA"
-  ],
-  "facts": {
-   "id": "espnnews-50558032",
-   "team": "MIA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50556613",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-22T02:19:36Z",
-  "text": "Sources: Rams' Puka Nacua out 4-5 months after knee surgery, will miss playoffs. Puka Nacua's recovery time from MCL surgery is considered to be four to five months, sources told ESPN, meaning he will miss the playoffs.",
-  "url": "https://www.espn.com/nfl/story/_/id/50556613/sources-rams-puka-nacua-4-5-months-knee-surgery",
-  "teams": [
-   "LA"
-  ],
-  "facts": {
-   "id": "espnnews-50556613",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-c0c78413ce367",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-22T01:16:32.399Z",
-  "text": "Puka Nacua\u2019s recovery time from his MCL surgery is considered to be four to five months, sources told ESPN, meaning the Rams star wide receiver will miss the rest of this season, including the playoffs.",
-  "url": "https://www.espn.com/contributor/adam-schefter/c0c78413ce367",
-  "teams": [
-   "LA"
-  ],
-  "facts": {
-   "id": "espn-c0c78413ce367",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50553035",
-  "source": "ESPN",
-  "author": "Josh Weinfuss",
-  "time": "2026-11-21T21:41:11Z",
-  "text": "Cardinals rule out rookie Carson Beck, turn to 40-year-old Josh Johnson vs. Chiefs. Cardinals rookie quarterback Carson Beck has been downgraded to out, paving the way for 40-year-old Josh Johnson to start against the Chiefs.",
-  "url": "https://www.espn.com/nfl/story/_/id/50553035/cardinals-downgrade-qb-carson-beck-josh-johnson-set-start",
-  "teams": [
-   "ARI"
-  ],
-  "facts": {
-   "id": "espnnews-50553035",
-   "team": "ARI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50552701",
-  "source": "ESPN",
-  "author": "Brooke Pryor",
-  "time": "2026-11-21T20:54:35Z",
-  "text": "Steelers activate WR Roman Wilson off IR for Eagles game. The Steelers have activated wide receiver Roman Wilson from injured reserve ahead of Sunday's game against the Eagles.",
-  "url": "https://www.espn.com/nfl/story/_/id/50552701/sources-steelers-activate-wr-roman-wilson-ir-eagles-game",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50552701",
-   "team": "PIT",
    "player": null,
    "position": null,
    "status": "other",
