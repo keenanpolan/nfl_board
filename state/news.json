@@ -1,5 +1,1160 @@
 [
  {
+  "id": "espnnews-50646292",
+  "source": "ESPN",
+  "author": "Mike Clay",
+  "time": "2026-12-03T15:25:17Z",
+  "text": "Fantasy playbook: Week 13's lineup locks and projected scores for each game. An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50646292",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50675017",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T14:50:17Z",
+  "text": "Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game. Giants linebacker Kayvon Thibodeaux says Kyle Juszczyk didn't follow the code by going public with what happened at the end of the Seahawks-49ers game.",
+  "url": "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk",
+  "teams": [
+   "NYG",
+   "SF"
+  ],
+  "facts": {
+   "id": "espnnews-50675017",
+   "team": "NYG",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50675075",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T14:21:41Z",
+  "text": "What does J.J. McCarthy need to do to upset the 49ers?. What does J.J. McCarthy need to do to upset the 49ers?",
+  "url": "https://www.espn.com/video/clip/_/id/50675075/what-does-jj-mccarthy-need-do-upset-49ers",
+  "teams": [
+   "NYG",
+   "SF"
+  ],
+  "facts": {
+   "id": "espnnews-50675075",
+   "team": "NYG",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50674918",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T13:54:08Z",
+  "text": "Why Will Compton isn\u2019t sleeping on the Rams ahead of Chiefs showdown. Why Will Compton isn\u2019t sleeping on the Rams ahead of Chiefs showdown",
+  "url": "https://www.espn.com/video/clip/_/id/50674918/why-compton-isnt-sleeping-rams-ahead-chiefs-showdown",
+  "teams": [
+   "KC",
+   "LA"
+  ],
+  "facts": {
+   "id": "espnnews-50674918",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50665589",
+  "source": "ESPN",
+  "author": "Sarah Barshop",
+  "time": "2026-12-03T13:44:34Z",
+  "text": "How shadowboxing is taking over NFL locker rooms: 'It's Rock, Paper, Scissors on steroids.'. The two-player game tests reaction time, anticipation and misdirection and has created deeper bonds within teams.",
+  "url": "https://www.espn.com/nfl/story/_/id/50665589/shadowboxing-nfl-locker-rooms-rams-seahawks-browns",
+  "teams": [
+   "LA",
+   "CIN",
+   "SEA",
+   "WAS",
+   "CLE",
+   "ATL"
+  ],
+  "facts": {
+   "id": "espnnews-50665589",
+   "team": "LA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50666412",
+  "source": "ESPN",
+  "author": "Nate Taylor",
+  "time": "2026-12-03T13:38:05Z",
+  "text": "Inside the Kansas City Chiefs' 2022 draft class that built a dynasty. Thursday's game against the Rams marks the first time KC will face a member of its historic 2022 draft class.",
+  "url": "https://www.espn.com/nfl/story/_/id/50666412/chiefs-dynasty-2022-nfl-draft-class-mcduffie-karlaftis",
+  "teams": [
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50666412",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50664405",
+  "source": "ESPN",
+  "author": "Matt Bowen, Jeff Legwold, Jordan Reid and Ben Solak",
+  "time": "2026-12-03T12:41:05Z",
+  "text": "Ranking top 2026 NFL rookies: Arvell Reese, Fernando Mendoza, others in top 10. How does Fernando Mendoza stack up among rookies after his third start? Does Arvell Reese have the edge over David Bailey on defense? Here's our top-10 rookie list.",
+  "url": "https://www.espn.com/nfl/story/_/id/50664405/2026-rookies-ranking-top-10-reese-bailey-styles-mendoza",
+  "teams": [
+   "NYG",
+   "WAS",
+   "CLE",
+   "TB",
+   "MIA",
+   "KC",
+   "NYJ",
+   "LV",
+   "TEN",
+   "DEN",
+   "MIN",
+   "CHI"
+  ],
+  "facts": {
+   "id": "espnnews-50664405",
+   "team": "NYG",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50665918",
+  "source": "ESPN",
+  "author": "Nate Taylor",
+  "time": "2026-12-03T11:47:17Z",
+  "text": "Chiefs RB Kenneth Walker to return against Rams after missing past three games. Chiefs running back Kenneth Walker doesn't have an injury status for Thursday night's game against the Rams and is set to return after missing the past 3 games.",
+  "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
+  "teams": [
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50665918",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50669294",
+  "source": "ESPN",
+  "author": "Matt Bowen",
+  "time": "2026-12-03T11:40:04Z",
+  "text": "Eight trending players to stash ahead of the fantasy football playoffs. Late each season, a player or two on the wire prove to be league winners. These options could fit the bill.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50669294/fantasy-football-pickups-upside-playoffs",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50669294",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50656499",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-03T11:38:50Z",
+  "text": "Nine ways to improve your fantasy football championship chances. Nine nuggets of fantasy wisdom to heed as you prepare to win a championship this season.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50656499/fantasy-football-playoffs-strategy-tips-pickups",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50656499",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50664398",
+  "source": "ESPN",
+  "author": "Bill Barnwell",
+  "time": "2026-12-03T11:20:03Z",
+  "text": "Ranking the best NFL free agent signings from the 2026 offseason through Week 12. Now that we're through 12 weeks of play, who were the best free agent signings from the 2026 NFL offseason? What about the worst? We stacked 165 deals.",
+  "url": "https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12",
+  "teams": [
+   "KC",
+   "CIN",
+   "LV",
+   "TB",
+   "PIT",
+   "CHI",
+   "NYG",
+   "DET",
+   "TEN",
+   "NYJ",
+   "PHI",
+   "NO",
+   "IND",
+   "LAC",
+   "NE",
+   "ARI",
+   "ATL",
+   "BAL",
+   "BUF",
+   "CAR",
+   "CLE",
+   "DAL",
+   "DEN",
+   "GB",
+   "HOU",
+   "JAX",
+   "LA",
+   "MIA",
+   "MIN",
+   "SF",
+   "SEA",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50664398",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50655637",
+  "source": "ESPN",
+  "author": "Turron Davenport",
+  "time": "2026-12-03T11:00:02Z",
+  "text": "Titans no-huddle offense seems to be working for Tennessee. After a rocky start to the season, the Tennessee Titans offense has hit a groove over the last six games.",
+  "url": "https://www.espn.com/nfl/story/_/id/50655637/titans-no-huddle-offense-week-13",
+  "teams": [
+   "TEN"
+  ],
+  "facts": {
+   "id": "espnnews-50655637",
+   "team": "TEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50668676",
+  "source": "ESPN",
+  "author": "Kevin Seifert",
+  "time": "2026-12-03T11:00:01Z",
+  "text": "The nuance behind Vikings rookie Caleb Banks' tough season. There's more than meets the eye when a rookie is finding his way in a Brian Flores defense.",
+  "url": "https://www.espn.com/nfl/story/_/id/50668676/minnesota-vikings-rookie-caleb-banks-brian-flores",
+  "teams": [
+   "MIN"
+  ],
+  "facts": {
+   "id": "espnnews-50668676",
+   "team": "MIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50667780",
+  "source": "ESPN",
+  "author": "Jordan Raanan",
+  "time": "2026-12-03T05:57:40Z",
+  "text": "Pass rusher Von Miller staying in NFC East after Giants claim him off waivers. Pass rusher Von Miller was claimed off waivers by the Giants on Wednesday, a day after he was waived by the Cowboys.",
+  "url": "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers",
+  "teams": [
+   "NYG",
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50667780",
+   "team": "NYG",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50668032",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T04:55:07Z",
+  "text": "Sean Payton remembers defensive line coach Jamar Cain. Sean Payton remembers defensive line coach Jamar Cain",
+  "url": "https://www.espn.com/video/clip/_/id/50668032/sean-payton-remembers-defensive-line-coach-jamar-cain",
+  "teams": [
+   "DEN"
+  ],
+  "facts": {
+   "id": "espnnews-50668032",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50669454",
+  "source": "ESPN",
+  "author": "Jeff Legwold",
+  "time": "2026-12-03T04:50:28Z",
+  "text": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain. Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
+  "url": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain",
+  "teams": [
+   "DEN"
+  ],
+  "facts": {
+   "id": "espnnews-50669454",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50670317",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T02:27:46Z",
+  "text": "Chargers QB Justin Herbert returns to practice on limited basis. Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
+  "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis",
+  "teams": [
+   "LAC"
+  ],
+  "facts": {
+   "id": "espnnews-50670317",
+   "team": "LAC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50667513",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T02:01:16Z",
+  "text": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview. Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
+  "url": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date",
+  "teams": [
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50667513",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50666703",
+  "source": "ESPN",
+  "author": "Michael Rothstein and William Weinbaum",
+  "time": "2026-12-03T01:49:49Z",
+  "text": "FBI investigating alleged scam that snared former NFL players. Athletes, others lost fortunes to alleged mastermind, who was found dead in a swimming pool",
+  "url": "https://www.espn.com/nfl/story/_/id/50666703/fbi-investigation-fraud-former-nfl-players",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50666703",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50068479",
+  "source": "ESPN",
+  "author": "Jordan Reid",
+  "time": "2026-12-03T01:24:52Z",
+  "text": "2027 NFL draft rankings: Jordan Reid's top 50 prospects, scouting reports. With the regular season over, Jordan Reid added 25 more prospect reports to his top-50 list. How does the class look less than six months out?",
+  "url": "https://www.espn.com/nfl/draft2027/story/_/id/50068479/2027-nfl-draft-rankings-jordan-reid-top-prospects-players-positions",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50068479",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50666481",
+  "source": "ESPN",
+  "author": "Jeff Legwold",
+  "time": "2026-12-03T00:23:02Z",
+  "text": "Broncos waive RB J.K. Dobbins a week after suspending him. The Broncos waived running back J.K. Dobbins following his suspension last week for \"conduct detrimental.\" He is now subject to waivers.",
+  "url": "https://www.espn.com/nfl/story/_/id/50666481/broncos-rb-jk-dobbins-process-parting-ways",
+  "teams": [
+   "DEN"
+  ],
+  "facts": {
+   "id": "espnnews-50666481",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50668765",
+  "source": "ESPN",
+  "author": "Katherine Terrell",
+  "time": "2026-12-03T00:04:49Z",
+  "text": "Saints don't plan to put Tyler Shough on IR due to shoulder injury. Kellen Moore said the Saints won't put QB Tyler Shough on injured reserve as he recovers from a shoulder injury.",
+  "url": "https://www.espn.com/nfl/story/_/id/50668765/saints-plan-put-tyler-shough-shoulder-ir",
+  "teams": [
+   "NO"
+  ],
+  "facts": {
+   "id": "espnnews-50668765",
+   "team": "NO",
+   "player": null,
+   "position": null,
+   "status": "injured reserve",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50668757",
+  "source": "ESPN",
+  "author": "Brooke Pryor",
+  "time": "2026-12-02T23:56:09Z",
+  "text": "Steelers extending stadium lease through 2045. The Steelers' current lease at Acrisure Stadium expires in 2031. The team would spend $305 million on the renovation while the state would cover $150 million.",
+  "url": "https://www.espn.com/nfl/story/_/id/50668757/steelers-extending-stadium-lease-2045-455m-renovation",
+  "teams": [
+   "PIT"
+  ],
+  "facts": {
+   "id": "espnnews-50668757",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50667988",
+  "source": "ESPN",
+  "author": "Eric Woodyard",
+  "time": "2026-12-02T23:53:15Z",
+  "text": "Lions RB Jahmyr Gibbs making case to become NFL's first non-QB MVP since 2012. Gibbs leads the NFL in rushing, scrimmage yards and touchdowns. He is making his case to be the first RB since 2012 to win MVP.",
+  "url": "https://www.espn.com/nfl/story/_/id/50667988/lions-rb-jahmyr-gibbs-nfl-mvp-case",
+  "teams": [
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50667988",
+   "team": "DET",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50667468",
+  "source": "ESPN",
+  "author": "John Keim",
+  "time": "2026-12-02T23:43:13Z",
+  "text": "Brandon Aiyuk won't say if he paid $1.1M for No. 11 jersey with Commanders. Brandon Aiyuk said he and Luke McCaffrey \"worked out a great deal\" so he could wear No. 11 with the Commanders, but didn't confirm or deny paying $1.1 million for it.",
+  "url": "https://www.espn.com/nfl/story/_/id/50667468/commanders-brandon-aiyuk-say-paid-11m-no-11",
+  "teams": [
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50667468",
+   "team": "WAS",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50668089",
+  "source": "ESPN",
+  "author": "Ben Baby",
+  "time": "2026-12-02T22:58:02Z",
+  "text": "Bengals' Joe Burrow tapes up ankle, limited in practice. Joe Burrow's left ankle was noticeably covered in black tape as he was a limited participant at Wednesday's practice, but the Bengals QB said he \"felt great.\"",
+  "url": "https://www.espn.com/nfl/story/_/id/50668089/bengals-joe-burrow-tapes-ankle-limited-practice",
+  "teams": [
+   "CIN"
+  ],
+  "facts": {
+   "id": "espnnews-50668089",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50667708",
+  "source": "ESPN",
+  "author": "Marc Raimondi",
+  "time": "2026-12-02T22:32:23Z",
+  "text": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones. Kevin Stefanski said Michael Penix Jr. will remain Atlanta's QB1, and for now, newly signed Daniel Jones will not see many practice reps.",
+  "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
+  "teams": [
+   "ATL"
+  ],
+  "facts": {
+   "id": "espnnews-50667708",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50667512",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-02T21:57:57Z",
+  "text": "Texans star DE Will Anderson Jr. to play vs. Steelers after serious eye injury. Houston's Will Anderson will play on Sunday night against Pittsburgh after recovering from an eye injury that caused double vision.",
+  "url": "https://www.espn.com/nfl/story/_/id/50667512/texans-anderson-jr-back-vs-steelers-eye-injury",
+  "teams": [
+   "HOU"
+  ],
+  "facts": {
+   "id": "espnnews-50667512",
+   "team": "HOU",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50666108",
+  "source": "ESPN",
+  "author": "Mike Kaye",
+  "time": "2026-12-02T21:48:30Z",
+  "text": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks. The Panthers placed WR Xavier Legette on injured reserve Wednesday and activated RB Jonathon Brooks ahead of Sunday's matchup against the Vikings.",
+  "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
+  "teams": [
+   "CAR"
+  ],
+  "facts": {
+   "id": "espnnews-50666108",
+   "team": "CAR",
+   "player": null,
+   "position": null,
+   "status": "injured reserve",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-a0299ef71a0e3",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-02T21:03:47.466Z",
+  "text": "Buccaneers placed running back\u00a0Kenny Gainwell\u00a0on Injured Reserve due to a shoulder injury, sidelining him for a minimum of four weeks.",
+  "url": "https://www.espn.com/contributor/adam-schefter/a0299ef71a0e3",
+  "teams": [
+   "TB"
+  ],
+  "facts": {
+   "id": "espn-a0299ef71a0e3",
+   "team": "TB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50666537",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-02T20:35:49Z",
+  "text": "Sam Ngata, son of late Haloti Ngata, signs with dad's Ducks. Sam Ngata followed the path of his late father, Haloti Ngata, by signing with Oregon days after his dad's death. \"I'd like to thank the man that raised me,\" Sam said.",
+  "url": "https://www.espn.com/college-football/story/_/id/50666537/sam-ngata-son-late-haloti-ngata-signs-dad-ducks",
+  "teams": [
+   "BAL"
+  ],
+  "facts": {
+   "id": "espnnews-50666537",
+   "team": "BAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50666777",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-02T20:26:33Z",
+  "text": "Rams host Chiefs on Thursday night for the first time since their epic 54-51 showdown in 2018. \u2014 When the Kansas City Chiefs last visited the Los Angeles Rams eight years ago, two rising NFL contenders put on a spectacular show featuring 1,001 total yards, 14 touchdowns and a whirlwind of drama that ended in ",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873096",
+  "teams": [
+   "LA",
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50666777",
+   "team": "LA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50666551",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-02T20:24:04Z",
+  "text": "Are the Chiefs as good as their record suggests?. Are the Chiefs as good as their record suggests?",
+  "url": "https://www.espn.com/video/clip/_/id/50666551/are-chiefs-good-their-record-suggests",
+  "teams": [
+   "KC",
+   "LA"
+  ],
+  "facts": {
+   "id": "espnnews-50666551",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50666674",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-02T20:21:14Z",
+  "text": "'The Pat McAfee Show' reacts to Broncos parting ways with Dobbins. 'The Pat McAfee Show' reacts to Broncos parting ways with Dobbins",
+  "url": "https://www.espn.com/video/clip/_/id/50666674/the-pat-mcafee-show-reacts-broncos-parting-ways-dobbins",
+  "teams": [
+   "DEN"
+  ],
+  "facts": {
+   "id": "espnnews-50666674",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50666540",
+  "source": "ESPN",
+  "author": "Josh Weinfuss",
+  "time": "2026-12-02T20:07:56Z",
+  "text": "Cardinals proceeding as if QB Kedon Slovis will start vs. Eagles. The Cardinals are proceeding this week as if they'll start QB Kedon Slovis on Sunday against the Eagles, coach Mike LaFleur said Wednesday.",
+  "url": "https://www.espn.com/nfl/story/_/id/50666540/cardinals-proceeding-kedon-slovis-start-vs-eagles",
+  "teams": [
+   "ARI"
+  ],
+  "facts": {
+   "id": "espnnews-50666540",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "will start",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50664841",
+  "source": "ESPN",
+  "author": "Mackenzie Kraemer",
+  "time": "2026-12-02T19:58:42Z",
+  "text": "NFL survivor power rankings: Why this is the week to use the Broncos or Bills. ESPN NFL survivor pool strategy, predictions and ranking the top seven options for Week 13.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50664841/nfl-survivor-week-13-survivor-pool-strategy-advice-picks",
+  "teams": [
+   "DEN",
+   "BUF",
+   "DET",
+   "TB",
+   "CIN",
+   "WAS",
+   "GB"
+  ],
+  "facts": {
+   "id": "espnnews-50664841",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50665959",
+  "source": "ESPN",
+  "author": "John Keim",
+  "time": "2026-12-02T19:45:19Z",
+  "text": "Commanders WR Antonio Williams (knee) could return this season. Commanders receiver Antonio Williams might return this season after undergoing surgery on his right knee, coach Dan Quinn said.",
+  "url": "https://www.espn.com/nfl/story/_/id/50665959/commanders-wr-antonio-williams-knee-return-season",
+  "teams": [
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50665959",
+   "team": "WAS",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-3187456da56cd",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-02T19:40:03.695Z",
+  "text": "Broncos and RB J.K. Dobbins are in the process of parting ways, sources tell @JFowlerESPN and me. Broncos are poised to get back RB RJ Harvey as early as this week, and Dobbins has wanted a fresh start elsewhere. Dobbins now is expected to go on waivers.",
+  "url": "https://www.espn.com/contributor/adam-schefter/3187456da56cd",
+  "teams": [
+   "DEN"
+  ],
+  "facts": {
+   "id": "espn-3187456da56cd",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50665830",
+  "source": "ESPN",
+  "author": "Tim McManus",
+  "time": "2026-12-02T19:36:03Z",
+  "text": "Sources: Eagles TE Dallas Goedert out vs. Cardinals with shoulder injury. Eagles tight end Dallas Goedert will miss Sunday's game against the Cardinals because of a right shoulder injury, sources told NFL Network's Ian Rapoport.",
+  "url": "https://www.espn.com/nfl/story/_/id/50665830/eagles-te-dallas-goedert-shoulder-vs-cardinals",
+  "teams": [
+   "PHI"
+  ],
+  "facts": {
+   "id": "espnnews-50665830",
+   "team": "PHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-9bf6ea3498d56",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-02T19:25:17.527Z",
+  "text": "49ers QB Mac Jones also now has an ankle injury, and both he and Brock Purdy will be limited at today\u2019s practice.",
+  "url": "https://www.espn.com/contributor/adam-schefter/9bf6ea3498d56",
+  "teams": [
+   "SF"
+  ],
+  "facts": {
+   "id": "espn-9bf6ea3498d56",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50665837",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-02T18:53:44Z",
+  "text": "Why AJ Barner is a top-10 fantasy TE for Week 13. Why AJ Barner is a top-10 fantasy TE for Week 13",
+  "url": "https://www.espn.com/video/clip/_/id/50665837/why-aj-barner-top-10-fantasy-te-week-13",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50665837",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50664996",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-02T18:41:54Z",
+  "text": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades. Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+  "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+  "teams": [
+   "NE"
+  ],
+  "facts": {
+   "id": "espnnews-50664996",
+   "team": "NE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50664848",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-02T18:31:15Z",
+  "text": "Jameson Williams vs. Tetairoa McMillan: Who's the better Week 13 start?. Jameson Williams vs. Tetairoa McMillan: Who's the better Week 13 start?",
+  "url": "https://www.espn.com/video/clip/_/id/50664848/better-week-13-start",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50664848",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50665769",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-02T18:29:41Z",
+  "text": "Why Daniel Dopp considers Cam Ward a top-12 QB in Week 13. Why Daniel Dopp considers Cam Ward a top-12 QB in Week 13",
+  "url": "https://www.espn.com/video/clip/_/id/50665769/why-daniel-dopp-considers-cam-ward-top-12-qb-week-13",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50665769",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50665686",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-02T18:28:52Z",
+  "text": "Why Rome Odunze is in a great spot for fantasy in Week 13. Why Rome Odunze is in a great spot for fantasy in Week 13",
+  "url": "https://www.espn.com/video/clip/_/id/50665686/why-rome-odunze-great-spot-fantasy-week-13",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50665686",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50664915",
+  "source": "ESPN",
+  "author": "Kalan Hooks",
+  "time": "2026-12-02T18:28:07Z",
+  "text": "Steelers HC Mike McCarthy's ice cream sandwich assistant rumors debunked. The allegation against the Pittsburgh Steelers coach was a significant exaggeration, according to multiple sources.",
+  "url": "https://www.espn.com/nfl/story/_/id/50664915/mike-mccarthy-steelers-no-ice-cream-sandwich-assistant",
+  "teams": [
+   "PIT"
+  ],
+  "facts": {
+   "id": "espnnews-50664915",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50665688",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-02T18:16:25Z",
+  "text": "Where Daniel Dopp is ranking Ollie Gordon in Week 13. Where Daniel Dopp is ranking Ollie Gordon in Week 13",
+  "url": "https://www.espn.com/video/clip/_/id/50665688/where-daniel-dopp-ranking-ollie-gordon-week-13",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50665688",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-d71e004d69288",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-02T18:11:41.426Z",
+  "text": "After missing the past three games due to a groin injury, Chiefs RB Kenneth Walker has no injury status for Thursday night\u2019s game vs. the Rams and is good to go.",
+  "url": "https://www.espn.com/contributor/adam-schefter/d71e004d69288",
+  "teams": [
+   "KC",
+   "LA"
+  ],
+  "facts": {
+   "id": "espn-d71e004d69288",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50658903",
+  "source": "ESPN",
+  "author": "Aaron Schatz",
+  "time": "2026-12-02T17:58:50Z",
+  "text": "How bad are the 2026 Chargers? Ranking the franchise's worst teams using DVOA. Aaron Schatz used DVOA to rank the Chargers' all-time worst teams. Where does the 2026 squad land?",
+  "url": "https://www.espn.com/nfl/story/_/id/50658903/los-angeles-chargers-dvoa-worst-teams-ranking",
+  "teams": [
+   "LAC"
+  ],
+  "facts": {
+   "id": "espnnews-50658903",
+   "team": "LAC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50665450",
+  "source": "ESPN",
+  "author": "Daniel Oyefusi",
+  "time": "2026-12-02T17:58:32Z",
+  "text": "Sanders: 'Important for me to be myself' as Browns' QB1 with Watson out. Shedeur Sanders said Wednesday that it is \"important for me to be myself\" as he steps in as the Browns' starting quarterback.",
+  "url": "https://www.espn.com/nfl/story/_/id/50665450/shedeur-sanders-important-browns-qb1",
+  "teams": [
+   "CLE"
+  ],
+  "facts": {
+   "id": "espnnews-50665450",
+   "team": "CLE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50665449",
+  "source": "ESPN",
+  "author": "Todd Archer",
+  "time": "2026-12-02T17:52:48Z",
+  "text": "Source: Cowboys guard T.J. Bass to have knee scoped, out rest of regular season. Cowboys guard T.J. Bass will have arthroscopic surgery on his left knee on Thursday and is expected to miss the rest of the regular season, a source tells ESPN.",
+  "url": "https://www.espn.com/nfl/story/_/id/50665449/source-cowboys-og-bass-arthroscopic-surgery-knee",
+  "teams": [
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50665449",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50665078",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-02T17:09:56Z",
+  "text": "Get ready for Cowboys vs. Seahawks on Monday Night Football. Get ready for Cowboys vs. Seahawks on Monday Night Football",
+  "url": "https://www.espn.com/video/clip/_/id/50665078/get-ready-cowboys-vs-seahawks-monday-night-football",
+  "teams": [
+   "DAL",
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50665078",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50664909",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-02T16:40:38Z",
+  "text": "Stephen A. has a strong message for Jerry Jones about the Cowboys. Stephen A. has a strong message for Jerry Jones about the Cowboys",
+  "url": "https://www.espn.com/video/clip/_/id/50664909/stephen-strong-message-jerry-jones-cowboys",
+  "teams": [
+   "DAL",
+   "GB"
+  ],
+  "facts": {
+   "id": "espnnews-50664909",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50654288",
   "source": "ESPN",
   "author": "Jeremy Fowler and Dan Graziano",
@@ -3672,1788 +4827,6 @@
   ],
   "facts": {
    "id": "espnnews-50604497",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50604359",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T15:00:39Z",
-  "text": "Schrager wonders if Aaron Rodgers will ever regret his Mike McCarthy comments. Schrager wonders if Aaron Rodgers will ever regret his Mike McCarthy comments",
-  "url": "https://www.espn.com/video/clip/_/id/50604359/schrager-wonders-aaron-rodgers-ever-regret-mike-mccarthy-comments",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50604359",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50604325",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T14:53:16Z",
-  "text": "Why Donte Whitner sides with Aaron Rodgers over 'egregious' Mike McCarthy. Why Donte Whitner sides with Aaron Rodgers over 'egregious' Mike McCarthy",
-  "url": "https://www.espn.com/video/clip/_/id/50604325/why-donte-whitner-sides-aaron-rodgers-egregious-mike-mccarthy",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50604325",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50602564",
-  "source": "ESPN",
-  "author": "Rob Demovsky",
-  "time": "2026-11-26T14:16:27Z",
-  "text": "Packers' Micah Parsons calls for accountability after Rams run wild. \"That wasn't a championship attitude, competitiveness, drive,\" Micah Parsons said of the Packers allowing the Rams to rush for a season-high 241 yards.",
-  "url": "https://www.espn.com/nfl/story/_/id/50602564/packers-micah-parsons-accountability-rams-return",
-  "teams": [
-   "GB",
-   "LA"
-  ],
-  "facts": {
-   "id": "espnnews-50602564",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50604047",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T13:24:16Z",
-  "text": "Adam Schefter breaks down 'unprecedented' Aaron Rodgers, Mike McCarthy fallout. Adam Schefter breaks down 'unprecedented' Aaron Rodgers, Mike McCarthy fallout",
-  "url": "https://www.espn.com/video/clip/_/id/50604047/adam-schefter-breaks-unprecedented-aaron-rodgers-mike-mccarthy-fallout",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50604047",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-49794361",
-  "source": "ESPN",
-  "author": "ESPN staff",
-  "time": "2026-11-26T13:08:57Z",
-  "text": "2027 NFL draft order projections for Round 1, chances for top pick, more. ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top five, in the top 10 and at No. 1.",
-  "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-  "teams": [
-   "ARI",
-   "ATL",
-   "BAL",
-   "BUF",
-   "CAR",
-   "CIN",
-   "CLE",
-   "DAL",
-   "DEN",
-   "DET",
-   "HOU",
-   "KC",
-   "LV",
-   "LAC",
-   "MIA",
-   "MIN",
-   "NE",
-   "NO",
-   "NYG",
-   "NYJ",
-   "PHI",
-   "PIT",
-   "SF",
-   "SEA",
-   "TB",
-   "TEN",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-49794361",
-   "team": "ARI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50511931",
-  "source": "ESPN",
-  "author": "Nick Suss",
-  "time": "2026-11-26T11:00:03Z",
-  "text": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC. Kansas City traded up for Patrick Mahomes, while Buffalo got a franchise left tackle and several Pro Bowlers.",
-  "url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes",
-  "teams": [
-   "BUF",
-   "KC"
-  ],
-  "facts": {
-   "id": "espnnews-50511931",
-   "team": "BUF",
-   "player": null,
-   "position": null,
-   "status": "traded",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50601719",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T05:49:32Z",
-  "text": "Blake Corum leads Rams' dominant rushing attack in their 5th straight win, 26-13 over Packers. \u2014 At some point, Blake Corum realized he should be getting weary while he ran the ball more times than anybody ever had during Sean McVay's 10 seasons in charge of the Los Angeles Rams.",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873079",
-  "teams": [
-   "LA",
-   "GB"
-  ],
-  "facts": {
-   "id": "espnnews-50601719",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50601743",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T04:46:32Z",
-  "text": "Rams pick up important home win over the Packers. Rams pick up important home win over the Packers",
-  "url": "https://www.espn.com/video/clip/_/id/50601743/rams-pick-important-home-win-packers",
-  "teams": [
-   "GB",
-   "LA"
-  ],
-  "facts": {
-   "id": "espnnews-50601743",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50599736",
-  "source": "ESPN",
-  "author": "Sarah Barshop and Rob Demovsky",
-  "time": "2026-11-26T04:34:44Z",
-  "text": "Rams take Packers' dinner in first Thanksgiving Eve game. The night was full of interceptions and injuries with the Rams taking the W.",
-  "url": "https://www.espn.com/nfl/story/_/id/50599736/2026-nfl-week-12-los-angeles-rams-green-bay-packers",
-  "teams": [
-   "LA",
-   "GB"
-  ],
-  "facts": {
-   "id": "espnnews-50599736",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50596920",
-  "source": "ESPN",
-  "author": "Brooke Pryor and Jeremy Fowler and Ben Solak and Dan Graziano and Kalyn Kahler",
-  "time": "2026-11-26T03:21:29Z",
-  "text": "What's next for Aaron Rodgers, Mike McCarthy, Steelers?. The news out of Pittsburgh shook the NFL landscape, and ESPN's insiders share insights on the QB, the coach and their futures.",
-  "url": "https://www.espn.com/nfl/story/_/id/50596920/pittsburgh-steelers-aaron-rodgers-mike-mccarthy-next",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50596920",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50600753",
-  "source": "ESPN",
-  "author": "Sarah Barshop",
-  "time": "2026-11-26T03:21:06Z",
-  "text": "Rams' Kam Kinchens ejected as hit leaves Packers' Christian Watson concussed. Rams safety Kam Kinchens was ejected for a hit along the sideline that left Packers wide receiver Christian Watson with a concussion Wednesday night.",
-  "url": "https://www.espn.com/nfl/story/_/id/50600753/rams-kam-kinchens-ejected-hit-christian-watson",
-  "teams": [
-   "GB",
-   "LA"
-  ],
-  "facts": {
-   "id": "espnnews-50600753",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-bb28e37fbc028",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-26T03:06:36.076Z",
-  "text": "Packers now have ruled out Christian Watson.",
-  "url": "https://www.espn.com/contributor/adam-schefter/bb28e37fbc028",
-  "teams": [
-   "GB"
-  ],
-  "facts": {
-   "id": "espn-bb28e37fbc028",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50600128",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T02:37:43Z",
-  "text": "Tony Romo takes job with sports gambling company co-founded by Jake Paul. Former CBS NFL analyst Tony Romo has taken a job with Betr, with the company saying he will make predictions and engage with fans across platforms.",
-  "url": "https://www.espn.com/nfl/story/_/id/50600128/tony-romo-job-sports-gambling-company-jake-paul",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50600128",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50600479",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T02:24:54Z",
-  "text": "Buccaneers will need more from Baker Mayfield and struggling passing attack to beat the Panthers. \u2014 The Tampa Bay Buccaneers didn't need much from Baker Mayfield to rout the Carolina Panthers last month.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873094",
-  "teams": [
-   "TB",
-   "CAR"
-  ],
-  "facts": {
-   "id": "espnnews-50600479",
-   "team": "TB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50597133",
-  "source": "ESPN",
-  "author": "ESPN staff",
-  "time": "2026-11-26T02:04:37Z",
-  "text": "Aaron Rodgers' comments on 'The Pat McAfee Show' draw NFL reaction. The now-former Steelers quarterback made a number of noteworthy comments in a bombshell interview on \"The Pat McAfee Show\" Wednesday afternoon.",
-  "url": "https://www.espn.com/nfl/story/_/id/50597133/aaron-rodgers-pat-mcafee-interview-social-reaction",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50597133",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50600100",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T01:47:32Z",
-  "text": "Kirk Cousins makes his home debut in his second act with the Vikings, fittingly against the Falcons. \u2014 When the Minnesota Vikings last played at home, a foundering offense heard it from the frustrated fans after each futile possession.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873084",
-  "teams": [
-   "MIN",
-   "ATL"
-  ],
-  "facts": {
-   "id": "espnnews-50600100",
-   "team": "MIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50415106",
-  "source": "ESPN",
-  "author": "Eric Moody",
-  "time": "2026-11-26T01:02:11Z",
-  "text": "Best bets and top prop plays for Bears-Lions, Eagles-Cowboys and Chiefs-Bills. Odds, analysis and picks to help you bet Bears-Lions, Eagles-Cowboys and Chiefs-Bills on Thanksgiving.",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50415106/nfl-week-12-odds-thanksgiving-betting-preview-props",
-  "teams": [
-   "CHI",
-   "DET",
-   "PHI",
-   "DAL",
-   "KC",
-   "BUF"
-  ],
-  "facts": {
-   "id": "espnnews-50415106",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50599729",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T00:58:33Z",
-  "text": "Commanders try to continue momentum while Cardinals work to end 11-game home losing streak. \u2014 Some people around the NFL might have needed a reminder what Jayden Daniels can do on a football field before the quarterback led the Washington Commanders ",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873092",
-  "teams": [
-   "ARI",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50599729",
-   "team": "ARI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50599365",
-  "source": "ESPN",
-  "author": "NFL Nation",
-  "time": "2026-11-26T00:49:57Z",
-  "text": "Rams vs. Packers: Week 12 NFL game highlights. Our two team reporters are at SoFi Stadium and they're keeping you updated on all the biggest plays and highlights.",
-  "url": "https://www.espn.com/nfl/story/_/id/50599365/nfl-week-12-highlights-touchdowns-plays",
-  "teams": [
-   "LA",
-   "GB"
-  ],
-  "facts": {
-   "id": "espnnews-50599365",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50599486",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T00:38:32Z",
-  "text": "Patriots-Chargers shaping up to be battle of backup QBs for 2 of AFC's biggest disappointments. \u2014 When Drake Maye\u2019s New England Patriots eased past Justin Herbert\u2019s Los Angeles Chargers in an AFC wild-card game in January, it seemed as if...",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873093",
-  "teams": [
-   "LAC",
-   "NE"
-  ],
-  "facts": {
-   "id": "espnnews-50599486",
-   "team": "LAC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50599475",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T00:37:33Z",
-  "text": "Bengals look to get back on track when they host the Saints on a short week. Most coaches don't like coming off a Monday night game the week of Thanksgiving because of changes to the practice schedule and a short week of preparation becoming even more condensed.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873087",
-  "teams": [
-   "CIN",
-   "NO"
-  ],
-  "facts": {
-   "id": "espnnews-50599475",
-   "team": "CIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50599333",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T00:25:33Z",
-  "text": "Purdy and the 49ers prepare for another tough test against Seahawks' stout defense. \u2014 The San Francisco 49ers passed the first of back-to-back tests against two of the NFL's top defenses with flying colors as Brock Prudy ",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873091",
-  "teams": [
-   "SF",
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50599333",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50599249",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T00:17:34Z",
-  "text": "Jaguars are simplifying the operation in hopes of bouncing back against the woeful Titans. \u2014 Coming off their worst offensive performance in two months, the Jacksonville Jaguars are simplifying the operation.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873090",
-  "teams": [
-   "JAX",
-   "TEN"
-  ],
-  "facts": {
-   "id": "espnnews-50599249",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50588078",
-  "source": "ESPN",
-  "author": "ESPN Staff",
-  "time": "2026-11-25T23:58:11Z",
-  "text": "NFL Week 12 arrivals: Aaron Donald leads arrivals ahead of Rams-Packers. NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-  "url": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals",
-  "teams": [
-   "GB",
-   "ATL",
-   "KC",
-   "NYG",
-   "CLE",
-   "LAC",
-   "IND",
-   "CAR",
-   "TEN",
-   "PIT",
-   "HOU",
-   "WAS",
-   "BAL",
-   "MIN",
-   "TB",
-   "LV",
-   "NO",
-   "ARI",
-   "DAL",
-   "PHI",
-   "CHI",
-   "SEA",
-   "BUF",
-   "MIA",
-   "NYJ",
-   "CIN",
-   "DET",
-   "JAX",
-   "DEN",
-   "SF",
-   "LA",
-   "NE"
-  ],
-  "facts": {
-   "id": "espnnews-50588078",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50598979",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T23:48:34Z",
-  "text": "Dolphins playing host to Jets, as the NFL's youngest team remains mindful of rookie wall. \u2014 The Miami Dolphins have a visible opponent this week. They're playing host to the rival New York Jets on Sunday.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873089",
-  "teams": [
-   "MIA",
-   "NYJ"
-  ],
-  "facts": {
-   "id": "espnnews-50598979",
-   "team": "MIA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50598973",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T23:47:32Z",
-  "text": "Deshaun Watson and No. 1 pick Fernando Mendoza face primetime pressure in Browns' matchup vs Raiders. \u2014 Deshaun Watson and Fernando Mendoza have plenty to prove when Cleveland hosts Las Vegas on Sunday night.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873086",
-  "teams": [
-   "CLE",
-   "LV"
-  ],
-  "facts": {
-   "id": "espnnews-50598973",
-   "team": "CLE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50598716",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T23:34:32Z",
-  "text": "Ryans says Texans are focused on winning each week as Ravens limp in on 6-game skid without Jackson. \u2014 Despite their struggles this season, the Houston Texans still have a good shot to reach the playoffs if they finish strong.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873085",
-  "teams": [
-   "HOU",
-   "BAL"
-  ],
-  "facts": {
-   "id": "espnnews-50598716",
-   "team": "HOU",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50598693",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T23:33:33Z",
-  "text": "QB Anthony Richardson hopes to follow J.J. McCarthy's lead when he starts for Colts against Giants. \u2014 Anthony Richardson has already watched quarterback ",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873088",
-  "teams": [
-   "IND",
-   "NYG"
-  ],
-  "facts": {
-   "id": "espnnews-50598693",
-   "team": "IND",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50597989",
-  "source": "ESPN",
-  "author": "Brooke Pryor",
-  "time": "2026-11-25T23:10:11Z",
-  "text": "Steelers players try to keep focus on Broncos amid Aaron Rodgers fallout. Steelers players tried to keep their focus on Friday's game against the Broncos as Aaron Rodgers ripped coach Mike McCarthy on national TV.",
-  "url": "https://www.espn.com/nfl/story/_/id/50597989/steelers-players-try-keep-focus-broncos-amid-rodgers-fallout",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50597989",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50598435",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T23:03:41Z",
-  "text": "Allen and Mahomes renew their thrilling rivalry as the Bills host the Chiefs on Thanksgiving night. \u2014 Sorry, Steve Spagnuolo. Josh Allen has no plans of going anywhere, any time soon.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873082",
-  "teams": [
-   "BUF",
-   "KC"
-  ],
-  "facts": {
-   "id": "espnnews-50598435",
-   "team": "BUF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50598220",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T22:59:05Z",
-  "text": "Mike McCarthy defends himself amid accusations from Aaron Rodgers. Mike McCarthy defends himself amid accusations from Aaron Rodgers",
-  "url": "https://www.espn.com/video/clip/_/id/50598220/mike-mccarthy-defends-amid-accusations-aaron-rodgers",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50598220",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50598357",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T22:57:33Z",
-  "text": "Lions and Bears kick off NFL's Thanksgiving Day tripleheader, playing for first place in NFC North. \u2014 NFL fans without ties to Detroit used to dread when the Lions kicked off the league's annual tradition of playing on Thanksgiving Day because they were a laughingstock for many years.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873081",
-  "teams": [
-   "DET",
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50598357",
-   "team": "DET",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50598228",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T22:47:45Z",
-  "text": "Cowboys really need back-to-back wins this time with rival Eagles visiting on Thanksgiving. \u2014 If the Dallas Cowboys don't solve a puzzling inability to win consecutive games when NFC East rival Philadelphia visits on Thanksgiving, they'll have to accept that they're probably going to miss the playoffs for the third year in a row.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873080",
-  "teams": [
-   "DAL",
-   "PHI"
-  ],
-  "facts": {
-   "id": "espnnews-50598228",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50595660",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T22:02:51Z",
-  "text": "Steelers cut Rodgers after QB rips McCarthy in scorched-earth interview. The Steelers have waived Aaron Rodgers after the quarterback said Wednesday on \"The Pat McAfee Show\" that coach Mike McCarthy has been sleeping through team meetings.",
-  "url": "https://www.espn.com/nfl/story/_/id/50595660/rodgers-heard-mccarthy-benching",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50595660",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50597502",
-  "source": "ESPN",
-  "author": "Jamison Hensley",
-  "time": "2026-11-25T21:57:35Z",
-  "text": "RB Derrick Henry in concussion protocol but Ravens expect him to play Sunday. Ravens running back Derrick Henry was placed back into concussion protocol Wednesday, but he is expected to play Sunday at the Texans.",
-  "url": "https://www.espn.com/nfl/story/_/id/50597502/henry-concussion-protocol-ravens-expect-play",
-  "teams": [
-   "BAL"
-  ],
-  "facts": {
-   "id": "espnnews-50597502",
-   "team": "BAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50597534",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T21:56:45Z",
-  "text": "Sources: Mike McCarthy has Steelers' full support after Aaron Rodgers interview. Mike McCarthy has the full support of the Steelers organization and will remain their coach after Aaron Rodgers' allegations, sources told NFL Network and ESPN.",
-  "url": "https://www.espn.com/nfl/story/_/id/50597534/sources-mike-mccarthy-steelers-full-support",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50597534",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50577887",
-  "source": "ESPN",
-  "author": "Anthony Gharib",
-  "time": "2026-11-25T21:51:14Z",
-  "text": "NFL Week 12 uniforms: Rams debut alternates, Cowboys rock Thanksgiving throwbacks. Here's a look at what each NFL team is wearing in Week 12, led by an alternate uniform for the Los Angeles Rams.",
-  "url": "https://www.espn.com/nfl/story/_/id/50577887/nfl-week-12-uniforms",
-  "teams": [
-   "ARI",
-   "ATL",
-   "BAL",
-   "BUF",
-   "CAR",
-   "CHI",
-   "CIN",
-   "CLE",
-   "DAL",
-   "DEN",
-   "DET",
-   "GB",
-   "HOU",
-   "IND",
-   "JAX",
-   "KC",
-   "LV",
-   "LAC",
-   "LA",
-   "MIA",
-   "MIN",
-   "NE",
-   "NO",
-   "NYG",
-   "NYJ",
-   "PHI",
-   "PIT",
-   "SF",
-   "SEA",
-   "TB",
-   "TEN",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50577887",
-   "team": "ARI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50596948",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T21:49:44Z",
-  "text": "Panthers vs. Buccaneers: Where to watch 'Monday Night Football'. Here's what to know about the Week 12 matchup.",
-  "url": "https://www.espn.com/nfl/story/_/id/50596948/panthers-vs-buccaneers-watch-monday-night-football-week-12",
-  "teams": [
-   "CAR",
-   "TB"
-  ],
-  "facts": {
-   "id": "espnnews-50596948",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50597187",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T21:46:54Z",
-  "text": "Sources corroborate Aaron Rodgers' allegations about Steelers HC Mike McCarthy. NFL sources have corroborated Aaron Rodgers' account of Mike McCarthy to ESPN reporters, confirming the star QB's allegations about the Steelers coach.",
-  "url": "https://www.espn.com/nfl/story/_/id/50597187/sources-confirm-aaron-rodgers-allegations-mike-mccarthy",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50597187",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50597055",
-  "source": "ESPN",
-  "author": "Stephen Holder",
-  "time": "2026-11-25T21:31:27Z",
-  "text": "Colts' Alec Pierce: 'Definitely a chance' to return from heel injury this season. Colts WR Alec Pierce said on Wednesday he's progressing each day from a heel injury he sustained in Week 2 and hopes to return to play this season.",
-  "url": "https://www.espn.com/nfl/story/_/id/50597055/colts-alec-pierce-heel-injury-hopeful-return-season",
-  "teams": [
-   "IND"
-  ],
-  "facts": {
-   "id": "espnnews-50597055",
-   "team": "IND",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50597032",
-  "source": "ESPN",
-  "author": "Courtney Cronin",
-  "time": "2026-11-25T21:18:35Z",
-  "text": "Bears rule out Gordon for second straight game due to shoulder injury. Bears cornerback Kyler Gordon's shoulder injury will prevent him from playing against the Lions in a key Thanksgiving Day divisional game in Detroit.",
-  "url": "https://www.espn.com/nfl/story/_/id/50597032/bears-rule-gordon-high-stakes-game-detroit",
-  "teams": [
-   "CHI",
-   "DET"
-  ],
-  "facts": {
-   "id": "espnnews-50597032",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50596866",
-  "source": "ESPN",
-  "author": "Kevin Seifert",
-  "time": "2026-11-25T21:16:38Z",
-  "text": "Vikings' Cousins says fiery demeanor part of leadership. Quarterback Kirk Cousins said there has been a \"fire and intensity to me\" since returning to the Vikings two weeks ago at the trade deadline.",
-  "url": "https://www.espn.com/nfl/story/_/id/50596866/vikings-cousins-says-fiery-demeanor-part-leadership",
-  "teams": [
-   "MIN"
-  ],
-  "facts": {
-   "id": "espnnews-50596866",
-   "team": "MIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50596930",
-  "source": "ESPN",
-  "author": "Nick Wagoner",
-  "time": "2026-11-25T21:04:52Z",
-  "text": "49ers QB Brock Purdy has ankle injury, won't practice Wednesday. 49ers quarterback Brock Purdy will not practice Wednesday as he deals with an ankle injury suffered in Sunday night's game against the Vikings.",
-  "url": "https://www.espn.com/nfl/story/_/id/50596930/49ers-brock-purdy-ankle-injury-practice-wednesday",
-  "teams": [
-   "SF"
-  ],
-  "facts": {
-   "id": "espnnews-50596930",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50595254",
-  "source": "ESPN",
-  "author": "Marc Raimondi",
-  "time": "2026-11-25T21:03:33Z",
-  "text": "Falcons 'aware' of insinuations Pearce still trying to contact ex Jackson. Kevin Stefanski said he and the team are aware of assertions made by Rickea Jackson that insinuated James Pearce Jr. is still trying to contact her.",
-  "url": "https://www.espn.com/nfl/story/_/id/50595254/falcons-aware-insinuations-pearce-trying-call-ex-gf",
-  "teams": [
-   "ATL"
-  ],
-  "facts": {
-   "id": "espnnews-50595254",
-   "team": "ATL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50587341",
-  "source": "ESPN",
-  "author": "John Keim and Nick Wagoner and Matt Bowen and Michael F Florio",
-  "time": "2026-11-25T21:00:38Z",
-  "text": "Commanders and WR Brandon Aiyuk: What to expect, his fit and fantasy impact. Our experts answer the biggest questions surrounding Aiyuk agreeing to join the Commanders practice squad.",
-  "url": "https://www.espn.com/nfl/story/_/id/50587341/brandon-aiyuk-commanders-questions",
-  "teams": [
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50587341",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-49907062",
-  "source": "ESPN",
-  "author": "Brooke Pryor",
-  "time": "2026-11-25T20:28:03Z",
-  "text": "Aaron Rodgers' 2026 NFL season: Tracking records, milestones. The Pittsburgh passer is chasing records in his 22nd NFL season, and ESPN is chronicling his \"last rodeo.\"",
-  "url": "https://www.espn.com/nfl/story/_/id/49907062/aaron-rodgers-2026-nfl-season-steelers-packers-jets-tracking-records-milestones",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-49907062",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-31433043",
-  "source": "ESPN",
-  "author": "Rob Demovsky",
-  "time": "2026-11-25T20:19:02Z",
-  "text": "Aaron Rodgers' timeline with Packers, ending in trade to Jets. Here's a look at how Rodgers -- a 2005 first-round pick, four-time MVP and Super Bowl champion quarterback -- finished out his career with the Packers.",
-  "url": "https://www.espn.com/nfl/story/_/id/31433043/from-holdout-concession-how-aaron-rodgers-green-bay-packers-got-here",
-  "teams": [
-   "GB"
-  ],
-  "facts": {
-   "id": "espnnews-31433043",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50596159",
-  "source": "ESPN",
-  "author": "Nick Suss",
-  "time": "2026-11-25T20:06:30Z",
-  "text": "Bills TE Kincaid, CB Benford among 5 starters who are questionable vs. Chiefs. The Bills are listing five starters -- including tight end Dalton Kincaid and cornerback Christian Benford -- as questionable for Thursday night's showdown with the Chiefs.",
-  "url": "https://www.espn.com/nfl/story/_/id/50596159/bills-kincaid-benford-5-starters-listed-questionable",
-  "teams": [
-   "BUF"
-  ],
-  "facts": {
-   "id": "espnnews-50596159",
-   "team": "BUF",
-   "player": null,
-   "position": null,
-   "status": "questionable",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50595984",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T20:00:00Z",
-  "text": "Aaron Rodgers: 'Ship has sailed' on returning to the Steelers. Aaron Rodgers: 'Ship has sailed' on returning to the Steelers",
-  "url": "https://www.espn.com/video/clip/_/id/50595984/ship-sailed-returning-steelers",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50595984",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50595733",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T19:59:40Z",
-  "text": "Rodgers accuses McCarthy of 'snoring' during meetings, rips the Steelers coach. Rodgers accuses McCarthy of 'snoring' during meetings, rips the Steelers coach",
-  "url": "https://www.espn.com/video/clip/_/id/50595733/rodgers-accuses-mccarthy-snoring-meetings-rips-steelers-coach",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50595733",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-6a5a8b107ff60",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-25T19:58:12.186Z",
-  "text": "Steelers are releasing Aaron Rodgers, as @gerrydulac reported.",
-  "url": "https://www.espn.com/contributor/adam-schefter/6a5a8b107ff60",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espn-6a5a8b107ff60",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50594342",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T19:58:01Z",
-  "text": "Why Stephen A. is taking Josh Allen over Patrick Mahomes ... right now. Why Stephen A. is taking Josh Allen over Patrick Mahomes ... right now",
-  "url": "https://www.espn.com/video/clip/_/id/50594342/why-stephen-taking-josh-allen-patrick-mahomes-right-now",
-  "teams": [
-   "KC",
-   "BUF"
-  ],
-  "facts": {
-   "id": "espnnews-50594342",
-   "team": "KC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50595281",
-  "source": "ESPN",
-  "author": "John Keim",
-  "time": "2026-11-25T19:57:26Z",
-  "text": "Brandon Aiyuk joining Commanders, will reunite with college QB Jayden Daniels. Wide receiver Brandon Aiyuk is signing with the Commanders on their practice squad, agent Drew Rosenhaus told ESPN's Adam Schefter.",
-  "url": "https://www.espn.com/nfl/story/_/id/50595281/brandon-aiyuk-finishes-visit-commanders",
-  "teams": [
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50595281",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50452931",
-  "source": "ESPN",
-  "author": "Matt Bowen",
-  "time": "2026-11-25T19:14:41Z",
-  "text": "Will the Rams be able to slow down the Packers' passing game?. Odds, analysis and recommended plays to help you bet the Thanksgiving eve Packers-Rams game.",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50452931/nfl-week-12-odds-packers-rams-betting-preview-props",
-  "teams": [
-   "GB",
-   "LA"
-  ],
-  "facts": {
-   "id": "espnnews-50452931",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-8c95840db312a",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-25T19:12:29.767Z",
-  "text": "Aaron Rodgers told the @PatMcAfeeShow that he won\u2019t return to the Steelers. \u201cThat ship has sailed,\u201d he said.",
-  "url": "https://www.espn.com/contributor/adam-schefter/8c95840db312a",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espn-8c95840db312a",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-fe25532f5f65a",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-25T18:56:48.072Z",
-  "text": "Aaron Rodgers said Mike McCarthy broke down the locker room huddle by saying, 1-2-3-Packers.",
-  "url": "https://www.espn.com/contributor/adam-schefter/fe25532f5f65a",
-  "teams": [
-   "GB"
-  ],
-  "facts": {
-   "id": "espn-fe25532f5f65a",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50595543",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T18:53:50Z",
-  "text": "Ian Rapoport gives details on Brandon Aiyuk joining Commanders' practice squad. Ian Rapoport gives details on Brandon Aiyuk joining Commanders' practice squad",
-  "url": "https://www.espn.com/video/clip/_/id/50595543/ian-rapoport-gives-details-brandon-aiyuk-joining-commanders-practice-squad",
-  "teams": [
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50595543",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-dea53b0202bf4",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-25T18:48:43.113Z",
-  "text": "Aaron Rodgers said HC Mike McCarthy came into meetings, dozed off and was snoring.",
-  "url": "https://www.espn.com/contributor/adam-schefter/dea53b0202bf4",
-  "teams": [],
-  "facts": {
-   "id": "espn-dea53b0202bf4",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-99882427cd7b8",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-25T18:46:05.16Z",
-  "text": "Aaron Rodgers is now on the @PatMcAfeeShow.",
-  "url": "https://www.espn.com/contributor/adam-schefter/99882427cd7b8",
-  "teams": [],
-  "facts": {
-   "id": "espn-99882427cd7b8",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50573798",
-  "source": "ESPN",
-  "author": "Doug Greenberg",
-  "time": "2026-11-25T18:45:54Z",
-  "text": "How upsets in the 2026 NFL season have upended survivor pools. Why spend up to nearly $80,000 in order to win a survivor contest over halfway through the NFL season?",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50573798/nfl-2026-betting-survivor-pools-upsets-circa-splash",
-  "teams": [
-   "LAC",
-   "ARI",
-   "LA",
-   "PHI",
-   "BAL",
-   "DAL",
-   "IND",
-   "NE",
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50573798",
-   "team": "LAC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-b76e8810c789e",
-  "source": "ESPN",
-  "author": "Ian Rapoport",
-  "time": "2026-11-25T18:44:11.642Z",
-  "text": "Brandon Aiyuk has decided to join the #Commanders practice squad, per Adam Schefter, with the signing coming later.",
-  "url": "https://www.espn.com/contributor/ian-rapoport/b76e8810c789e",
-  "teams": [
-   "WAS"
-  ],
-  "facts": {
-   "id": "espn-b76e8810c789e",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50594339",
-  "source": "ESPN",
-  "author": "Mackenzie Kraemer",
-  "time": "2026-11-25T18:23:21Z",
-  "text": "NFL survivor power rankings: Why this is the week to use the Jaguars or Texans. ESPN NFL survivor pool strategy, predictions and ranking the top seven options for Week 12.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50594339/nfl-survivor-week-12-survivor-pool-strategy-advice-picks",
-  "teams": [
-   "NYG",
-   "MIN",
-   "CIN",
-   "WAS",
-   "DAL",
-   "HOU",
-   "JAX"
-  ],
-  "facts": {
-   "id": "espnnews-50594339",
-   "team": "NYG",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-5dac1947a5589",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-25T18:18:08.811Z",
-  "text": "Free-agent WR Brandon Aiyuk is signing with the Washington Commanders practice squad, per his agent Drew Rosenhaus. Aiyuk once again becomes teammates with Commanders QB Jayden Daniels.",
-  "url": "https://www.espn.com/contributor/adam-schefter/5dac1947a5589",
-  "teams": [
-   "WAS"
-  ],
-  "facts": {
-   "id": "espn-5dac1947a5589",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50572372",
-  "source": "ESPN",
-  "author": "Mike Clay",
-  "time": "2026-11-25T17:58:39Z",
-  "text": "Fantasy playbook: Week 12 Shadow Reports, lineup locks and projected scores. An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50572372/fantasy-playbook-projections-lineup-locks-week-12-shadow",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50572372",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50594656",
-  "source": "ESPN",
-  "author": "Nate Taylor",
-  "time": "2026-11-25T17:22:59Z",
-  "text": "Chiefs rule RB Kenneth Walker III (groin) out for showdown vs. Bills. Chiefs running back Kenneth Walker III (groin) has been ruled out for Thursday's showdown against the Bills, the team announced Wednesday",
-  "url": "https://www.espn.com/nfl/story/_/id/50594656/chiefs-rb-kenneth-walker-iii-groin-thursday-vs-bills",
-  "teams": [
-   "KC"
-  ],
-  "facts": {
-   "id": "espnnews-50594656",
-   "team": "KC",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50594624",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T17:18:27Z",
-  "text": "Caleb Douglas' Week 12 fantasy preview. Caleb Douglas' Week 12 fantasy preview",
-  "url": "https://www.espn.com/video/clip/_/id/50594624/caleb-douglas-week-12-fantasy-preview",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50594624",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50594376",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T17:01:37Z",
-  "text": "Why Field Yates is banking on Jordyn Tyson to bounce back. Why Field Yates is banking on Jordyn Tyson to bounce back",
-  "url": "https://www.espn.com/video/clip/_/id/50594376/why-field-yates-banking-jordyn-tyson-bounce-back",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50594376",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50594488",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T16:59:10Z",
-  "text": "Why Mike Clay is high on Deshaun Watson as a streaming option in Week 12. Why Mike Clay is high on Deshaun Watson as a streaming option in Week 12",
-  "url": "https://www.espn.com/video/clip/_/id/50594488/why-mike-clay-high-deshaun-watson-streaming-option-week-12",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50594488",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50594441",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T16:55:47Z",
-  "text": "Why Mike Clay says Carnell Tate may be in store for a tough Week 12 matchup. Why Mike Clay says Carnell Tate may be in store for a tough Week 12 matchup",
-  "url": "https://www.espn.com/video/clip/_/id/50594441/why-mike-clay-says-carnell-tate-store-tough-week-12-matchup",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50594441",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50594519",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T16:49:45Z",
-  "text": "Has Bijan Robinson had a disappointing fantasy season so far?. Has Bijan Robinson had a disappointing fantasy season so far?",
-  "url": "https://www.espn.com/video/clip/_/id/50594519/has-bijan-robinson-had-disappointing-fantasy-season-far",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50594519",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50594466",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T16:46:09Z",
-  "text": "Why Field Yates isn't fully convinced by Zach Charbonnet's fantasy potential. Why Field Yates isn't fully convinced by Zach Charbonnet's fantasy potential",
-  "url": "https://www.espn.com/video/clip/_/id/50594466/why-field-yates-fully-convinced-zach-charbonnet-fantasy-potential",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50594466",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50594009",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T16:09:45Z",
-  "text": "T.J. Hockenson's Week 12 fantasy preview. T.J. Hockenson's Week 12 fantasy preview",
-  "url": "https://www.espn.com/video/clip/_/id/50594009/tj-hockenson-week-12-fantasy-preview",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50594009",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50593588",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T15:51:58Z",
-  "text": "Kyle Pitts Sr.'s Week 12 fantasy preview. Kyle Pitts Sr.'s Week 12 fantasy preview",
-  "url": "https://www.espn.com/video/clip/_/id/50593588/kyle-pitts-sr-week-12-fantasy-preview",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50593588",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50585708",
-  "source": "ESPN",
-  "author": "Tristan H. Cockcroft",
-  "time": "2026-11-25T15:46:44Z",
-  "text": "Fantasy football matchup ranks: Tyler Shough, Ashton Jeanty with prime matchups. The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50585708/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50585708",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50593112",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T15:19:49Z",
-  "text": "DK Metcalf's Week 12 fantasy preview. DK Metcalf's Week 12 fantasy preview",
-  "url": "https://www.espn.com/video/clip/_/id/50593112/dk-metcalf-week-12-fantasy-preview",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50593112",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50593396",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T15:18:49Z",
-  "text": "Stephen A. rips Steelers' decision to bench Aaron Rodgers. Stephen A. rips Steelers' decision to bench Aaron Rodgers",
-  "url": "https://www.espn.com/video/clip/_/id/50593396/stephen-rips-steelers-decision-bench-aaron-rodgers",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50593396",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-75dbf7d4b7aaa",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-25T15:07:53.929Z",
-  "text": "Source: Steelers QB Aaron Rodgers was excused from being at the team facility today while he processes his benching from Tuesday.",
-  "url": "https://www.espn.com/contributor/adam-schefter/75dbf7d4b7aaa",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espn-75dbf7d4b7aaa",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50592810",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T14:30:58Z",
-  "text": "Omarion Hampton's Week 12 fantasy preview. Omarion Hampton's Week 12 fantasy preview",
-  "url": "https://www.espn.com/video/clip/_/id/50592810/omarion-hampton-week-12-fantasy-preview",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50592810",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50592591",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T14:01:36Z",
-  "text": "Brooke Pryor: No indication from Steelers that Rodgers was being benched. Brooke Pryor: No indication from Steelers that Rodgers was being benched",
-  "url": "https://www.espn.com/video/clip/_/id/50592591/no-indication-steelers-rodgers-was-being-benched",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50592591",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50592394",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-25T13:59:59Z",
-  "text": "Jordan Rodgers: Benching Aaron Rodgers won't fix the Steelers' issues. Jordan Rodgers: Benching Aaron Rodgers won't fix the Steelers' issues ",
-  "url": "https://www.espn.com/video/clip/_/id/50592394/benching-aaron-rodgers-fix-steelers-issues",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50592394",
    "team": "PIT",
    "player": null,
    "position": null,
