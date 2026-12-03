@@ -1,5 +1,552 @@
 [
  {
+  "id": "espnnews-50678064",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T20:52:36Z",
+  "text": "Why Matt Bowen has T.J. Hockenson as a top-5 TE in Week 13. Why Matt Bowen has T.J. Hockenson as a top-5 TE in Week 13",
+  "url": "https://www.espn.com/video/clip/_/id/50678064/why-matt-bowen-tj-hockenson-top-5-te-week-13",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50678064",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50676232",
+  "source": "ESPN",
+  "author": "Joe DeAndrea",
+  "time": "2026-12-03T20:52:29Z",
+  "text": "From beer to a Porsche, what athletes have traded to wear a teammate's number. A BMW, a steak dinner and equity in a chicken company are just some of the trades players have made for a teammate's jersey number.",
+  "url": "https://www.espn.com/nfl/story/_/id/50676232/jersey-number-swap-cost",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50676232",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "traded",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50677925",
+  "source": "ESPN",
+  "author": "Jeff Legwold",
+  "time": "2026-12-03T20:50:36Z",
+  "text": "Broncos sign CB McMillian to new 4-year, $52M deal. The Broncos have agreed to terms with CB Ja'Quan McMillian on a four-year extension through 2030 that's worth $52 million.",
+  "url": "https://www.espn.com/nfl/story/_/id/50677925/broncos-sign-cb-mcmillian-new-4-year-deal-52m-deal",
+  "teams": [
+   "DEN"
+  ],
+  "facts": {
+   "id": "espnnews-50677925",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50677921",
+  "source": "ESPN",
+  "author": "Katherine Terrell",
+  "time": "2026-12-03T20:48:52Z",
+  "text": "Gayle Benson gives nod to miffed Saints fans, says no big changes during season. Saints owner Gayle Benson said she won't make any decisions about the futures of her coaches or staff during the season.",
+  "url": "https://www.espn.com/nfl/story/_/id/50677921/saints-owner-gayle-benson-no-major-changes-season",
+  "teams": [
+   "NO"
+  ],
+  "facts": {
+   "id": "espnnews-50677921",
+   "team": "NO",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50678015",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T20:44:36Z",
+  "text": "Lions look to get back on track after disappointing loss to Chicago, facing the struggling Falcons. \u2014 The Detroit Lions are eager to get cooking again after a fourth-quarter meltdown on Thanksgiving Day.",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873098",
+  "teams": [
+   "ATL",
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50678015",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50678014",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T20:44:34Z",
+  "text": "Steelers are still adjusting to a new normal after Aaron Rodgers' exit as surging Houston visits. \u2014 All is not fixed with the Pittsburgh Steelers.",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873107",
+  "teams": [
+   "PIT",
+   "HOU"
+  ],
+  "facts": {
+   "id": "espnnews-50678014",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50678012",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T20:44:32Z",
+  "text": "Chargers face Buccaneers in matchup of struggling teams. \u2014 Two struggling teams that entered the season with high expectations meet on the NFL schedule in Week 13.",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873101",
+  "teams": [
+   "TB",
+   "LAC"
+  ],
+  "facts": {
+   "id": "espnnews-50678012",
+   "team": "TB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50677994",
+  "source": "ESPN",
+  "author": "Josh Weinfuss",
+  "time": "2026-12-03T20:40:24Z",
+  "text": "Cardinals RB Jeremiyah Love (ankle) practices, won't play until after bye. The Cardinals opened the 21-day practice window for rookie running back Jeremiyah Love on Thursday, but he will not play at least until after the Cardinals' bye, which is next week.",
+  "url": "https://www.espn.com/nfl/story/_/id/50677994/cardinals-rb-love-practices-play-bye",
+  "teams": [
+   "ARI"
+  ],
+  "facts": {
+   "id": "espnnews-50677994",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50656912",
+  "source": "ESPN",
+  "author": "Anthony Gharib",
+  "time": "2026-12-03T20:37:57Z",
+  "text": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933. Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+  "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
+  "teams": [
+   "ARI",
+   "ATL",
+   "BAL",
+   "BUF",
+   "CAR",
+   "CHI",
+   "CIN",
+   "CLE",
+   "DAL",
+   "DEN",
+   "DET",
+   "GB",
+   "HOU",
+   "IND",
+   "JAX",
+   "KC",
+   "LV",
+   "LAC",
+   "LA",
+   "MIA",
+   "MIN",
+   "NE",
+   "NO",
+   "NYG",
+   "NYJ",
+   "PHI",
+   "PIT",
+   "SF",
+   "SEA",
+   "TB",
+   "TEN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50656912",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50677152",
+  "source": "ESPN",
+  "author": "Nate Taylor and Sarah Barshop",
+  "time": "2026-12-03T19:13:01Z",
+  "text": "Week 13 Thursday Night Football highlights: Chiefs to visit the Rams. Catch all of the touchdowns and more as Patrick Mahomes and the Chiefs play the Los Angeles Rams on TNF.",
+  "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights",
+  "teams": [
+   "KC",
+   "LA"
+  ],
+  "facts": {
+   "id": "espnnews-50677152",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-6032a45c05b50",
+  "source": "ESPN",
+  "author": "Ian Rapoport",
+  "time": "2026-12-03T19:11:07.057Z",
+  "text": "The Broncos and star CB Ja'Quan McMillian agreed to terms on a 4-year, $52M deal, per me and Adam Schefter. It makes him the 2nd highest paid nickel CB. Another key defender locked.",
+  "url": "https://www.espn.com/contributor/ian-rapoport/6032a45c05b50",
+  "teams": [
+   "DEN"
+  ],
+  "facts": {
+   "id": "espn-6032a45c05b50",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-0c3017048e01c",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-03T19:09:09.538Z",
+  "text": "The Broncos have agreed to terms with standout CB Ja'Quan McMillian on a four-year extension through 2030, per his agent @DerykGilmore.\n\nWeeks after signing CB Riley Moss to an extension and already with All-Pro CB Pat Surtain on the team, the Broncos now secure McMillian.",
+  "url": "https://www.espn.com/contributor/adam-schefter/0c3017048e01c",
+  "teams": [
+   "DEN"
+  ],
+  "facts": {
+   "id": "espn-0c3017048e01c",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50669619",
+  "source": "ESPN",
+  "author": "J.J. Post",
+  "time": "2026-12-03T18:42:19Z",
+  "text": "What inspired the NFL's appearance at Art Basel Miami Beach?. The league's Miami programming will be led by a first look at portrait photographer Andy Gotts' \"GLORIOUS\" series, which will feature a number of NFL greats.",
+  "url": "https://www.espn.com/nfl/story/_/id/50669619/nfl-art-basel-miami-beach",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50669619",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50670789",
+  "source": "ESPN",
+  "author": "ESPN staff",
+  "time": "2026-12-03T16:27:32Z",
+  "text": "NFL players honor foundations and causes close to home with My Cause My Cleats. NFL Weeks 12 and 13 mean special cleats around the league as part of the \"My Cause My Cleats\" campaign.",
+  "url": "https://www.espn.com/nfl/story/_/id/50670789/mycause-mycleats-nfl-2026",
+  "teams": [
+   "ARI",
+   "ATL",
+   "BAL",
+   "BUF",
+   "CAR",
+   "CHI",
+   "CIN",
+   "CLE",
+   "DAL",
+   "DEN",
+   "DET",
+   "GB",
+   "HOU",
+   "IND",
+   "JAX",
+   "KC",
+   "LV",
+   "LAC",
+   "LA",
+   "MIA",
+   "MIN",
+   "NE",
+   "NO",
+   "NYG",
+   "NYJ",
+   "PHI",
+   "PIT",
+   "SF",
+   "SEA",
+   "TB",
+   "TEN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50670789",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50675903",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T16:25:37Z",
+  "text": "Is either Browns RB worth starting in Week 13?. Is either Browns RB worth starting in Week 13?  ",
+  "url": "https://www.espn.com/video/clip/_/id/50675903/isbrowns-rb-worth-starting-week-13",
+  "teams": [
+   "CLE"
+  ],
+  "facts": {
+   "id": "espnnews-50675903",
+   "team": "CLE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50675929",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T16:15:07Z",
+  "text": "Mike Clay outlines the pros and cons of Omarion Hampton in Week 13. Mike Clay outlines the pros and cons of Omarion Hampton in Week 13",
+  "url": "https://www.espn.com/video/clip/_/id/50675929/mike-clay-outlines-pros-cons-omarion-hampton-week-13",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50675929",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50675948",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T16:14:39Z",
+  "text": "What does Stephen A. think of Kayvon Thibodeaux's comments about Kyle Juszczyk?. What does Stephen A. think of Kayvon Thibodeaux's comments about Kyle Juszczyk?",
+  "url": "https://www.espn.com/video/clip/_/id/50675948/what-does-stephen-think-kayvon-thibodeaux-comments-kyle-juszczyk",
+  "teams": [
+   "NYG",
+   "SF"
+  ],
+  "facts": {
+   "id": "espnnews-50675948",
+   "team": "NYG",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50675608",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T16:13:49Z",
+  "text": "How is Bucky Irving affected by Kenny Gainwell heading to IR?. How is Bucky Irving affected by Kenny Gainwell heading to IR?",
+  "url": "https://www.espn.com/video/clip/_/id/50675608/how-bucky-irving-affected-kenny-gainwell-heading-ir",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50675608",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50675685",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T16:13:24Z",
+  "text": "Why Mike Clay has Jared Goff has a lineup lock in Week 13. Why Mike Clay has Jared Goff has a lineup lock in Week 13",
+  "url": "https://www.espn.com/video/clip/_/id/50675685/why-mike-clay-jared-goff-lineup-lock-week-13",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50675685",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50443951",
+  "source": "ESPN",
+  "author": "Eric Moody",
+  "time": "2026-12-03T16:10:23Z",
+  "text": "Chiefs-Rams betting preview: Give edge to defenses in Walker's return?. Odds, analysis and recommended plays to help you bet Thursday's Chiefs-Rams game.",
+  "url": "https://www.espn.com/espn/betting/story/_/id/50443951/nfl-week-13-odds-chiefs-rams-betting-preview-props",
+  "teams": [
+   "KC",
+   "LA"
+  ],
+  "facts": {
+   "id": "espnnews-50443951",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50675695",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T16:09:45Z",
+  "text": "Should fantasy managers roll the dice with Kyle Pitts Sr. in Week 13?. Should fantasy managers roll the dice with Kyle Pitts Sr. in Week 13?",
+  "url": "https://www.espn.com/video/clip/_/id/50675695/should-fantasy-managers-roll-dice-kyle-pitts-sr-week-13",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50675695",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50645025",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-03T16:00:17Z",
+  "text": "NFL Week 13 odds for every game: Nine road teams favored. Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
+  "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals",
+  "teams": [
+   "ARI",
+   "ATL",
+   "BAL",
+   "BUF",
+   "CAR",
+   "CHI",
+   "CIN",
+   "CLE",
+   "DAL",
+   "DEN",
+   "DET",
+   "GB",
+   "HOU",
+   "IND",
+   "JAX",
+   "KC",
+   "LV",
+   "LAC",
+   "LA",
+   "MIA",
+   "MIN",
+   "NE",
+   "NO",
+   "NYG",
+   "NYJ",
+   "PHI",
+   "PIT",
+   "SF",
+   "SEA",
+   "TB",
+   "TEN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50645025",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50646292",
   "source": "ESPN",
   "author": "Mike Clay",
@@ -4635,199 +5182,6 @@
   "facts": {
    "id": "espnnews-50606291",
    "team": "DET",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50453064",
-  "source": "ESPN",
-  "author": "Seth Walder",
-  "time": "2026-11-26T19:55:10Z",
-  "text": "Betting Broncos-Steelers: How will Pittsburgh respond to stunning events?. Odds, analysis and recommended plays to help you bet the day after Thanksgiving game between the Broncos and Steelers.",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50453064/nfl-week-12-odds-broncos-steelers-betting-preview-props",
-  "teams": [
-   "DEN",
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50453064",
-   "team": "DEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-0f6e5a5c6fb6e",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-26T18:41:47.705Z",
-  "text": "Bears ruled out TE Colston Loveland due to a knee injury.",
-  "url": "https://www.espn.com/contributor/adam-schefter/0f6e5a5c6fb6e",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espn-0f6e5a5c6fb6e",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50582822",
-  "source": "ESPN",
-  "author": "NFL Nation, Pamela Maldonado, Eric Moody, Seth Walder",
-  "time": "2026-11-26T18:39:03Z",
-  "text": "2026 NFL Thanksgiving preview: Picks, predictions, schedule, odds, fantasy tips. Eagles-Cowboys and Chiefs-Bills are still on deck. We have the top storylines, bold predictions, stats to know, fantasy/betting nuggets and more.",
-  "url": "https://www.espn.com/nfl/story/_/id/50582822/thanksgiving-games-picks-schedule-fantasy-odds-2026",
-  "teams": [
-   "DAL",
-   "PHI",
-   "KC",
-   "BUF"
-  ],
-  "facts": {
-   "id": "espnnews-50582822",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50597866",
-  "source": "ESPN",
-  "author": "Courtney Cronin",
-  "time": "2026-11-26T17:16:52Z",
-  "text": "How Jeffery Simmons changed the Bears' defensive identity. Simmons' impact isn't just measured by his own numbers, but also by how he has elevated his teammates.",
-  "url": "https://www.espn.com/nfl/story/_/id/50597866/bears-jeffery-simmons-defense-super-bowl",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50597866",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50604663",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T16:11:54Z",
-  "text": "Why Stephen A. is backing the Bills to beat the Chiefs. Why Stephen A. is backing the Bills to beat the Chiefs",
-  "url": "https://www.espn.com/video/clip/_/id/50604663/why-stephen-backing-bills-beat-chiefs",
-  "teams": [
-   "BUF",
-   "KC"
-  ],
-  "facts": {
-   "id": "espnnews-50604663",
-   "team": "BUF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50604695",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T16:11:33Z",
-  "text": "The Steelers are turning to Mason Rudolph to salvage their season. It's not the first time. \u2014 A season on the brink of crumbling. A disgruntled quarterback unhappy with the state of things. A team in need of a jolt.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873083",
-  "teams": [
-   "PIT",
-   "DEN"
-  ],
-  "facts": {
-   "id": "espnnews-50604695",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50576889",
-  "source": "ESPN",
-  "author": "Brianna Williams",
-  "time": "2026-11-26T16:01:10Z",
-  "text": "Friday Night Lights,' 'Ted Lasso' top poll ranking 21st-century sports shows. A Seton Hall poll crowns America's favorite modern fictional sports TV series.\ufeff",
-  "url": "https://www.espn.com/espn/story/_/id/50576889/top-fictional-sports-series-21st-century",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50576889",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50604476",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T15:49:43Z",
-  "text": "Stephen A. passionately defends Aaron Rodgers over Mike McCarthy comments. Stephen A. passionately defends Aaron Rodgers over Mike McCarthy comments  ",
-  "url": "https://www.espn.com/video/clip/_/id/50604476/stephen-passionately-defends-aaron-rodgers-mike-mccarthy-comments",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50604476",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50604497",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-26T15:37:03Z",
-  "text": "'He's got to go!' Stephen A. implores Steelers to move on from Mike McCarthy. 'He's got to go!' Stephen A. implores Steelers to move on from Mike McCarthy",
-  "url": "https://www.espn.com/video/clip/_/id/50604497/got-go-stephen-implores-steelers-move-mike-mccarthy",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50604497",
-   "team": "PIT",
    "player": null,
    "position": null,
    "status": "other",
