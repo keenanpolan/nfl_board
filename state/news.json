@@ -1,5 +1,1041 @@
 [
  {
+  "id": "espnnews-50686648",
+  "source": "ESPN",
+  "author": "Nick Wagoner",
+  "time": "2026-12-04T21:16:57Z",
+  "text": "49ers QB Brock Purdy (ankle) 'good to go' vs. Giants, says Kyle Shanahan. 49ers head coach Kyle Shanahan says QB Brock Purdy is \"good to go\" against the Giants after missing last week's game with an ankle injury.",
+  "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
+  "teams": [
+   "SF"
+  ],
+  "facts": {
+   "id": "espnnews-50686648",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50677030",
+  "source": "ESPN",
+  "author": "Nick Wagoner",
+  "time": "2026-12-04T21:12:16Z",
+  "text": "Do the 49ers have the best red zone offense ever? Here's what the numbers say. The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
+  "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
+  "teams": [
+   "SF"
+  ],
+  "facts": {
+   "id": "espnnews-50677030",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-ecf43a25718dd",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-04T21:04:58.698Z",
+  "text": "Giants ruled out RB Cam Skattebo (calf) for Sunday\u2019s game against the 49ers, and are listing Malik Nabers (heel) as questionable.",
+  "url": "https://www.espn.com/contributor/adam-schefter/ecf43a25718dd",
+  "teams": [
+   "SF",
+   "NYG"
+  ],
+  "facts": {
+   "id": "espn-ecf43a25718dd",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50686423",
+  "source": "ESPN",
+  "author": "Ben Baby",
+  "time": "2026-12-04T21:01:49Z",
+  "text": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns. Bengals QB Joe Burrow and WR Tee Higgins are listed as questionable, but coach Zac Taylor says he \"feels good\" about the pair's chances to play against the Browns.",
+  "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+  "teams": [
+   "CIN"
+  ],
+  "facts": {
+   "id": "espnnews-50686423",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "questionable",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50686323",
+  "source": "ESPN",
+  "author": "Courtney Cronin",
+  "time": "2026-12-04T20:50:47Z",
+  "text": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury. The Bears will be without tight end Colston Loveland and have listed right tackle Darnell Wright and cornerback Kyler Gordon as questionable against the Jaguars.",
+  "url": "https://www.espn.com/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable",
+  "teams": [
+   "CHI"
+  ],
+  "facts": {
+   "id": "espnnews-50686323",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "questionable",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-21aa79b3c2a1d",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-04T20:49:36.508Z",
+  "text": "49ers QB Brock Purdy will start Sunday\u2019s game vs. the Giants.\n\n49ers WR Deebo Samuel is out Sunday.",
+  "url": "https://www.espn.com/contributor/adam-schefter/21aa79b3c2a1d",
+  "teams": [
+   "SF",
+   "NYG"
+  ],
+  "facts": {
+   "id": "espn-21aa79b3c2a1d",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "will start",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50686132",
+  "source": "ESPN",
+  "author": "Marc Raimondi",
+  "time": "2026-12-04T20:23:35Z",
+  "text": "Falcons' Michael Penix getting MRI on back, iffy vs. Lions. Falcons QB Michael Penix Jr. is getting an MRI for a \"back thing\" and is questionable for Sunday's game vs. Detroit. Andy Dalton will start if Penix can't go.",
+  "url": "https://www.espn.com/nfl/story/_/id/50686132/falcons-michael-penix-getting-mri-back-iffy-vs-lions",
+  "teams": [
+   "ATL",
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50686132",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "will start",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50686168",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T20:14:58Z",
+  "text": "Sources: Seahawks QB Drew Lock to have elbow surgery, out for rest of 2026. Drew Lock is scheduled to undergo a season-ending elbow tendon repair next week, sources told ESPN and NFL Network, giving the quarterback a recovery time frame to throw before next season's OTAs.",
+  "url": "https://www.espn.com/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season",
+  "teams": [
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50686168",
+   "team": "SEA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50686296",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T20:13:37Z",
+  "text": "Pat McAfee bummed out by Drew Lock's season-ending injury. Pat McAfee bummed out by Drew Lock's season-ending injury",
+  "url": "https://www.espn.com/video/clip/_/id/50686296/pat-mcafee-bummed-drew-lock-season-ending-injury",
+  "teams": [
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50686296",
+   "team": "SEA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50685354",
+  "source": "ESPN",
+  "author": "Tim McManus",
+  "time": "2026-12-04T19:46:08Z",
+  "text": "NFLPA, NFL launch review of Jalen Hurts' medical diagnosis. The NFLPA and the NFL have launched a joint review of the events surrounding Jalen Hurts' diagnosis before and after the Eagles' game vs. the Jaguars in London.",
+  "url": "https://www.espn.com/nfl/story/_/id/50685354/nflpa-nfl-launch-review-jalen-hurts-medical-diagnosis",
+  "teams": [
+   "PHI"
+  ],
+  "facts": {
+   "id": "espnnews-50685354",
+   "team": "PHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50686173",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T19:45:28Z",
+  "text": "Rapoport: NFL, NFLPA launching review into Jalen Hurts' medical diagnosis. Rapoport: NFL, NFLPA launching review into Jalen Hurts' medical diagnosis",
+  "url": "https://www.espn.com/video/clip/_/id/50686173/nfl-nflpa-launching-review-jalen-hurts-medical-diagnosis",
+  "teams": [
+   "PHI"
+  ],
+  "facts": {
+   "id": "espnnews-50686173",
+   "team": "PHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50686026",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T19:35:46Z",
+  "text": "Cowboys vs. Seahawks: Where to watch 'Monday Night Football'. Here's what to know about the Week 13 matchup.",
+  "url": "https://www.espn.com/nfl/story/_/id/50686026/cowboys-vs-seahawks-watch-monday-night-football-week-13",
+  "teams": [
+   "DAL",
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50686026",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-958cb86467c64",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-04T19:28:09.709Z",
+  "text": "Seahawks QB Drew Lock is scheduled to undergo a season-ending elbow tendon repair next week, per @RapSheet and me. The recovery time frame allows him to start throwing a ball before OTAs begin.",
+  "url": "https://www.espn.com/contributor/adam-schefter/958cb86467c64",
+  "teams": [
+   "SEA"
+  ],
+  "facts": {
+   "id": "espn-958cb86467c64",
+   "team": "SEA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50685129",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T19:01:10Z",
+  "text": "Why Swagu 'leans heavily' toward a Bears win over Jags. Why Swagu 'leans heavily' toward a Bears win over Jags",
+  "url": "https://www.espn.com/video/clip/_/id/50685129/why-swagu-leans-heavily-bears-win-jags",
+  "teams": [
+   "CHI"
+  ],
+  "facts": {
+   "id": "espnnews-50685129",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50685826",
+  "source": "ESPN",
+  "author": "Josh Weinfuss",
+  "time": "2026-12-04T18:55:12Z",
+  "text": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out. Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start.",
+  "url": "https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
+  "teams": [
+   "ARI"
+  ],
+  "facts": {
+   "id": "espnnews-50685826",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-dc6051b0056cd",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-04T18:32:00.598Z",
+  "text": "Falcons are listing QB Michael Penix Jr. as questionable for Sunday\u2019s game against Detroit due to a back injury. If he cannot start, Andy Dalton would replace him.",
+  "url": "https://www.espn.com/contributor/adam-schefter/dc6051b0056cd",
+  "teams": [
+   "DET",
+   "ATL"
+  ],
+  "facts": {
+   "id": "espn-dc6051b0056cd",
+   "team": "DET",
+   "player": null,
+   "position": null,
+   "status": "questionable",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50685450",
+  "source": "ESPN",
+  "author": "Turron Davenport",
+  "time": "2026-12-04T17:58:26Z",
+  "text": "Titans shut down Chimere Dike, say WR to have shoulder surgery. Chimere Dike, injured on a punt return last week against the Jaguars, will undergo shoulder surgery and miss the rest of the season, coach Robert Saleh said.",
+  "url": "https://www.espn.com/nfl/story/_/id/50685450/titans-wr-chimere-dike-season-shoulder-injury",
+  "teams": [
+   "TEN"
+  ],
+  "facts": {
+   "id": "espnnews-50685450",
+   "team": "TEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50656073",
+  "source": "ESPN",
+  "author": "Tom Schad",
+  "time": "2026-12-04T17:16:52Z",
+  "text": "The strange case of the NFL player who never was. For years, Uras Agee IV portrayed himself as an NFL player. He had the helmet, the ring, the playbook. There was just one problem: He wasn't an NFL player.",
+  "url": "https://www.espn.com/nfl/story/_/id/50656073/uras-agee-iv-ruse-nfl-player-social-media",
+  "teams": [
+   "TB",
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50656073",
+   "team": "TB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50679746",
+  "source": "ESPN",
+  "author": "Michael DiRocco",
+  "time": "2026-12-04T17:00:04Z",
+  "text": "Injured Jaguars hope to find a way to win in Week 13 vs. the 9-2 Bears. Jacksonville is struggling with injuries and entering a test against the Bears in Week 13. Can they pull through and stay near the top of the AFC standings?",
+  "url": "https://www.espn.com/nfl/story/_/id/50679746/injured-jaguars-enter-big-game-vs-bears-week-13",
+  "teams": [
+   "JAX"
+  ],
+  "facts": {
+   "id": "espnnews-50679746",
+   "team": "JAX",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-a62c9ebfe9580",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-04T16:58:48.627Z",
+  "text": "The NFLPA and the NFL officially have kicked off the independent investigation of the events surrounding Jalen Hurts\u2019 medical diagnosis leading into in the Eagles\u2019 Week 5 game in London. The review will be run by three independent medical experts, and their findings and recommendations will be shared at the conclusion of the investigation.",
+  "url": "https://www.espn.com/contributor/adam-schefter/a62c9ebfe9580",
+  "teams": [
+   "PHI"
+  ],
+  "facts": {
+   "id": "espn-a62c9ebfe9580",
+   "team": "PHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50684973",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T16:50:11Z",
+  "text": "Mike Clay \u2018optimistic\u2019 over Josh Downs\u2019 fantasy outlook. Mike Clay \u2018optimistic\u2019 over Josh Downs\u2019 fantasy outlook",
+  "url": "https://www.espn.com/video/clip/_/id/50684973/mike-clay-optimistic-josh-downs-fantasy-outlook",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50684973",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50685230",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T16:44:02Z",
+  "text": "Dak to leave Dallas? Orlovsky wonders if Prescott craves 'winning' elsewhere. Dak to leave Dallas? Orlovsky wonders if Prescott craves 'winning' elsewhere",
+  "url": "https://www.espn.com/video/clip/_/id/50685230/dak-leave-dallas-orlovsky-wonders-prescott-craves-winning-elsewhere",
+  "teams": [
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50685230",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50648493",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-04T16:41:55Z",
+  "text": "Fantasy football rankings for Week 13: Kicker. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648493/nfl-fantasy-football-rankings-2026-k-kicker",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50648493",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50685176",
+  "source": "ESPN",
+  "author": "Mike Clay",
+  "time": "2026-12-04T16:27:26Z",
+  "text": "DraftKings DFS cheat sheet: Best values for Sunday's main slate. Build a winning DFS lineup with our DraftKings NFL Week 13 cheat sheet identifying the best stacks and values",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50685176/draftkings-nfl-dfs-values-week-13",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50685176",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50685022",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T16:21:28Z",
+  "text": "Yates 'incredibly optimistic' about Kenneth Walker III for fantasy playoffs. Yates 'incredibly optimistic' about Kenneth Walker III for fantasy playoffs",
+  "url": "https://www.espn.com/video/clip/_/id/50685022/yates-incredibly-optimistic-kenneth-walker-iii-fantasy-playoffs",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50685022",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50684951",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T16:12:42Z",
+  "text": "Why it\u2019s hard to bench Jaylen Warren in fantasy. Why it\u2019s hard to bench Jaylen Warren in fantasy",
+  "url": "https://www.espn.com/video/clip/_/id/50684951/why-its-hard-bench-jaylen-warren-fantasy",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50684951",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50685050",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T16:12:23Z",
+  "text": "Why Joe Milton III could be a nice short-term fantasy QB. Why Joe Milton III could be a nice short-term fantasy QB",
+  "url": "https://www.espn.com/video/clip/_/id/50685050/why-joe-milton-iii-nice-short-term-fantasy-qb",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50685050",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50644668",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T16:10:57Z",
+  "text": "Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks?. Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+  "url": "https://www.espn.com/espn/betting/story/_/id/50644668/nfl-week-13-betting-odds-props-early-picks-predictions",
+  "teams": [
+   "DAL",
+   "MIN"
+  ],
+  "facts": {
+   "id": "espnnews-50644668",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50684958",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T16:09:15Z",
+  "text": "Dopp: Jalen Coker is a risky flex option if you roll with him. Dopp: Jalen Coker is a risky flex option if you roll with him",
+  "url": "https://www.espn.com/video/clip/_/id/50684958/jalen-coker-risky-flex-option-roll-him",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50684958",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50664784",
+  "source": "ESPN",
+  "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+  "time": "2026-12-04T16:04:23Z",
+  "text": "NFL Week 13 preview: Picks, predictions, schedule, betting odds, fantasy tips. 49ers at Giants? Jaguars at Bears? Jahmyr Gibbs vs. Bijan Robinson? We have picks, predictions and more for 13 remaining NFL games this weekend.",
+  "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026",
+  "teams": [
+   "NYG",
+   "DET",
+   "TB",
+   "ATL",
+   "PIT",
+   "NYJ",
+   "BUF",
+   "CIN",
+   "CLE",
+   "MIA",
+   "IND",
+   "LV",
+   "NE",
+   "ARI",
+   "NO",
+   "CAR",
+   "JAX",
+   "TEN",
+   "DEN",
+   "SF",
+   "SEA",
+   "LA",
+   "MIN",
+   "DAL",
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50664784",
+   "team": "NYG",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50672149",
+  "source": "ESPN",
+  "author": "Ben Solak, Seth Walder, Matt Bowen and Mike Clay",
+  "time": "2026-12-04T15:55:03Z",
+  "text": "Week 13 betting preview: Analysis, best bets, TD predictions for Sunday. Our experts dive into the odds and player props for Week 13 and offer their betting tips and favorite plays.",
+  "url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+  "teams": [
+   "CHI",
+   "JAX",
+   "MIN",
+   "DET",
+   "GB",
+   "CIN",
+   "DEN",
+   "BUF"
+  ],
+  "facts": {
+   "id": "espnnews-50672149",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50676368",
+  "source": "ESPN",
+  "author": "Dan Graziano",
+  "time": "2026-12-04T15:45:25Z",
+  "text": "Renaming all 60 Super Bowl MVP award winners: Who should have won every year?. Did Tom Brady deserve to win over Malcolm Butler in Super Bowl XLIX? Was Peyton Manning the real MVP in Super Bowl XLII? What about Kenneth Walker last season?",
+  "url": "https://www.espn.com/nfl/story/_/id/50676368/super-bowl-mvp-redo-real-winners-award-every-year",
+  "teams": [
+   "KC",
+   "LV",
+   "TB",
+   "PIT",
+   "CHI",
+   "NYG",
+   "NYJ",
+   "PHI",
+   "NO",
+   "IND",
+   "NE",
+   "BAL",
+   "DAL",
+   "DEN",
+   "GB",
+   "LA",
+   "MIA",
+   "SF",
+   "SEA",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50676368",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50684733",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T15:35:34Z",
+  "text": "Chris Canty adamant Chiefs are still the 'team to beat' in the AFC. Chris Canty adamant Chiefs are still the 'team to beat' in the AFC",
+  "url": "https://www.espn.com/video/clip/_/id/50684733/chris-canty-adamant-chiefs-team-beat-afc",
+  "teams": [
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50684733",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50684414",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T14:55:45Z",
+  "text": "Adrian \"All Day\" Peterson inducted into ESPN Fantasy Football Hall of Fame. Adrian Peterson his 15-year career with the fifth-most fantasy points among running backs during the ESPN era",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50684414/fantasy-football-hall-fame-adrian-peterson",
+  "teams": [
+   "MIN"
+  ],
+  "facts": {
+   "id": "espnnews-50684414",
+   "team": "MIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50648261",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-04T14:51:43Z",
+  "text": "Fantasy football rankings for Week 13: Wide receiver. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648261/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50648261",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50648044",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-04T14:51:25Z",
+  "text": "Fantasy football rankings for Week 13: Running back. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648044/nfl-fantasy-football-rankings-2026-rb-running-back",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50648044",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50647884",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-04T14:51:04Z",
+  "text": "Fantasy football rankings for Week 13: Quarterback. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50647884/nfl-fantasy-football-rankings-2026-qb-quarterback",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50647884",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50648358",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-04T14:50:38Z",
+  "text": "Fantasy football rankings for Week 13: Tight end. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648358/nfl-fantasy-football-rankings-2026-te-tight-end",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50648358",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50648539",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-04T14:50:14Z",
+  "text": "Fantasy football rankings for Week 13: D/ST. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648539/nfl-fantasy-football-rankings-2026-dst-defense",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50648539",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50648638",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-04T14:49:07Z",
+  "text": "Fantasy football rankings for Week 13: IDP. Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648638/nfl-fantasy-football-rankings-2026-idp",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50648638",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50684305",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T14:23:57Z",
+  "text": "Does the Steelers' locker room believe in Mason Rudolph?. Does the Steelers' locker room believe in Mason Rudolph?",
+  "url": "https://www.espn.com/video/clip/_/id/50684305/does-steelers-locker-room-believe-mason-rudolph",
+  "teams": [
+   "PIT"
+  ],
+  "facts": {
+   "id": "espnnews-50684305",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50674973",
+  "source": "ESPN",
+  "author": "Matt Bowen",
+  "time": "2026-12-04T14:15:48Z",
+  "text": "Fantasy football last-minute pickups: Lemon, Perine among top candidates. Matt Bowen provides potential streamers or late fill-ins if injuries or bye weeks are affecting your roster.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50674973",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50684041",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-04T13:27:43Z",
+  "text": "'Hasta la vista, baby': Donte Whitner dismisses playoffs for Rams. 'Hasta la vista, baby': Donte Whitner dismisses playoffs for Rams",
+  "url": "https://www.espn.com/video/clip/_/id/50684041/donte-whitner-dismisses-playoffs-rams",
+  "teams": [
+   "LA"
+  ],
+  "facts": {
+   "id": "espnnews-50684041",
+   "team": "LA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50675257",
+  "source": "ESPN",
+  "author": "Eric Moody",
+  "time": "2026-12-04T11:34:31Z",
+  "text": "Need fantasy football lineup advice? Join our live Q&A, noon ET. ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50675257/fantasy-football-start-sit-lineup-advice-week-13",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50675257",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50675534",
+  "source": "ESPN",
+  "author": "Adam Rank",
+  "time": "2026-12-04T11:11:39Z",
+  "text": "What to know for Week 13: Trust Darnold, Odunze as fantasy starters. It's the last week of the fantasy regular season, so here's everything you need to know to set your lineup.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50675534/fantasy-football-lineup-sit-start-nfl-week-13",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50675534",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50678526",
+  "source": "ESPN",
+  "author": "Eric Karabell",
+  "time": "2026-12-04T11:10:15Z",
+  "text": "Don't be surprised if Stroud finishes as QB 2, Cousins leads two teams in TD passes. Keep an eye on these players in Week 13, including Zach Charbonnet's usage and Sam Roush's emergence.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50678526/fantasy-football-start-sit-sleepers-breakouts-nfl-week-13",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50678526",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-49794361",
+  "source": "ESPN",
+  "author": "ESPN staff",
+  "time": "2026-12-04T11:00:02Z",
+  "text": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12. ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
+  "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+  "teams": [
+   "ARI",
+   "ATL",
+   "BAL",
+   "BUF",
+   "CAR",
+   "CIN",
+   "CLE",
+   "DAL",
+   "DEN",
+   "DET",
+   "HOU",
+   "KC",
+   "LV",
+   "LAC",
+   "MIA",
+   "MIN",
+   "NE",
+   "NO",
+   "NYG",
+   "NYJ",
+   "PHI",
+   "PIT",
+   "SF",
+   "SEA",
+   "TB",
+   "TEN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-49794361",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50682463",
   "source": "ESPN",
   "author": "Nate Taylor",
@@ -4719,467 +5755,6 @@
   "facts": {
    "id": "espnnews-50614218",
    "team": "BAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50612050",
-  "source": "ESPN",
-  "author": "Michael Dirocco",
-  "time": "2026-11-27T21:08:03Z",
-  "text": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday. Jaguars wide receiver Parker Washington (shoulder) and running back Bhayshul Tuten (foot/ankle) have both been ruled out for Sunday's game against the Titans.",
-  "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
-  "teams": [
-   "JAX"
-  ],
-  "facts": {
-   "id": "espnnews-50612050",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50613922",
-  "source": "ESPN",
-  "author": "Katherine Terrell",
-  "time": "2026-11-27T21:01:47Z",
-  "text": "Saints rule TE Juwan Johnson out vs. Bengals; TE Noah Fant questionable. The Saints ruled out tight end Juwan Johnson with a hamstring and wrist injuries while backup Noah Fant is questionable with a calf injury vs. the Bengals.",
-  "url": "https://www.espn.com/nfl/story/_/id/50613922/saints-rule-te-johnson-vs-bengals-te-fant-questionable",
-  "teams": [
-   "NO"
-  ],
-  "facts": {
-   "id": "espnnews-50613922",
-   "team": "NO",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50612845",
-  "source": "ESPN",
-  "author": "Josh Weinfuss",
-  "time": "2026-11-27T20:50:14Z",
-  "text": "Cardinals to start QB Josh Johnson again with Carson Beck (back spasms) out. Cardinals rookie QB Carson Beck will miss a second straight game as he recovers from back spasms, paving the way for veteran Josh Johnson to start vs. the Commanders.",
-  "url": "https://www.espn.com/nfl/story/_/id/50612845/cardinals-start-qb-johnson-again-beck-back-spasms-out",
-  "teams": [
-   "ARI"
-  ],
-  "facts": {
-   "id": "espnnews-50612845",
-   "team": "ARI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50612564",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-27T18:16:47Z",
-  "text": "Sources: Bears' Colston Loveland awaiting second opinion on knee. The Bears are holding off on placing Colston Loveland on injured reserve while the injured tight end gets a second opinion on his left knee, sources told ESPN",
-  "url": "https://www.espn.com/nfl/story/_/id/50612564/sources-bears-expected-place-te-colston-loveland-knee-ir",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50612564",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-e383b70a26fe2",
-  "source": "ESPN",
-  "author": "Ian Rapoport",
-  "time": "2026-11-27T17:17:14.408Z",
-  "text": "Bears star TE Colston Loveland suffered a knee sprain based on the initial diagnosis, sources say. Colleague Adam Schefter reports Loveland is expected to land on IR, with hopes he\u2019s back at the end of the regular season.",
-  "url": "https://www.espn.com/contributor/ian-rapoport/e383b70a26fe2",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espn-e383b70a26fe2",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "injured reserve",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espn-cfc5a0d983073",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-27T17:08:59.826Z",
-  "text": "The knee injury that Bears TE Colston Loveland suffered on Thanksgiving vs. the Lions is expected to land him on injured reserve, which would sideline him a minimum of four weeks, per sources. There still is additional testing to be done, but the current belief is that Loveland could return later this season.",
-  "url": "https://www.espn.com/contributor/adam-schefter/cfc5a0d983073",
-  "teams": [
-   "DET",
-   "CHI"
-  ],
-  "facts": {
-   "id": "espn-cfc5a0d983073",
-   "team": "DET",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50612051",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-27T15:55:33Z",
-  "text": "What will Jaguars do with Parker Washington out week-to-week?. What will Jaguars do with Parker Washington out week-to-week?",
-  "url": "https://www.espn.com/video/clip/_/id/50612051/what-jaguars-do-parker-washington-week-week",
-  "teams": [
-   "JAX"
-  ],
-  "facts": {
-   "id": "espnnews-50612051",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50611994",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-27T15:41:33Z",
-  "text": "Players or coaches: Who's to blame for Cowboys' D?. Players or coaches: Who's to blame for Cowboys' D?",
-  "url": "https://www.espn.com/video/clip/_/id/50611994/blame-cowboys-d",
-  "teams": [
-   "DAL"
-  ],
-  "facts": {
-   "id": "espnnews-50611994",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50609153",
-  "source": "ESPN",
-  "author": "Ben Solak",
-  "time": "2026-11-27T15:23:37Z",
-  "text": "Thanksgiving NFL football had it all: Comebacks, walk-offs and plenty of points. Three go-ahead scores in the final minute? Two comebacks from double-digit deficits? And 174 combined points across the three games? Yeah, Thursday was awesome.",
-  "url": "https://www.espn.com/nfl/story/_/id/50609153/thanksgiving-games-bears-lions-eagles-cowboys-bills-chiefs",
-  "teams": [
-   "CHI",
-   "DET",
-   "PHI",
-   "DAL",
-   "BUF",
-   "KC"
-  ],
-  "facts": {
-   "id": "espnnews-50609153",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50607115",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-27T15:00:08Z",
-  "text": "Playoff hero Patrick Jeffers is now in the ESPN fantasy football Hall of Fame. For five weeks at the end of 1999, Patrick Jeffers was was a fantasy football league winner, highlighted by a 33-point effort in Week 16.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50607115/fantasy-football-hall-fame-patrick-jeffers",
-  "teams": [
-   "CAR"
-  ],
-  "facts": {
-   "id": "espnnews-50607115",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50595313",
-  "source": "ESPN",
-  "author": "Jeff Legwold",
-  "time": "2026-11-27T14:58:48Z",
-  "text": "Best friends Pat Surtain II, Jaylen Waddle ecstatic about reuniting on Broncos. Surtain and Waddle bonded immediately at Alabama six years ago and have embraced the chance to play together again in Denver on a team with Super Bowl hopes.",
-  "url": "https://www.espn.com/nfl/story/_/id/50595313/pat-surtain-ii-jaylen-waddle-broncos-alabama-best-friends",
-  "teams": [
-   "DEN"
-  ],
-  "facts": {
-   "id": "espnnews-50595313",
-   "team": "DEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50182998",
-  "source": "ESPN",
-  "author": "Mel Kiper Jr.",
-  "time": "2026-11-27T14:49:00Z",
-  "text": "2027 NFL draft Big Board rankings: Mel Kiper's top 25 prospects, best by position. Three quarterbacks who could go early? Big changes in the rankings? Mel Kiper Jr. stacks the best players on the 2027 draft board as of late November.",
-  "url": "https://www.espn.com/nfl/draft2027/story/_/id/50182998/2027-nfl-draft-rankings-kiper-big-board-top-prospects",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50182998",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50593359",
-  "source": "ESPN",
-  "author": "Eric Moody",
-  "time": "2026-11-27T14:12:21Z",
-  "text": "Need fantasy football trade deadline advice? Join our live Q&A, noon ET. ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50593359/fantasy-football-start-sit-lineup-advice-week-12",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50593359",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-40699880",
-  "source": "ESPN",
-  "author": "ESPN Fantasy",
-  "time": "2026-11-27T14:10:07Z",
-  "text": "Fantasy buzz: Joe Milton, Jahmyr Gibbs served up a fantasy feast on Thanksgiving. What a fantasy football feast we saw on Thursday! Adam Rank breaks it all down.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-40699880",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-49797082",
-  "source": "ESPN",
-  "author": "ESPN Fantasy",
-  "time": "2026-11-27T13:58:08Z",
-  "text": "Fantasy football rankings Week 12: PPR and superflex. Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-49797082",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50609968",
-  "source": "ESPN",
-  "author": "Nate Taylor",
-  "time": "2026-11-27T13:50:21Z",
-  "text": "Rashee Rice, Chiefs believe he caught pivotal 3rd-down pass late vs. Bills. WR Rashee Rice -- along with several members of the Chiefs -- felt he caught the ball on a pivotal third-down pass with less than two minutes left at the Bills.",
-  "url": "https://www.espn.com/nfl/story/_/id/50609968/rashee-rice-chiefs-believe-caught-pivotal-3rd-pass",
-  "teams": [
-   "KC"
-  ],
-  "facts": {
-   "id": "espnnews-50609968",
-   "team": "KC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50611328",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-27T13:26:43Z",
-  "text": "Hawkins: The season is over for the Dallas Cowboys. Hawkins: The season is over for the Dallas Cowboys",
-  "url": "https://www.espn.com/video/clip/_/id/50611328/season-the-dallas-cowboys",
-  "teams": [
-   "DAL"
-  ],
-  "facts": {
-   "id": "espnnews-50611328",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50609180",
-  "source": "ESPN",
-  "author": "Brady Henderson",
-  "time": "2026-11-27T12:02:29Z",
-  "text": "Why the Seahawks are turning back to quarterback Sam Darnold vs. the 49ers. Drew Lock has been 'fantastic' filling in for Darnold, who has struggled with injuries but is on track to face 9-1 San Francisco on Sunday.",
-  "url": "https://www.espn.com/nfl/story/_/id/50609180/why-seahawks-starting-qb-sam-darnold-49ers-week-12",
-  "teams": [
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50609180",
-   "team": "SEA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50587851",
-  "source": "ESPN",
-  "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-  "time": "2026-11-27T11:48:57Z",
-  "text": "NFL Week 12 preview: Picks, predictions, schedule, betting odds, fantasy tips. Seahawks vs. 49ers? Kirk Cousins against Atlanta? There are 12 more games in Week 12, and we have picks, predictions and more for all of them.",
-  "url": "https://www.espn.com/nfl/story/_/id/50587851/week-12-picks-predictions-schedule-fantasy-odds-2026",
-  "teams": [
-   "NYG",
-   "DET",
-   "TB",
-   "ATL",
-   "PIT",
-   "NYJ",
-   "BUF",
-   "CIN",
-   "CLE",
-   "MIA",
-   "IND",
-   "LV",
-   "NE",
-   "ARI",
-   "NO",
-   "CAR",
-   "JAX",
-   "TEN",
-   "DEN",
-   "SF",
-   "SEA",
-   "LA",
-   "MIN",
-   "DAL",
-   "KC"
-  ],
-  "facts": {
-   "id": "espnnews-50587851",
-   "team": "NYG",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50607390",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-27T11:46:44Z",
-  "text": "DraftKings DFS cheat sheet: Best values for Sunday's main slate. Build a winning DFS lineup with our DraftKings NFL Week 12 cheat sheet identifying the best stacks and values",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50607390/draftkings-nfl-dfs-values-week-12",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50607390",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50582755",
-  "source": "ESPN",
-  "author": "Nick Wagoner",
-  "time": "2026-11-27T11:00:13Z",
-  "text": "Can the 49ers lock up the NFC West after exceeding preseason expectations?. The 49ers are 9-1, and two of their next three games are against the Seahawks (6-4) and Rams (7-4) at home.",
-  "url": "https://www.espn.com/nfl/story/_/id/50582755/san-francisco-49ers-nfc-west-playoffs-seeding",
-  "teams": [
-   "SF"
-  ],
-  "facts": {
-   "id": "espnnews-50582755",
-   "team": "SF",
    "player": null,
    "position": null,
    "status": "other",
