@@ -1,5 +1,336 @@
 [
  {
+  "id": "espnnews-50694733",
+  "source": "ESPN",
+  "author": "Brady Henderson",
+  "time": "2026-12-05T21:03:13Z",
+  "text": "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms. Seahawks rookie running back Jadarian Price will miss the rest of the season after he suffered a torn ACL in practice Thursday, a source confirmed to ESPN.",
+  "url": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
+  "teams": [
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50694733",
+   "team": "SEA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50693361",
+  "source": "ESPN",
+  "author": "John Keim",
+  "time": "2026-12-05T21:02:16Z",
+  "text": "Sources: Commanders not adding Brandon Aiyuk off practice squad. Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter.",
+  "url": "https://www.espn.com/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad",
+  "teams": [
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50693361",
+   "team": "WAS",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50693489",
+  "source": "ESPN",
+  "author": "Mike Garafolo",
+  "time": "2026-12-05T20:15:37Z",
+  "text": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury. Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
+  "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+  "teams": [
+   "NO"
+  ],
+  "facts": {
+   "id": "espnnews-50693489",
+   "team": "NO",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-97cd424a2326d",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-05T20:06:17.99Z",
+  "text": "Seahawks rookie RB Jadarian Price tore his ACL during Thursday\u2019s practice and is now out for the season, per source.",
+  "url": "https://www.espn.com/contributor/adam-schefter/97cd424a2326d",
+  "teams": [
+   "SEA"
+  ],
+  "facts": {
+   "id": "espn-97cd424a2326d",
+   "team": "SEA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50693720",
+  "source": "ESPN",
+  "author": "Mike Reiss",
+  "time": "2026-12-05T19:14:22Z",
+  "text": "Source: Patriots to activate WR Romeo Doubs (scapula) from IR. The Patriots plan to activate wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills, a source told ESPN's Jeremy Fowler.",
+  "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
+  "teams": [
+   "NE"
+  ],
+  "facts": {
+   "id": "espnnews-50693720",
+   "team": "NE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50693557",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-05T18:49:56Z",
+  "text": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers. Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers, sources told ESPN and NFL Network.",
+  "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers",
+  "teams": [
+   "LAC"
+  ],
+  "facts": {
+   "id": "espnnews-50693557",
+   "team": "LAC",
+   "player": null,
+   "position": null,
+   "status": "will start",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-e5462395b6b68",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-05T18:12:41.199Z",
+  "text": "Chargers QB Justin Herbert, listed as questionable for Sunday due to his concussion, will start  vs. the Buccaneers, per @rapsheet and me.",
+  "url": "https://www.espn.com/contributor/adam-schefter/e5462395b6b68",
+  "teams": [
+   "TB",
+   "LAC"
+  ],
+  "facts": {
+   "id": "espn-e5462395b6b68",
+   "team": "TB",
+   "player": null,
+   "position": null,
+   "status": "will start",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50692102",
+  "source": "ESPN",
+  "author": "Michael Dirocco",
+  "time": "2026-12-05T16:32:39Z",
+  "text": "Jaguars sign safety Jessie Bates to 3-year, $66M extension. The Jaguars have signed safety Jessie Bates III to a three-year contract extension worth $66 million, Bates' agent told ESPN's Adam Schefter.",
+  "url": "https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension",
+  "teams": [
+   "JAX"
+  ],
+  "facts": {
+   "id": "espnnews-50692102",
+   "team": "JAX",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-bb57ba8dd82c2",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-05T14:37:22.627Z",
+  "text": "The Jaguars have signed newly-acquired safety Jessie Bates to a 3 year deal worth $66 million that includes $36.25M guaranteed, per source.",
+  "url": "https://www.espn.com/contributor/adam-schefter/bb57ba8dd82c2",
+  "teams": [
+   "JAX"
+  ],
+  "facts": {
+   "id": "espn-bb57ba8dd82c2",
+   "team": "JAX",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50684679",
+  "source": "ESPN",
+  "author": "Mike Kaye",
+  "time": "2026-12-05T11:41:31Z",
+  "text": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?. Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+  "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch",
+  "teams": [
+   "CAR"
+  ],
+  "facts": {
+   "id": "espnnews-50684679",
+   "team": "CAR",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50678575",
+  "source": "ESPN",
+  "author": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
+  "time": "2026-12-05T11:34:34Z",
+  "text": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more. Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+  "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
+  "teams": [
+   "CAR",
+   "CLE",
+   "LAC",
+   "HOU",
+   "GB",
+   "TEN",
+   "JAX",
+   "NYG",
+   "TB",
+   "WAS",
+   "BUF",
+   "DET",
+   "ATL",
+   "NO"
+  ],
+  "facts": {
+   "id": "espnnews-50678575",
+   "team": "CAR",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50686588",
+  "source": "ESPN",
+  "author": "Ben Baby",
+  "time": "2026-12-05T11:00:10Z",
+  "text": "Bengals' Joe Burrow navigates ankle injury like wily vet. Joe Burrow has dealt with enough injuries in his career to know when something is worth worrying about.",
+  "url": "https://www.espn.com/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle",
+  "teams": [
+   "CIN"
+  ],
+  "facts": {
+   "id": "espnnews-50686588",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50687174",
+  "source": "ESPN",
+  "author": "Eric Woodyard",
+  "time": "2026-12-05T11:00:08Z",
+  "text": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top. The NFL's newest running back rivalry is reminiscent of one of the classics: Barry Sanders vs. Emmitt Smith. And the Hall of Fame RBs agree.",
+  "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
+  "teams": [
+   "DAL",
+   "DET",
+   "ATL"
+  ],
+  "facts": {
+   "id": "espnnews-50687174",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50675566",
+  "source": "ESPN",
+  "author": "Ryan McFadden",
+  "time": "2026-12-05T11:00:03Z",
+  "text": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'. The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+  "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats",
+  "teams": [
+   "LV"
+  ],
+  "facts": {
+   "id": "espnnews-50675566",
+   "team": "LV",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50677208",
+  "source": "ESPN",
+  "author": "Nick Suss",
+  "time": "2026-12-05T11:00:02Z",
+  "text": "Igbinosun has been one of NFL's best since giving up game-winner vs. Patriots. Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
+  "url": "https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving",
+  "teams": [
+   "BUF"
+  ],
+  "facts": {
+   "id": "espnnews-50677208",
+   "team": "BUF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50675196",
   "source": "ESPN",
   "author": "Michael F. Florio",
@@ -5234,353 +5565,6 @@
   "facts": {
    "id": "espn-c56a490a875ad",
    "team": "NE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50623254",
-  "source": "ESPN",
-  "author": "Mike Kaye",
-  "time": "2026-11-28T20:32:56Z",
-  "text": "Panthers OLB Patrick Jones II (ankle) out vs. Buccaneers. Panthers outside linebacker Patrick Jones II has been ruled out for Monday's game against the Buccaneers because of an ankle injury.",
-  "url": "https://www.espn.com/nfl/story/_/id/50623254/panthers-olb-patrick-jones-ii-ankle-vs-buccaneers",
-  "teams": [
-   "CAR"
-  ],
-  "facts": {
-   "id": "espnnews-50623254",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50622799",
-  "source": "ESPN",
-  "author": "Sarah Barshop",
-  "time": "2026-11-28T19:36:49Z",
-  "text": "Rams TE Davis Allen to IR; Tyler Higbee has chest injury. The injuries to the Rams' tight end room continue, with Davis Allen heading to IR after hurting his ankle and Tyler Higbee dealing with a pulmonary contusion.",
-  "url": "https://www.espn.com/nfl/story/_/id/50622799/rams-te-davis-allen-ir-tyler-higbee-chest-injury",
-  "teams": [
-   "LA"
-  ],
-  "facts": {
-   "id": "espnnews-50622799",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50623183",
-  "source": "ESPN",
-  "author": "Adam Schefter and Ian Rapoport",
-  "time": "2026-11-28T19:02:41Z",
-  "text": "Falcons release Tua Tagovailoa, ending veteran QB's brief Atlanta stint. The Falcons have released Tua Tagovailoa, ending the veteran quarterback's time in Atlanta after less than nine months.",
-  "url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
-  "teams": [
-   "ATL"
-  ],
-  "facts": {
-   "id": "espnnews-50623183",
-   "team": "ATL",
-   "player": null,
-   "position": null,
-   "status": "released",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espn-f5ea82d657a18",
-  "source": "ESPN",
-  "author": "Ian Rapoport",
-  "time": "2026-11-28T18:28:31.316Z",
-  "text": "The Falcons and QB Tua Tagovailoa have agreed to part ways, per me and Adam Schefter. \n\nAnother QB with plenty of starting experience available.",
-  "url": "https://www.espn.com/contributor/ian-rapoport/f5ea82d657a18",
-  "teams": [
-   "ATL"
-  ],
-  "facts": {
-   "id": "espn-f5ea82d657a18",
-   "team": "ATL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-5f5951e3fe586",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-28T18:27:51.904Z",
-  "text": "Just in: Falcons and QB Tua Tagovailoa have agreed to part ways, per @RapSheet and me.",
-  "url": "https://www.espn.com/contributor/adam-schefter/5f5951e3fe586",
-  "teams": [
-   "ATL"
-  ],
-  "facts": {
-   "id": "espn-5f5951e3fe586",
-   "team": "ATL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-2ee7e7b998248",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-28T18:10:46.028Z",
-  "text": "A second opinion on Bears TE Colston Loveland\u2019s sprained MCL showed that he now is expected to avoid being placed on injured reserve, and the team is considering him week to week, per source.",
-  "url": "https://www.espn.com/contributor/adam-schefter/2ee7e7b998248",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espn-2ee7e7b998248",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "injured reserve",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50622628",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-28T17:47:32Z",
-  "text": "Josh Johnson to start for the Cardinals. Joshua Weinfuss details Arizona's preparation this week with Johnson stepping in at QB following Carson Beck's injury.",
-  "url": "https://www.espn.com/video/clip/_/id/50622628/josh-johnson-start-cardinals",
-  "teams": [
-   "ARI"
-  ],
-  "facts": {
-   "id": "espnnews-50622628",
-   "team": "ARI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50621729",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-28T16:14:53Z",
-  "text": "Shane Steichen discusses blocking out job speculation. Shane Steichen discusses blocking out job speculation",
-  "url": "https://www.espn.com/video/clip/_/id/50621729/shane-steichen-discusses-blocking-job-speculation",
-  "teams": [
-   "IND"
-  ],
-  "facts": {
-   "id": "espnnews-50621729",
-   "team": "IND",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50621182",
-  "source": "ESPN",
-  "author": "Ben Baby",
-  "time": "2026-11-28T15:11:48Z",
-  "text": "Why Bengals' 2025 first-rounder Stewart can't crack lineup. Stewart hasn't seen action in three games this season despite being healthy enough to play.",
-  "url": "https://www.espn.com/nfl/story/_/id/50621182/bengals-shemar-stewart-playing",
-  "teams": [
-   "CIN"
-  ],
-  "facts": {
-   "id": "espnnews-50621182",
-   "team": "CIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50618077",
-  "source": "ESPN",
-  "author": "Brooke Pryor",
-  "time": "2026-11-28T14:31:12Z",
-  "text": "Steelers, fueled by jabs over Aaron Rodgers drama, 'come together' to rout Broncos. Turned into a national punchline following Aaron Rodgers' release, the Steelers played with a sense of \"urgency\" and \"anger\" in a 27-5 win over the Broncos.",
-  "url": "https://www.espn.com/nfl/story/_/id/50618077/steelers-fueled-jabs-aaron-rodgers-drama-rout-broncos",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50618077",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50618212",
-  "source": "ESPN",
-  "author": "Kalyn Kahler",
-  "time": "2026-11-28T13:06:43Z",
-  "text": "Singled out in NFL officiating video, Bears' Simmons draws false-start ire from Lions. Bears DT Jeffery Simmons was the subject of controversy during Chicago's win at Detroit on Thanksgiving Day.",
-  "url": "https://www.espn.com/nfl/story/_/id/50618212/singled-nfl-officiating-video-bears-simmons-draws-false-start-ire-lions",
-  "teams": [
-   "CHI",
-   "DET"
-  ],
-  "facts": {
-   "id": "espnnews-50618212",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50595037",
-  "source": "ESPN",
-  "author": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
-  "time": "2026-11-28T11:37:45Z",
-  "text": "NFL Week 12 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more. Touchdown for Justin Jefferson? Upset over the Giants for the Colts? Big day for Bucky Irving? Let's predict 15 things for the Sunday and Monday matchups.",
-  "url": "https://www.espn.com/nfl/story/_/id/50595037/week-12-predictions-upsets-fantasy-sleepers-stats-2026",
-  "teams": [
-   "BAL",
-   "IND",
-   "HOU",
-   "MIA",
-   "LV",
-   "TB",
-   "WAS",
-   "CLE",
-   "MIN",
-   "ATL",
-   "SF"
-  ],
-  "facts": {
-   "id": "espnnews-50595037",
-   "team": "BAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50616158",
-  "source": "ESPN",
-  "author": "Courtney Cronin",
-  "time": "2026-11-28T11:00:11Z",
-  "text": "Five unsung heroes of the Bears' 6-game win streak. The Bears' stars get the headlines, but these five players have been just as important for the NFC North leaders.",
-  "url": "https://www.espn.com/nfl/story/_/id/50616158/bears-win-streak-tj-edwards-dillon-thieneman",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50616158",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50596874",
-  "source": "ESPN",
-  "author": "Ryan McFadden",
-  "time": "2026-11-28T11:00:10Z",
-  "text": "How has Fernando Mendoza played in his first two starts?. We took a look at what Raiders' Fernando Mendoza did well -- and not so well -- in his first two starts.",
-  "url": "https://www.espn.com/nfl/story/_/id/50596874/las-vegas-raiders-quarterback-fernando-mendoza-first-two-starts",
-  "teams": [
-   "LV"
-  ],
-  "facts": {
-   "id": "espnnews-50596874",
-   "team": "LV",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50608001",
-  "source": "ESPN",
-  "author": "Daniel Oyefusi",
-  "time": "2026-11-28T11:00:04Z",
-  "text": "A must-listen: KC Concepcion's powerful message on stuttering. There's more to the story for this Browns rookie receiver: \"Me being able to inspire people all over the world, it just means everything.\"",
-  "url": "https://www.espn.com/nfl/story/_/id/50608001/cleveland-browns-kc-concepcion-message-stuttering",
-  "teams": [
-   "CLE"
-  ],
-  "facts": {
-   "id": "espnnews-50608001",
-   "team": "CLE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50614599",
-  "source": "ESPN",
-  "author": "Marc Raimondi",
-  "time": "2026-11-28T11:00:01Z",
-  "text": "'Give him the ball': Falcons focus on feeding Bijan Robinson. The Falcons know how getting away from feeding Bijan reflects in the win-loss column, and they vow changes.",
-  "url": "https://www.espn.com/nfl/story/_/id/50614599/falcons-focus-bijan-robinson",
-  "teams": [
-   "ATL"
-  ],
-  "facts": {
-   "id": "espnnews-50614599",
-   "team": "ATL",
    "player": null,
    "position": null,
    "status": "other",
