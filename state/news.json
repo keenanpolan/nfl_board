@@ -1,5 +1,131 @@
 [
  {
+  "id": "espnnews-50675196",
+  "source": "ESPN",
+  "author": "Michael F. Florio",
+  "time": "2026-12-05T02:23:43Z",
+  "text": "Fantasy football Week 13 inactives: Who's in and who's out?. Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50675196",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-6e324c24cf82a",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-05T00:01:39.472Z",
+  "text": "49ers QB Brock Purdy is not traveling with the team to New York and the team is now listing him as questionable for Sunday\u2019s game vs. the Giants for personal reasons.",
+  "url": "https://www.espn.com/contributor/adam-schefter/6e324c24cf82a",
+  "teams": [
+   "SF",
+   "NYG"
+  ],
+  "facts": {
+   "id": "espn-6e324c24cf82a",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "questionable",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50687151",
+  "source": "ESPN",
+  "author": "Sarah Barshop",
+  "time": "2026-12-04T23:44:06Z",
+  "text": "Los Angeles Rams star Myles Garrett week-to-week with hamstring strain. Outside linebacker Myles Garrett, 30, is week-to-week with a hamstring strain, a Los Angeles Rams spokesperson said Friday, a day after the veteran said he \"tweaked\" both of his hamstrings on separate plays in a loss to the Kansas City Chiefs.",
+  "url": "https://www.espn.com/nfl/story/_/id/50687151/rams-star-myles-garrett-week-week-hamstring-strain",
+  "teams": [
+   "LA"
+  ],
+  "facts": {
+   "id": "espnnews-50687151",
+   "team": "LA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50679283",
+  "source": "ESPN",
+  "author": "Marcel Louis-Jacques",
+  "time": "2026-12-04T22:17:40Z",
+  "text": "Dolphins DE Chop Robinson hits stride in third year. Great practice habits, dedication to his game have brought Chop Robinson to verge of stardom.",
+  "url": "https://www.espn.com/nfl/story/_/id/50679283/dolphins-chop-robinson-improvement-pass-rusher",
+  "teams": [
+   "MIA"
+  ],
+  "facts": {
+   "id": "espnnews-50679283",
+   "team": "MIA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50686885",
+  "source": "ESPN",
+  "author": "Jordan Raanan",
+  "time": "2026-12-04T22:13:30Z",
+  "text": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable. The Giants have some real injury concerns entering Sunday's game against the 49ers, including running back Cam Skattebo being declared out and wide receiver Malik Nabers and outside linebacker Abdul Carter listed as questionable.",
+  "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
+  "teams": [
+   "NYG"
+  ],
+  "facts": {
+   "id": "espnnews-50686885",
+   "team": "NYG",
+   "player": null,
+   "position": null,
+   "status": "questionable",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-cae432b4e7aef",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-04T21:23:59.718Z",
+  "text": "Jaguars ruled out WR Parker Washington, RB Bhayshul Tuten and TE Brenton Strange for Sunday\u2019s game vs. the Bears.",
+  "url": "https://www.espn.com/contributor/adam-schefter/cae432b4e7aef",
+  "teams": [
+   "CHI",
+   "JAX"
+  ],
+  "facts": {
+   "id": "espn-cae432b4e7aef",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50686648",
   "source": "ESPN",
   "author": "Nick Wagoner",
@@ -757,6 +883,25 @@
   }
  },
  {
+  "id": "espnnews-49797082",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-04T14:52:43Z",
+  "text": "Fantasy football rankings Week 13: PPR and superflex. Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-49797082",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50648261",
   "source": "ESPN",
   "author": "ESPN Fantasy",
@@ -902,6 +1047,28 @@
   "facts": {
    "id": "espnnews-50674973",
    "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-40699880",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-04T13:39:21Z",
+  "text": "Fantasy football buzz: Walker reclaims lead role, Rams offense struggles again. The Chiefs backfield is once again Kenneth Walker's while the Rams are struggling without their wide receivers.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+  "teams": [
+   "KC",
+   "LA"
+  ],
+  "facts": {
+   "id": "espnnews-40699880",
+   "team": "KC",
    "player": null,
    "position": null,
    "status": "other",
@@ -5414,347 +5581,6 @@
   "facts": {
    "id": "espnnews-50614599",
    "team": "ATL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50617060",
-  "source": "ESPN",
-  "author": "Jeff Legwold",
-  "time": "2026-11-28T02:28:59Z",
-  "text": "Bo Nix, after one of his worst games for Broncos, says 'I let the team down'. After one of the most difficult starts of his NFL career, Broncos quarterback Bo Nix said \"I let the team down'' in a 27-5 loss to the Steelers on Friday.",
-  "url": "https://www.espn.com/nfl/story/_/id/50617060/qb-bo-nix-says-let-team-broncos-routed-steelers",
-  "teams": [
-   "DEN"
-  ],
-  "facts": {
-   "id": "espnnews-50617060",
-   "team": "DEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50595780",
-  "source": "ESPN",
-  "author": "Michael F. Florio",
-  "time": "2026-11-28T02:12:35Z",
-  "text": "Fantasy football Week 12 inactives: Who's in and who's out?. Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-  "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50595780/fantasy-football-injuries-nfl-week-12-inactive-active",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50595780",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50615653",
-  "source": "ESPN",
-  "author": "Nick Wagoner",
-  "time": "2026-11-28T01:40:50Z",
-  "text": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks. 49ers quarterback Brock Purdy (ankle) will not play Sunday against the Seahawks, according to coach Kyle Shanahan, paving the way for Mac Jones to start.",
-  "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
-  "teams": [
-   "SF"
-  ],
-  "facts": {
-   "id": "espnnews-50615653",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50616624",
-  "source": "ESPN",
-  "author": "Brady Henderson",
-  "time": "2026-11-28T01:37:28Z",
-  "text": "Sam Darnold 'ready to roll' vs. 49ers as Seahawks fight to stay in NFC West race. Seahawks QB Sam Darnold, who missed the past two games with a quad injury, will return to start against the Niners in a pivotal NFC West showdown.",
-  "url": "https://www.espn.com/nfl/story/_/id/50616624/seahawks-sam-darnold-return-vs-49ers-2-game-absence",
-  "teams": [
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50616624",
-   "team": "SEA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50615666",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-28T01:04:32Z",
-  "text": "Inspired Steelers move on from Rodgers' exit with cathartic 27-5 win over sloppy Broncos. \u2014 The Pittsburgh Steelers weren't playing for embattled coach Mike McCarthy on Friday. They weren't necessarily playing for their season, either.",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873083",
-  "teams": [
-   "PIT",
-   "DEN"
-  ],
-  "facts": {
-   "id": "espnnews-50615666",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50615818",
-  "source": "ESPN",
-  "author": "Mike Reiss",
-  "time": "2026-11-28T00:13:16Z",
-  "text": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol. Chargers quarterback Justin Herbert was ruled out for Sunday as he remains in concussion protocol, coach Jim Harbaugh said Friday, meaning DJ Uiagalelei will start against Tommy DeVito and the Patriots.",
-  "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-  "teams": [
-   "LAC",
-   "NE"
-  ],
-  "facts": {
-   "id": "espnnews-50615818",
-   "team": "LAC",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50599095",
-  "source": "ESPN",
-  "author": "Brooke Pryor and Jeff Legwold",
-  "time": "2026-11-27T23:57:03Z",
-  "text": "Steelers rally after tumultuous week to grab key Black Friday win over Broncos. The Steelers scored two defensive touchdowns and flustered Broncos QB Bo Nix throughout to rally to a key Black Friday victory.",
-  "url": "https://www.espn.com/nfl/story/_/id/50599095/steelers-beat-broncos-black-friday-two-defensive-touchdowns",
-  "teams": [
-   "DEN",
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50599095",
-   "team": "DEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50615753",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-27T23:34:51Z",
-  "text": "DJ Uiagalelei trying to not overthink first NFL start. DJ Uiagalelei trying to not overthink first NFL start",
-  "url": "https://www.espn.com/video/clip/_/id/50615753/dj-uiagalelei-trying-not-overthink-first-nfl-start",
-  "teams": [
-   "LAC"
-  ],
-  "facts": {
-   "id": "espnnews-50615753",
-   "team": "LAC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50615482",
-  "source": "ESPN",
-  "author": "Ryan McFadden",
-  "time": "2026-11-27T23:27:19Z",
-  "text": "Raiders TE Brock Bowers (ankle) doesn't practice Friday, questionable vs. Browns. Raiders tight end Brock Bowers is questionable for Sunday night's game at Cleveland because of an ankle injury he suffered in Week 10. Las Vegas will also be missing two of its starting defensive tackles and a backup.",
-  "url": "https://www.espn.com/nfl/story/_/id/50615482/raiders-brock-bowers-questionable-snf-vs-browns-ankle-injury",
-  "teams": [
-   "LV"
-  ],
-  "facts": {
-   "id": "espnnews-50615482",
-   "team": "LV",
-   "player": null,
-   "position": null,
-   "status": "questionable",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50615648",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-27T23:06:39Z",
-  "text": "Denver Broncos vs. Pittsburgh Steelers: Game Highlights. Denver Broncos vs. Pittsburgh Steelers: Game Highlights",
-  "url": "https://www.espn.com/video/clip/_/id/50615648/game-highlights",
-  "teams": [
-   "DEN",
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50615648",
-   "team": "DEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50614804",
-  "source": "ESPN",
-  "author": "Ben Baby",
-  "time": "2026-11-27T22:33:18Z",
-  "text": "Bengals WR Tee Higgins dealing with 'sore' hamstring, says coach Zac Taylor. Bengals receiver Tee Higgins is dealing with a \"sore\" hamstring, according to coach Zac Taylor, and is listed as questionable for Sunday's game vs. the Saints.",
-  "url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor",
-  "teams": [
-   "CIN"
-  ],
-  "facts": {
-   "id": "espnnews-50614804",
-   "team": "CIN",
-   "player": null,
-   "position": null,
-   "status": "questionable",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50614763",
-  "source": "ESPN",
-  "author": "Todd Archer",
-  "time": "2026-11-27T22:26:13Z",
-  "text": "Brian Schottenheimer says Jerry Jones shares 'in our disappointment'. Brian Schottenheimer said Jerry Jones and Stephen Jones \"share in our disappointment\" after the trio met following the Cowboys' collapse vs. the Eagles on Thursday.",
-  "url": "https://www.espn.com/nfl/story/_/id/50614763/schottenheimer-says-jones-shares-our-disappointment",
-  "teams": [
-   "DAL"
-  ],
-  "facts": {
-   "id": "espnnews-50614763",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-498c1694504ca",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-27T22:21:14.115Z",
-  "text": "49ers ruled out QB Brock Purdy, who did not practice this week due to a sprained ankle. 49ers QB Mac Jones will start Sunday vs. Seattle.",
-  "url": "https://www.espn.com/contributor/adam-schefter/498c1694504ca",
-  "teams": [
-   "SF",
-   "SEA"
-  ],
-  "facts": {
-   "id": "espn-498c1694504ca",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espn-dd4d02f5b237a",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-27T22:15:29.28Z",
-  "text": "Chargers ruled out QB Justin Herbert, who is in concussion protocol. Chargers QB DJ Uiagalelei now is expected to make his first NFL start vs. the Patriots.\n\nUiagalelei was a highly recruited college quarterback who played at three major programs.",
-  "url": "https://www.espn.com/contributor/adam-schefter/dd4d02f5b237a",
-  "teams": [
-   "NE",
-   "LAC"
-  ],
-  "facts": {
-   "id": "espn-dd4d02f5b237a",
-   "team": "NE",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espn-f6d0775f4e59a",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-11-27T21:39:57.796Z",
-  "text": "Jaguars ruled out RB Bhayshul Tuten for Sunday\u2019s game against the Titans. The Jaguars now will be without Tuten and WR Parker Washington.",
-  "url": "https://www.espn.com/contributor/adam-schefter/f6d0775f4e59a",
-  "teams": [
-   "TEN",
-   "JAX"
-  ],
-  "facts": {
-   "id": "espn-f6d0775f4e59a",
-   "team": "TEN",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50614218",
-  "source": "ESPN",
-  "author": "Jamison Hensley",
-  "time": "2026-11-27T21:33:18Z",
-  "text": "Ravens' Marlon Humphrey to return to lineup; role uncertain. Ravens cornerback Marlon Humphrey will play Sunday against the Texans, a week after he was benched for making disparaging comments about the city of Baltimore.",
-  "url": "https://www.espn.com/nfl/story/_/id/50614218/ravens-marlon-humphrey-return-lineup-role-uncertain",
-  "teams": [
-   "BAL"
-  ],
-  "facts": {
-   "id": "espnnews-50614218",
-   "team": "BAL",
    "player": null,
    "position": null,
    "status": "other",
