@@ -1,5 +1,249 @@
 [
  {
+  "id": "espnnews-50706982",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-06T21:37:19Z",
+  "text": "Cincinnati Bengals vs. Cleveland Browns: Game Highlights. Cincinnati Bengals vs. Cleveland Browns: Game Highlights",
+  "url": "https://www.espn.com/video/clip/_/id/50706982/game-highlights",
+  "teams": [
+   "CIN",
+   "CLE"
+  ],
+  "facts": {
+   "id": "espnnews-50706982",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50707042",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-06T21:34:34Z",
+  "text": "Caleb Williams passes for 3 TDs in rainy conditions as the Bears beat the Jaguars 27-9. \u2014 Caleb Williams threw three touchdown passes after a slow start, and the Chicago Bears beat Trevor Lawrence and the Jacksonville Jaguars 27-9 on Sunday for their seventh consecutive win.",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873100",
+  "teams": [
+   "CHI",
+   "JAX"
+  ],
+  "facts": {
+   "id": "espnnews-50707042",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50706945",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-06T21:33:02Z",
+  "text": "Detroit Lions vs. Atlanta Falcons: Game Highlights. Detroit Lions vs. Atlanta Falcons: Game Highlights",
+  "url": "https://www.espn.com/video/clip/_/id/50706945/game-highlights",
+  "teams": [
+   "ATL",
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50706945",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50706986",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-06T21:31:33Z",
+  "text": "Gibbs runs for touchdown and Lions defense dominates in 20-12 win over reeling Falcons. \u2014 Jahmyr Gibbs ran for a third-quarter touchdown and Detroit's defense was dominant as the Lions beat the struggling Atlanta Falcons 20-12 on Sunday.",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873098",
+  "teams": [
+   "ATL",
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50706986",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50703785",
+  "source": "ESPN",
+  "author": "NFL Nation",
+  "time": "2026-12-06T21:30:57Z",
+  "text": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games. Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
+  "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
+  "teams": [
+   "TEN",
+   "WAS",
+   "NYG",
+   "SF"
+  ],
+  "facts": {
+   "id": "espnnews-50703785",
+   "team": "TEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50706924",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-06T21:26:33Z",
+  "text": "Baker Mayfield runs for a TD, runs for another to pace Buccaneers' 20-12 win over Chargers. \u2014 Baker Mayfield threw for a touchdown and ran for another to help the Tampa Bay Buccaneers stop a three-game skid with a 20-12 victory over the sputtering Los Angeles Chargers on Sunday.",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873101",
+  "teams": [
+   "TB",
+   "LAC"
+  ],
+  "facts": {
+   "id": "espnnews-50706924",
+   "team": "TB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50706778",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-06T21:23:37Z",
+  "text": "San Francisco Giants vs. New York Giants: Game Highlights. San Francisco Giants vs. New York Giants: Game Highlights",
+  "url": "https://www.espn.com/video/clip/_/id/50706778/game-highlights",
+  "teams": [
+   "SF",
+   "NYG"
+  ],
+  "facts": {
+   "id": "espnnews-50706778",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50706752",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-06T21:14:34Z",
+  "text": "Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23. \u2014 Brock Purdy capped off a whirlwind week by throwing four touchdown passes, and the NFC-best San Francisco 49ers moved to the ",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873095",
+  "teams": [
+   "NYG",
+   "SF"
+  ],
+  "facts": {
+   "id": "espnnews-50706752",
+   "team": "NYG",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50706750",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-06T21:14:33Z",
+  "text": "Cam Ward sparks Titans with an 83-yard TD on first play in a 27-20 win over Commanders. \u2014 Cam Ward hit Carnell Tate for an 83-yard catch-and-run touchdown on the opening play, and the Tennessee Titans never trailed in beating ",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873102",
+  "teams": [
+   "TEN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50706750",
+   "team": "TEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50706707",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-06T21:14:26Z",
+  "text": "Green Bay Packers vs. New Orleans Saints: Game Highlights. Green Bay Packers vs. New Orleans Saints: Game Highlights",
+  "url": "https://www.espn.com/video/clip/_/id/50706707/game-highlights",
+  "teams": [
+   "NO",
+   "GB"
+  ],
+  "facts": {
+   "id": "espnnews-50706707",
+   "team": "NO",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50706727",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-06T21:13:55Z",
+  "text": "Jacksonville Jaguars vs. Chicago Bears: Game Highlights. Jacksonville Jaguars vs. Chicago Bears: Game Highlights",
+  "url": "https://www.espn.com/video/clip/_/id/50706727/game-highlights",
+  "teams": [
+   "JAX",
+   "CHI"
+  ],
+  "facts": {
+   "id": "espnnews-50706727",
+   "team": "JAX",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50705257",
   "source": "ESPN",
   "author": "John Keim",
@@ -5312,160 +5556,6 @@
   "facts": {
    "id": "espn-67b9dbcc9df36",
    "team": "LV",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50637468",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-29T21:33:52Z",
-  "text": "New York Giants vs. Indianapolis Colts: Game Highlights. New York Giants vs. Indianapolis Colts: Game Highlights",
-  "url": "https://www.espn.com/video/clip/_/id/50637468/game-highlights",
-  "teams": [
-   "NYG",
-   "IND"
-  ],
-  "facts": {
-   "id": "espnnews-50637468",
-   "team": "NYG",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50637430",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-29T21:32:01Z",
-  "text": "Baltimore Ravens vs. Houston Texans: Game Highlights. Baltimore Ravens vs. Houston Texans: Game Highlights",
-  "url": "https://www.espn.com/video/clip/_/id/50637430/game-highlights",
-  "teams": [
-   "HOU",
-   "BAL"
-  ],
-  "facts": {
-   "id": "espnnews-50637430",
-   "team": "HOU",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50637353",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-29T21:27:39Z",
-  "text": "Vikings rattle Penix with 3 late turnovers in 28-14 victory vs. Falcons as Cousins beats former team. \u2014 Minnesota's defense returned to form by flustering Michael Penix Jr. into three fourth-quarter turnovers, and the Vikings outlasted the Atlanta...",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873084",
-  "teams": [
-   "MIN",
-   "ATL"
-  ],
-  "facts": {
-   "id": "espnnews-50637353",
-   "team": "MIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50637241",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-29T21:23:28Z",
-  "text": "Tennessee Titans vs. Jacksonville Jaguars: Game Highlights. Tennessee Titans vs. Jacksonville Jaguars: Game Highlights",
-  "url": "https://www.espn.com/video/clip/_/id/50637241/game-highlights",
-  "teams": [
-   "JAX",
-   "TEN"
-  ],
-  "facts": {
-   "id": "espnnews-50637241",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50637176",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-29T21:17:39Z",
-  "text": "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain. \u2014 Joe Burrow passed for a touchdown and rushed for another score, and the Cincinnati Bengals beat the New Orleans Saints 19-9 on Sunday behind a strong performance by Boye Mafe and their defense.",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873087",
-  "teams": [
-   "CIN",
-   "NO"
-  ],
-  "facts": {
-   "id": "espnnews-50637176",
-   "team": "CIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50637153",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-29T21:13:33Z",
-  "text": "Chris Rodriguez scores 3 TDs, and Jaguars beat Titans 37-20 for 6th straight win in series. \u2014 Chris Rodriguez scored three touchdowns for the first time in his NFL career, Trevor Lawrence added another score and the Jacksonville Jaguars beat the Tennessee Titans 37-20 on Sunday to create the longest winning streak in the series.",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873090",
-  "teams": [
-   "JAX",
-   "TEN"
-  ],
-  "facts": {
-   "id": "espnnews-50637153",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50637064",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-11-29T21:04:33Z",
-  "text": "Atlanta Falcons vs. Minnesota Vikings: Game Highlights. Atlanta Falcons vs. Minnesota Vikings: Game Highlights",
-  "url": "https://www.espn.com/video/clip/_/id/50637064/game-highlights",
-  "teams": [
-   "MIN",
-   "ATL"
-  ],
-  "facts": {
-   "id": "espnnews-50637064",
-   "team": "MIN",
    "player": null,
    "position": null,
    "status": "other",
