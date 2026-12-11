@@ -1,5 +1,131 @@
 [
  {
+  "id": "espnnews-50743387",
+  "source": "ESPN",
+  "author": "Daniel Oyefusi",
+  "time": "2026-12-11T11:00:20Z",
+  "text": "Why Denzel Ward has stayed true to Browns through the upheaval. The Ohio native has been through roster turnover and coaching changes, and yet he's thriving for a team that embraces his talents.",
+  "url": "https://www.espn.com/nfl/story/_/id/50743387/cleveland-browns-denzel-ward-2026-stayed-true-upheaval",
+  "teams": [
+   "CLE"
+  ],
+  "facts": {
+   "id": "espnnews-50743387",
+   "team": "CLE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50743760",
+  "source": "ESPN",
+  "author": "DJ Bien-Aime",
+  "time": "2026-12-11T11:00:14Z",
+  "text": "How a disastrous Sunday all but ended the Texans' playoff hopes. Houston dug itself into an 0-4 hole and has struggled to get out, with Sunday's loss to the Steelers possibly being the dagger to the season.",
+  "url": "https://www.espn.com/nfl/story/_/id/50743760/texans-playoff-hopes-dwindling-disastrous-sunday",
+  "teams": [
+   "HOU"
+  ],
+  "facts": {
+   "id": "espnnews-50743760",
+   "team": "HOU",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50743740",
+  "source": "ESPN",
+  "author": "Brooke Pryor",
+  "time": "2026-12-11T11:00:10Z",
+  "text": "New guy on the scene: Who is Steelers' Max Hurleman?. A utility player in every way -- and potentially the wideout who caught Aaron Rodgers' last TD pass -- the second-year pro is \"thankful to be part of it\" all.",
+  "url": "https://www.espn.com/nfl/story/_/id/50743740/pittsburgh-steelers-max-hurleman-receiver-colgate-2026",
+  "teams": [
+   "PIT"
+  ],
+  "facts": {
+   "id": "espnnews-50743740",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50746403",
+  "source": "ESPN",
+  "author": "Marcel Louis-Jacques",
+  "time": "2026-12-11T11:00:10Z",
+  "text": "Miami Dolphins eager for return of quarterback Malik Willis. As Miami prepares to host Chicago, Willis' teammates and coaches aren't thinking about draft positioning.",
+  "url": "https://www.espn.com/nfl/story/_/id/50746403/dolphins-qb-malik-willis-return-2027-draft",
+  "teams": [
+   "MIA"
+  ],
+  "facts": {
+   "id": "espnnews-50746403",
+   "team": "MIA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50741777",
+  "source": "ESPN",
+  "author": "Jamison Hensley",
+  "time": "2026-12-11T11:00:04Z",
+  "text": "Ravens' Mike Green closes in on record sacks streak -- with a little shaving help. Once the pass rusher started shaving off his beard, he has become a bright spot in a dismal season in Baltimore.",
+  "url": "https://www.espn.com/nfl/story/_/id/50741777/baltimore-ravens-mike-green-closes-record-sacks-streak",
+  "teams": [
+   "BAL"
+  ],
+  "facts": {
+   "id": "espnnews-50741777",
+   "team": "BAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50732975",
+  "source": "ESPN",
+  "author": "Nick Wagoner",
+  "time": "2026-12-11T11:00:03Z",
+  "text": "As 49ers pursue NFC's No. 1 seed, what could cause them issues down the stretch?. The 49ers have lost just one game, but there are concerns on defense, on special teams and at right tackle that could hurt them over the next month.",
+  "url": "https://www.espn.com/nfl/story/_/id/50732975/san-francisco-49ers-issues-injuries-third-special-teams",
+  "teams": [
+   "SF"
+  ],
+  "facts": {
+   "id": "espnnews-50732975",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50749665",
   "source": "ESPN",
   "author": "Kevin Seifert",
@@ -6648,91 +6774,6 @@
   "facts": {
    "id": "espnnews-50675257",
    "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50675534",
-  "source": "ESPN",
-  "author": "Adam Rank",
-  "time": "2026-12-04T11:11:39Z",
-  "text": "What to know for Week 13: Trust Darnold, Odunze as fantasy starters. It's the last week of the fantasy regular season, so here's everything you need to know to set your lineup.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50675534/fantasy-football-lineup-sit-start-nfl-week-13",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50675534",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50678526",
-  "source": "ESPN",
-  "author": "Eric Karabell",
-  "time": "2026-12-04T11:10:15Z",
-  "text": "Don't be surprised if Stroud finishes as QB 2, Cousins leads two teams in TD passes. Keep an eye on these players in Week 13, including Zach Charbonnet's usage and Sam Roush's emergence.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50678526/fantasy-football-start-sit-sleepers-breakouts-nfl-week-13",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50678526",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-49794361",
-  "source": "ESPN",
-  "author": "ESPN staff",
-  "time": "2026-12-04T11:00:02Z",
-  "text": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12. ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
-  "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-  "teams": [
-   "ARI",
-   "ATL",
-   "BAL",
-   "BUF",
-   "CAR",
-   "CIN",
-   "CLE",
-   "DAL",
-   "DEN",
-   "DET",
-   "HOU",
-   "KC",
-   "LV",
-   "LAC",
-   "MIA",
-   "MIN",
-   "NE",
-   "NO",
-   "NYG",
-   "NYJ",
-   "PHI",
-   "PIT",
-   "SF",
-   "SEA",
-   "TB",
-   "TEN",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-49794361",
-   "team": "ARI",
    "player": null,
    "position": null,
    "status": "other",
