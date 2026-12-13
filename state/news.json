@@ -1,5 +1,407 @@
 [
  {
+  "id": "espn-7143aa711d16c",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-13T01:01:59.708Z",
+  "text": "Ohio State wide receiver Jeremiah Smith is the 2026 Heisman Trophy winner.",
+  "url": "https://www.espn.com/contributor/adam-schefter/7143aa711d16c",
+  "teams": [],
+  "facts": {
+   "id": "espn-7143aa711d16c",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50764510",
+  "source": "ESPN",
+  "author": "Eric Woodyard",
+  "time": "2026-12-12T23:32:28Z",
+  "text": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR. Lions activate Isiah Pacheco and place OT Penei Sewell on injured reserve because of a sprained MCL.",
+  "url": "https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir",
+  "teams": [
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50764510",
+   "team": "DET",
+   "player": null,
+   "position": null,
+   "status": "injured reserve",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50763453",
+  "source": "ESPN",
+  "author": "Michael Dirocco",
+  "time": "2026-12-12T21:25:15Z",
+  "text": "Jaguars rule out Parker Washington; J.K. Dobbins to play. Jaguars WR Parker Washington will not play Monday night because of a shoulder injury, while new RB acquisition J.K. Dobbins will see action vs. the Steelers.",
+  "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+  "teams": [
+   "JAX"
+  ],
+  "facts": {
+   "id": "espnnews-50763453",
+   "team": "JAX",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-a04b4ddba1fba",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-12T21:05:03.616Z",
+  "text": "Lions placed OT Penei Sewell on injured reserve and activated RB Isiah Pacheco from injured reserve to play Sunday against the Titans.",
+  "url": "https://www.espn.com/contributor/adam-schefter/a04b4ddba1fba",
+  "teams": [
+   "DET",
+   "TEN"
+  ],
+  "facts": {
+   "id": "espn-a04b4ddba1fba",
+   "team": "DET",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50760711",
+  "source": "ESPN",
+  "author": "John Keim",
+  "time": "2026-12-12T21:04:26Z",
+  "text": "Commanders WR Brandon Aiyuk not activated ahead of Texans game. Wide receiver Brandon Aiyuk will not be called up from the Commanders' practice squad for Sunday's game against the Texans, delaying his debut with Washington by at least another week.",
+  "url": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
+  "teams": [
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50760711",
+   "team": "WAS",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-b080dee9c37d1",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-12T20:47:48.12Z",
+  "text": "Jaguars ruled out WR Parker Washington (shoulder) for Monday night\u2019s game vs. the Steelers.\n\nJaguars also are listing RB Bhayshul Tuten (foot/ankle) as questionable for Monday night.",
+  "url": "https://www.espn.com/contributor/adam-schefter/b080dee9c37d1",
+  "teams": [
+   "PIT",
+   "JAX"
+  ],
+  "facts": {
+   "id": "espn-b080dee9c37d1",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50762663",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-12T20:45:06Z",
+  "text": "Former Florida RB Chris Rainey arrested on battery charges. Former NFL running back and Florida standout Chris Rainey was arrested earlier this week on two counts of battery amid concerns about possible CTE symptoms.",
+  "url": "https://www.espn.com/college-football/story/_/id/50762663/former-florida-rb-chris-rainey-arrested-battery-charges",
+  "teams": [
+   "PIT",
+   "IND"
+  ],
+  "facts": {
+   "id": "espnnews-50762663",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50759288",
+  "source": "ESPN",
+  "author": "Pete Thamel",
+  "time": "2026-12-12T15:00:22Z",
+  "text": "Oklahoma State's Drew Mestemaker, projected QB1, declaring for NFL draft. Oklahoma State quarterback Drew Mestemaker is declaring for the 2027 NFL draft, he told ESPN, and he will loom as the favorite to be the top QB taken.",
+  "url": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50759288",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-9c08334f598b3",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-12T13:31:30.436Z",
+  "text": "Oklahoma State quarterback Drew Mestemaker is declaring for the NFL draft, he told ESPN\u2019s @PeteThamel, and he\u2019ll loom as the favorite to be the top quarterback taken in the 2027 draft.",
+  "url": "https://www.espn.com/contributor/adam-schefter/9c08334f598b3",
+  "teams": [],
+  "facts": {
+   "id": "espn-9c08334f598b3",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50744251",
+  "source": "ESPN",
+  "author": "Mike Kaye",
+  "time": "2026-12-12T12:49:04Z",
+  "text": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor. Fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of championship disappointment.",
+  "url": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
+  "teams": [
+   "BUF",
+   "MIN",
+   "CIN",
+   "ATL",
+   "CAR"
+  ],
+  "facts": {
+   "id": "espnnews-50744251",
+   "team": "BUF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50754946",
+  "source": "ESPN",
+  "author": "Courtney Cronin",
+  "time": "2026-12-12T12:14:36Z",
+  "text": "How Rome Odunze's rise unlocked a new ceiling for Caleb Williams, Bears offense. The 24-year-old's surge in production marks the arrival of what Chicago had always hoped for -- a QB-WR duo defenses must fear.",
+  "url": "https://www.espn.com/nfl/story/_/id/50754946/rome-odunze-caleb-williams-bears-go-wr",
+  "teams": [
+   "CHI"
+  ],
+  "facts": {
+   "id": "espnnews-50754946",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50753798",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-12T11:52:10Z",
+  "text": "How fans handle Super Bowl losses. Here's how fans from the Bengals, Vikings, Panthers, Bills and Falcons handle rooting for a franchise without a Super Bowl win.",
+  "url": "https://www.espn.com/video/clip/_/id/50753798/how-fans-handle-super-bowl-losses",
+  "teams": [
+   "ATL",
+   "BUF",
+   "CAR",
+   "CIN",
+   "MIN"
+  ],
+  "facts": {
+   "id": "espnnews-50753798",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50745197",
+  "source": "ESPN",
+  "author": "Nate Taylor",
+  "time": "2026-12-12T11:41:59Z",
+  "text": "How Chiefs defense has overtaken Vikings Seahawks as NFL's best. Kansas City entered Week 14 with the league's best defense in several categories.",
+  "url": "https://www.espn.com/nfl/story/_/id/50745197/chiefs-defense-nfl-best-vikings-seahawks",
+  "teams": [
+   "KC",
+   "MIN",
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50745197",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50742447",
+  "source": "ESPN",
+  "author": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
+  "time": "2026-12-12T11:40:38Z",
+  "text": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more. Packers upset win over the Bills? Rushing touchdown for Anthony Richardson? 100 receiving yards for Josh Downs? Let's predict 15 things.",
+  "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
+  "teams": [
+   "IND",
+   "LAC",
+   "GB",
+   "LV",
+   "NO",
+   "DEN",
+   "BUF",
+   "JAX",
+   "CHI",
+   "HOU",
+   "KC",
+   "PHI"
+  ],
+  "facts": {
+   "id": "espnnews-50742447",
+   "team": "IND",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50734997",
+  "source": "ESPN",
+  "author": "Seth Walder",
+  "time": "2026-12-12T11:37:45Z",
+  "text": "ESPN's NFL cornerback scores: What to know for the new coverage metrics, stats. ESPN's cornerback scores grade positioning before the throw, ability to deter targets and what happens when the ball comes in a CB's direction.",
+  "url": "https://www.espn.com/nfl/story/_/id/50734997/cornerback-scores-new-coverage-metrics-stats-positioning",
+  "teams": [
+   "IND",
+   "SF",
+   "LA",
+   "TEN",
+   "DAL",
+   "NYG",
+   "CLE"
+  ],
+  "facts": {
+   "id": "espnnews-50734997",
+   "team": "IND",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50741962",
+  "source": "ESPN",
+  "author": "Turron Davenport",
+  "time": "2026-12-12T11:30:16Z",
+  "text": "Despite contention for No. 1 pick, Titans backing Cam Ward. Titans' GM Mike Borgonzi doubled down on his commitment to Ward claiming he is their guy going forward.",
+  "url": "https://www.espn.com/nfl/story/_/id/50741962/despite-contention-nfl-draft-no-1-pick-titans-back-qb-cam-ward",
+  "teams": [
+   "TEN"
+  ],
+  "facts": {
+   "id": "espnnews-50741962",
+   "team": "TEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50741921",
+  "source": "ESPN",
+  "author": "Sarah Barshop",
+  "time": "2026-12-12T11:28:30Z",
+  "text": "Is Aaron Donald's return meeting his expectations?. \"It wasn't what I expected, but I'm enjoying it,\" says the Rams pass rusher after playing in 10 games so far this season.",
+  "url": "https://www.espn.com/nfl/story/_/id/50741921/aaron-donald-return-meeting-expectations-week-14",
+  "teams": [
+   "LA"
+  ],
+  "facts": {
+   "id": "espnnews-50741921",
+   "team": "LA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50747122",
+  "source": "ESPN",
+  "author": "Ryan McFadden",
+  "time": "2026-12-12T11:25:24Z",
+  "text": "Where Raiders RB Ashton Jeanty has excelled -- and struggled -- in 2026. The Las Vegas running back has had an impressive season as a receiver. But can he improve on the ground?",
+  "url": "https://www.espn.com/nfl/story/_/id/50747122/las-vegas-raiders-ashton-jeanty-rushing-receiving-2026",
+  "teams": [
+   "LV"
+  ],
+  "facts": {
+   "id": "espnnews-50747122",
+   "team": "LV",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50742461",
   "source": "ESPN",
   "author": "Michael F. Florio",
@@ -6106,380 +6508,6 @@
   "facts": {
    "id": "espnnews-50687893",
    "team": "NE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50697464",
-  "source": "ESPN",
-  "author": "Nick Wagoner",
-  "time": "2026-12-06T01:29:16Z",
-  "text": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants. Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
-  "url": "https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants",
-  "teams": [
-   "SF"
-  ],
-  "facts": {
-   "id": "espnnews-50697464",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "questionable",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-3af0002db4de6",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-12-06T00:05:59.104Z",
-  "text": "49ers QB Brock Purdy now has made the cross-country trek from San Francisco to New Jersey, arrived at the team hotel, and is expected to start Sunday vs. the Giants.",
-  "url": "https://www.espn.com/contributor/adam-schefter/3af0002db4de6",
-  "teams": [
-   "NYG",
-   "SF"
-  ],
-  "facts": {
-   "id": "espn-3af0002db4de6",
-   "team": "NYG",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50694733",
-  "source": "ESPN",
-  "author": "Brady Henderson",
-  "time": "2026-12-05T21:03:13Z",
-  "text": "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms. Seahawks rookie running back Jadarian Price will miss the rest of the season after he suffered a torn ACL in practice Thursday, a source confirmed to ESPN.",
-  "url": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
-  "teams": [
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50694733",
-   "team": "SEA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50693361",
-  "source": "ESPN",
-  "author": "John Keim",
-  "time": "2026-12-05T21:02:16Z",
-  "text": "Sources: Commanders not adding Brandon Aiyuk off practice squad. Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter.",
-  "url": "https://www.espn.com/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad",
-  "teams": [
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50693361",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50693489",
-  "source": "ESPN",
-  "author": "Mike Garafolo",
-  "time": "2026-12-05T20:15:37Z",
-  "text": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury. Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
-  "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
-  "teams": [
-   "NO"
-  ],
-  "facts": {
-   "id": "espnnews-50693489",
-   "team": "NO",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-97cd424a2326d",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-12-05T20:06:17.99Z",
-  "text": "Seahawks rookie RB Jadarian Price tore his ACL during Thursday\u2019s practice and is now out for the season, per source.",
-  "url": "https://www.espn.com/contributor/adam-schefter/97cd424a2326d",
-  "teams": [
-   "SEA"
-  ],
-  "facts": {
-   "id": "espn-97cd424a2326d",
-   "team": "SEA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50693720",
-  "source": "ESPN",
-  "author": "Mike Reiss",
-  "time": "2026-12-05T19:14:22Z",
-  "text": "Source: Patriots to activate WR Romeo Doubs (scapula) from IR. The Patriots plan to activate wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills, a source told ESPN's Jeremy Fowler.",
-  "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
-  "teams": [
-   "NE"
-  ],
-  "facts": {
-   "id": "espnnews-50693720",
-   "team": "NE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50693557",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-05T18:49:56Z",
-  "text": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers. Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers, sources told ESPN and NFL Network.",
-  "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers",
-  "teams": [
-   "LAC"
-  ],
-  "facts": {
-   "id": "espnnews-50693557",
-   "team": "LAC",
-   "player": null,
-   "position": null,
-   "status": "will start",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espn-e5462395b6b68",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-12-05T18:12:41.199Z",
-  "text": "Chargers QB Justin Herbert, listed as questionable for Sunday due to his concussion, will start  vs. the Buccaneers, per @rapsheet and me.",
-  "url": "https://www.espn.com/contributor/adam-schefter/e5462395b6b68",
-  "teams": [
-   "TB",
-   "LAC"
-  ],
-  "facts": {
-   "id": "espn-e5462395b6b68",
-   "team": "TB",
-   "player": null,
-   "position": null,
-   "status": "will start",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50692102",
-  "source": "ESPN",
-  "author": "Michael Dirocco",
-  "time": "2026-12-05T16:32:39Z",
-  "text": "Jaguars sign safety Jessie Bates to 3-year, $66M extension. The Jaguars have signed safety Jessie Bates III to a three-year contract extension worth $66 million, Bates' agent told ESPN's Adam Schefter.",
-  "url": "https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension",
-  "teams": [
-   "JAX"
-  ],
-  "facts": {
-   "id": "espnnews-50692102",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-bb57ba8dd82c2",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-12-05T14:37:22.627Z",
-  "text": "The Jaguars have signed newly-acquired safety Jessie Bates to a 3 year deal worth $66 million that includes $36.25M guaranteed, per source.",
-  "url": "https://www.espn.com/contributor/adam-schefter/bb57ba8dd82c2",
-  "teams": [
-   "JAX"
-  ],
-  "facts": {
-   "id": "espn-bb57ba8dd82c2",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50684679",
-  "source": "ESPN",
-  "author": "Mike Kaye",
-  "time": "2026-12-05T11:41:31Z",
-  "text": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?. Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
-  "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch",
-  "teams": [
-   "CAR"
-  ],
-  "facts": {
-   "id": "espnnews-50684679",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50678575",
-  "source": "ESPN",
-  "author": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
-  "time": "2026-12-05T11:34:34Z",
-  "text": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more. Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
-  "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
-  "teams": [
-   "CAR",
-   "CLE",
-   "LAC",
-   "HOU",
-   "GB",
-   "TEN",
-   "JAX",
-   "NYG",
-   "TB",
-   "WAS",
-   "BUF",
-   "DET",
-   "ATL",
-   "NO"
-  ],
-  "facts": {
-   "id": "espnnews-50678575",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50686588",
-  "source": "ESPN",
-  "author": "Ben Baby",
-  "time": "2026-12-05T11:00:10Z",
-  "text": "Bengals' Joe Burrow navigates ankle injury like wily vet. Joe Burrow has dealt with enough injuries in his career to know when something is worth worrying about.",
-  "url": "https://www.espn.com/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle",
-  "teams": [
-   "CIN"
-  ],
-  "facts": {
-   "id": "espnnews-50686588",
-   "team": "CIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50687174",
-  "source": "ESPN",
-  "author": "Eric Woodyard",
-  "time": "2026-12-05T11:00:08Z",
-  "text": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top. The NFL's newest running back rivalry is reminiscent of one of the classics: Barry Sanders vs. Emmitt Smith. And the Hall of Fame RBs agree.",
-  "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
-  "teams": [
-   "DAL",
-   "DET",
-   "ATL"
-  ],
-  "facts": {
-   "id": "espnnews-50687174",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50675566",
-  "source": "ESPN",
-  "author": "Ryan McFadden",
-  "time": "2026-12-05T11:00:03Z",
-  "text": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'. The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
-  "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats",
-  "teams": [
-   "LV"
-  ],
-  "facts": {
-   "id": "espnnews-50675566",
-   "team": "LV",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50677208",
-  "source": "ESPN",
-  "author": "Nick Suss",
-  "time": "2026-12-05T11:00:02Z",
-  "text": "Igbinosun has been one of NFL's best since giving up game-winner vs. Patriots. Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
-  "url": "https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving",
-  "teams": [
-   "BUF"
-  ],
-  "facts": {
-   "id": "espnnews-50677208",
-   "team": "BUF",
    "player": null,
    "position": null,
    "status": "other",
