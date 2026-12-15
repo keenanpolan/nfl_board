@@ -1,5 +1,498 @@
 [
  {
+  "id": "espnnews-50786140",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-15T15:39:40Z",
+  "text": "Fantasy football rankings for Week 15: IDP. Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786140/nfl-fantasy-football-rankings-2026-idp",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50786140",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50786086",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-15T15:36:15Z",
+  "text": "Fantasy football rankings for Week 15: Kicker. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786086/nfl-fantasy-football-rankings-2026-k-kicker",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50786086",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50789565",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-15T15:35:04Z",
+  "text": "Why Stephen A. hopes Steelers miss playoffs. Why Stephen A. hopes Steelers miss playoffs",
+  "url": "https://www.espn.com/video/clip/_/id/50789565/why-stephen-hopes-steelers-miss-playoffs",
+  "teams": [
+   "PIT"
+  ],
+  "facts": {
+   "id": "espnnews-50789565",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50785986",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-15T15:34:31Z",
+  "text": "Fantasy football rankings for Week 15: D/ST. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785986/nfl-fantasy-football-rankings-2026-dst-defense",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50785986",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50785709",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-15T15:32:36Z",
+  "text": "Fantasy football rankings for Week 15: Tight end. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785709/nfl-fantasy-football-rankings-2026-te-tight-end",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50785709",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50785565",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-15T15:29:46Z",
+  "text": "Fantasy football rankings for Week 15: Wide receiver. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785565/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50785565",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50785259",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-15T15:26:50Z",
+  "text": "Fantasy football rankings for Week 15: Running back. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785259/nfl-fantasy-football-rankings-2026-rb-running-back",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50785259",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50785050",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-15T15:23:59Z",
+  "text": "Fantasy football rankings for Week 15: Quarterback. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785050/nfl-fantasy-football-rankings-2026-qb-quarterback",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50785050",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50783370",
+  "source": "ESPN",
+  "author": "NFL Nation",
+  "time": "2026-12-15T15:23:21Z",
+  "text": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking stats. How does every NFL team stack up heading into Week 15? We made our 1-32 list and picked the most surprising statistical rankings for each squad.",
+  "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats",
+  "teams": [
+   "KC",
+   "LAC",
+   "LV",
+   "DEN",
+   "NE",
+   "NYJ",
+   "MIA",
+   "BUF",
+   "BAL",
+   "PIT",
+   "CLE",
+   "CIN",
+   "HOU",
+   "IND",
+   "TEN",
+   "JAX",
+   "SEA",
+   "SF",
+   "LA",
+   "ARI",
+   "PHI",
+   "WAS",
+   "NYG",
+   "DAL",
+   "DET",
+   "CHI",
+   "GB",
+   "MIN",
+   "TB",
+   "ATL",
+   "CAR",
+   "NO"
+  ],
+  "facts": {
+   "id": "espnnews-50783370",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50789235",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-15T15:11:23Z",
+  "text": "Trevor Lawrence reports concussion symptoms after win over Steelers. Trevor Lawrence reports concussion symptoms after win over Steelers",
+  "url": "https://www.espn.com/video/clip/_/id/50789235/trevor-lawrence-reports-concussion-symptoms-win-steelers",
+  "teams": [
+   "JAX"
+  ],
+  "facts": {
+   "id": "espnnews-50789235",
+   "team": "JAX",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50789441",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-15T15:09:44Z",
+  "text": "Steve Smith Sr.: JSN could be the Jerry Rice of our time. Steve Smith Sr.: JSN could be the Jerry Rice of our time",
+  "url": "https://www.espn.com/video/clip/_/id/50789441/jsn-jerry-rice-our",
+  "teams": [
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50789441",
+   "team": "SEA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50783365",
+  "source": "ESPN",
+  "author": "Ben Solak",
+  "time": "2026-12-15T15:03:48Z",
+  "text": "Seven things Solak thinks for NFL Week 15: Takes on Packers, Aaron Glenn, Chiefs. Let's kick off Week 15 with takes on the Packers' postseason chances, two coaches and a GM on the hot seat, and Chuba Hubbard's breakout.",
+  "url": "https://www.espn.com/nfl/story/_/id/50783365/week-15-seven-things-solak-thinks-packers-jets-chiefs",
+  "teams": [
+   "SF",
+   "HOU",
+   "BAL",
+   "NYJ",
+   "CAR",
+   "GB",
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50783365",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-49869463",
+  "source": "ESPN",
+  "author": "Mike Clay",
+  "time": "2026-12-15T15:03:26Z",
+  "text": "2026 expected fantasy points against (xFPA) by position. Measuring the best defenses against specific positions by using expected points vs. actual fantasy production.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/49869463/2026-fantasy-football-expected-points-xfpa-position-qb-rb-wr-te",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-49869463",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-49745176",
+  "source": "ESPN",
+  "author": "ESPN staff",
+  "time": "2026-12-15T14:58:16Z",
+  "text": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 14. With Week 14 complete, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+  "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-49745176",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-49869566",
+  "source": "ESPN",
+  "author": "Mike Clay",
+  "time": "2026-12-15T14:55:16Z",
+  "text": "Expected fantasy points (xFP): 2026 leaderboard for QBs. xFP focuses solely on opportunity. Here are the leaders for 2026.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/49869566/2026-fantasy-football-expected-fantasy-points-xfp-qb",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-49869566",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50788949",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-15T14:31:25Z",
+  "text": "Are the Steelers worse without Aaron Rodgers?. Are the Steelers worse without Aaron Rodgers? ",
+  "url": "https://www.espn.com/video/clip/_/id/50788949/are-steelers-worse-aaron-rodgers",
+  "teams": [
+   "PIT"
+  ],
+  "facts": {
+   "id": "espnnews-50788949",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50783312",
+  "source": "ESPN",
+  "author": "Ben Baby",
+  "time": "2026-12-15T13:25:44Z",
+  "text": "He's not WR1, but Bengals star Tee Higgins is a vital X factor. Higgins made a catch Sunday that few others can pull off, enhancing his reputation for coming up big in big moments.",
+  "url": "https://www.espn.com/nfl/story/_/id/50783312/bengals-tee-higgins-passing-offense",
+  "teams": [
+   "CIN"
+  ],
+  "facts": {
+   "id": "espnnews-50783312",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50781282",
+  "source": "ESPN",
+  "author": "Todd Archer",
+  "time": "2026-12-15T13:20:09Z",
+  "text": "Is Quinnen Williams having a DPOY season for Cowboys?. Williams is posting some high-end stats, but the Cowboys have one of the worst defenses in the NFL.",
+  "url": "https://www.espn.com/nfl/story/_/id/50781282/dallas-cowboys-quinnen-williams-dpoy",
+  "teams": [
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50781282",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50788882",
+  "source": "ESPN",
+  "author": "Leonard Solms",
+  "time": "2026-12-15T13:19:55Z",
+  "text": "JSN, Chuba Hubbard both record triple touchdowns in huge offensive week for NFL stars with Africa links. While there have been many notable performances by NFL stars of proud African heritage over decades in the league, week 14 saw two of the best in recent memory.",
+  "url": "https://www.espn.com/espn/story/_/id/50788882/jsn-chuba-hubbard-record-triple-touchdowns-huge-offensive-week-nfl-stars-africa-links",
+  "teams": [
+   "CAR",
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50788882",
+   "team": "CAR",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-49794361",
+  "source": "ESPN",
+  "author": "ESPN staff",
+  "time": "2026-12-15T12:00:48Z",
+  "text": "2027 NFL draft order projections for Round 1, chances for top pick after Week 14. It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 ahead of Week 15.",
+  "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+  "teams": [
+   "ARI",
+   "ATL",
+   "BAL",
+   "BUF",
+   "CAR",
+   "CIN",
+   "CLE",
+   "DAL",
+   "DEN",
+   "DET",
+   "HOU",
+   "KC",
+   "LV",
+   "LAC",
+   "MIA",
+   "MIN",
+   "NE",
+   "NO",
+   "NYG",
+   "NYJ",
+   "PHI",
+   "PIT",
+   "SF",
+   "SEA",
+   "TB",
+   "TEN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-49794361",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50781944",
+  "source": "ESPN",
+  "author": "Mike Kaye and Ryan McFadden",
+  "time": "2026-12-15T11:33:55Z",
+  "text": "Who's catching 'em all? A look at the Pok\u00e9mon craze that's taking over the NFL. A dozen NFL players share how they've turned a hobby into a passion and, in some cases, a money-making obsession.",
+  "url": "https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu",
+  "teams": [
+   "CAR",
+   "ATL",
+   "ARI",
+   "LA",
+   "CIN",
+   "LV",
+   "PIT",
+   "PHI",
+   "NE"
+  ],
+  "facts": {
+   "id": "espnnews-50781944",
+   "team": "CAR",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50786598",
   "source": "ESPN",
   "author": "Michael Dirocco",
@@ -6580,109 +7073,6 @@
   "facts": {
    "id": "espn-f1f1ee57c9ff2",
    "team": "MIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50722475",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-08T15:49:30Z",
-  "text": "Stephen A. sounds off: 'The Dallas Cowboys are a walking atrocity'. Stephen A. sounds off: 'The Dallas Cowboys are a walking atrocity'",
-  "url": "https://www.espn.com/video/clip/_/id/50722475/dallas-cowboys-walking-atrocity",
-  "teams": [
-   "DAL"
-  ],
-  "facts": {
-   "id": "espnnews-50722475",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50722283",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-08T15:10:31Z",
-  "text": "What to make of the Giants downplaying Malik Nabers' sideline outburst. What to make of the Giants downplaying Malik Nabers' sideline outburst",
-  "url": "https://www.espn.com/video/clip/_/id/50722283/what-make-giants-downplaying-malik-nabers-sideline-outburst",
-  "teams": [
-   "NYG"
-  ],
-  "facts": {
-   "id": "espnnews-50722283",
-   "team": "NYG",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50721821",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-08T14:26:16Z",
-  "text": "What Jeff Saturday liked about Seahawks' win over Cowboys. What Jeff Saturday liked about Seahawks' win over Cowboys",
-  "url": "https://www.espn.com/video/clip/_/id/50721821/what-jeff-saturday-liked-seahawks-win-cowboys",
-  "teams": [
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50721821",
-   "team": "SEA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50721917",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-08T14:20:24Z",
-  "text": "Dan Graziano: Cowboys hiring Bill Belichick 'would signal desperation'. Dan Graziano: Cowboys hiring Bill Belichick 'would signal desperation'",
-  "url": "https://www.espn.com/video/clip/_/id/50721917/cowboys-hiring-bill-belichick-signal-desperation",
-  "teams": [
-   "DAL"
-  ],
-  "facts": {
-   "id": "espnnews-50721917",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50714593",
-  "source": "ESPN",
-  "author": "ESPN Fantasy",
-  "time": "2026-12-08T12:14:40Z",
-  "text": "Fantasy football: Live Week 14 free agent pickups advice with ESPN expert. ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50714593/fantasy-football-waiver-wire-pickups-week-14",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50714593",
-   "team": null,
    "player": null,
    "position": null,
    "status": "other",
