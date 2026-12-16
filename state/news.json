@@ -1,5 +1,803 @@
 [
  {
+  "id": "espnnews-50799741",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T21:26:40Z",
+  "text": "Who's the better RB option in Week 15: Zach Charbonnet or James Cook?. Who's the better RB option in Week 15: Zach Charbonnet or James Cook?",
+  "url": "https://www.espn.com/video/clip/_/id/50799741/zach-charbonnet-james-cook",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50799741",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50801803",
+  "source": "ESPN",
+  "author": "Mike Reiss",
+  "time": "2026-12-16T21:06:58Z",
+  "text": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery. Drake Maye has taken a step forward in his recovery from a fractured right fibula and will join the Patriots on their road trip to face the Chiefs on Monday.",
+  "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip",
+  "teams": [
+   "NE"
+  ],
+  "facts": {
+   "id": "espnnews-50801803",
+   "team": "NE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50801489",
+  "source": "ESPN",
+  "author": "Turron Davenport",
+  "time": "2026-12-16T20:53:22Z",
+  "text": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'. Carnell Tate acknowledged that he \"took it personally\" when critics doubted his ability earlier this year, adding that he \"kept receipts.\"",
+  "url": "https://www.espn.com/nfl/story/_/id/50801489/titans-carnell-tate-early-doubters-kept-receipts",
+  "teams": [
+   "TEN"
+  ],
+  "facts": {
+   "id": "espnnews-50801489",
+   "team": "TEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50801827",
+  "source": "ESPN",
+  "author": "Josh Weinfuss",
+  "time": "2026-12-16T20:46:54Z",
+  "text": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup. Kedon Slovis will start at quarterback for the Cardinals for the second game in a row on Sunday.",
+  "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
+  "teams": [
+   "ARI"
+  ],
+  "facts": {
+   "id": "espnnews-50801827",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "will start",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50801246",
+  "source": "ESPN",
+  "author": "Daniel Oyefusi",
+  "time": "2026-12-16T20:32:01Z",
+  "text": "Todd Monken doesn't want Cleveland Browns players to be like Patrick Star. The Cleveland Browns coach made a pointed \"SpongeBob SquarePants\" reference in a news conference Wednesday.",
+  "url": "https://www.espn.com/nfl/story/_/id/50801246/todd-monken-cleveland-browns-spongebob",
+  "teams": [
+   "CLE"
+  ],
+  "facts": {
+   "id": "espnnews-50801246",
+   "team": "CLE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50800472",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T20:23:33Z",
+  "text": "Buccaneers say Irving excused for 'personal reasons' amid RB's cryptic IG posts. Buccaneers running back Bucky Irving has been excused from team activities Wednesday \"for personal reasons,\" coach Todd Bowles said.",
+  "url": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
+  "teams": [
+   "TB"
+  ],
+  "facts": {
+   "id": "espnnews-50800472",
+   "team": "TB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50801421",
+  "source": "ESPN",
+  "author": "Rob Demovsky",
+  "time": "2026-12-16T19:59:38Z",
+  "text": "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday. Packers coach Matt LaFleur does not think his defensive players quit during Sunday's loss to the Bills, as one Buffalo player suggested.",
+  "url": "https://www.espn.com/nfl/story/_/id/50801421/lafleur-packers-defense-quit-vs-bills",
+  "teams": [
+   "GB"
+  ],
+  "facts": {
+   "id": "espnnews-50801421",
+   "team": "GB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50801277",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T19:47:15Z",
+  "text": "Colts' Gardner placed on IR with fractured vertebra in neck, won't need surgery. Colts cornerback Sauce Gardner will finish the season on injured reserve after fracturing a vertebra in his neck during the first half of their game at Philadelphia.",
+  "url": "https://www.espn.com/nfl/story/_/id/50801277/colts-sauce-gardner-neck-placed-ir-need-surgery",
+  "teams": [
+   "IND"
+  ],
+  "facts": {
+   "id": "espnnews-50801277",
+   "team": "IND",
+   "player": null,
+   "position": null,
+   "status": "injured reserve",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50792718",
+  "source": "ESPN",
+  "author": "Tristan H. Cockcroft",
+  "time": "2026-12-16T19:43:23Z",
+  "text": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson. The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50792718",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50801312",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T19:42:42Z",
+  "text": "Todd Bowles, Baker Mayfield address Bucky Irving's absence. Todd Bowles, Baker Mayfield address Bucky Irving's absence",
+  "url": "https://www.espn.com/video/clip/_/id/50801312/todd-bowles-baker-mayfield-address-bucky-irving-absence",
+  "teams": [
+   "TB"
+  ],
+  "facts": {
+   "id": "espnnews-50801312",
+   "team": "TB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50800830",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T18:52:42Z",
+  "text": "Chuck Clark to miss Lions' game vs. Vikings after suspension upheld on appeal. Lions safety Chuck Clark's one-game suspension for unsportsmanlike conduct has been upheld by hearing officer Ron Rivera, the NFL announced Wednesday.",
+  "url": "https://www.espn.com/nfl/story/_/id/50800830/clark-miss-lions-game-vs-vikings-suspension-upheld",
+  "teams": [
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50800830",
+   "team": "DET",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50800048",
+  "source": "ESPN",
+  "author": "Tisha Thompson",
+  "time": "2026-12-16T18:22:16Z",
+  "text": "Cardinals exec suspended for violating gambling policy to be charged. In a filing Wednesday, federal prosecutors indicated that they intend to charge former Cardinals executive Ryan Gold with a felony.",
+  "url": "https://www.espn.com/nfl/story/_/id/50800048/cardinals-executive-ryan-gold-nfl-gambling-charged",
+  "teams": [
+   "ARI"
+  ],
+  "facts": {
+   "id": "espnnews-50800048",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "suspended",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-9b7fc8cbb63fe",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-16T17:40:27.035Z",
+  "text": "Buccaneers announced that RB Bucky Irving has been excused from today\u2019s team activities.",
+  "url": "https://www.espn.com/contributor/adam-schefter/9b7fc8cbb63fe",
+  "teams": [
+   "TB"
+  ],
+  "facts": {
+   "id": "espn-9b7fc8cbb63fe",
+   "team": "TB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50799818",
+  "source": "ESPN",
+  "author": "Todd Archer",
+  "time": "2026-12-16T17:38:51Z",
+  "text": "Cowboys' Jones on if coach's deal a factor when mulling change: 'Not at all'. When asked by 105.3 The Fan in Dallas if a coach having years remaining on a contract would factor into his decision, Jerry Jones said, \"Not at all.",
+  "url": "https://www.espn.com/nfl/story/_/id/50799818/cowboys-jerry-jones-eying-final-four-games-progress",
+  "teams": [
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50799818",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50789628",
+  "source": "ESPN",
+  "author": "Jeremy Fowler and Dan Graziano",
+  "time": "2026-12-16T17:36:53Z",
+  "text": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing. Will the Eagles really move on from Nick Sirianni? Which coordinators could get head coach interest? And could the Commanders jump the Giants?",
+  "url": "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026",
+  "teams": [
+   "PHI",
+   "WAS",
+   "NYG",
+   "DET",
+   "SF",
+   "LA",
+   "CIN",
+   "JAX",
+   "DEN",
+   "PIT",
+   "BAL",
+   "SEA",
+   "KC",
+   "TB",
+   "CAR",
+   "DAL",
+   "LAC",
+   "LV",
+   "IND",
+   "CLE",
+   "MIN"
+  ],
+  "facts": {
+   "id": "espnnews-50789628",
+   "team": "PHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50800327",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T17:25:32Z",
+  "text": "49ers chase a first-round bye as the Chargers try to spring a Thursday night spoiler. \u2014 The San Francisco 49ers own the No. 1 seed in the NFC with a one-game lead over the Chicago Bears, putting ",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873124",
+  "teams": [
+   "LAC",
+   "SF"
+  ],
+  "facts": {
+   "id": "espnnews-50800327",
+   "team": "LAC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50799946",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T16:41:03Z",
+  "text": "Why Stephen A. sees Rams as a bigger disappointment than the Cowboys. Why Stephen A. sees Rams as a bigger disappointment than the Cowboys",
+  "url": "https://www.espn.com/video/clip/_/id/50799946/why-stephen-sees-rams-bigger-disappointment-cowboys",
+  "teams": [
+   "LA"
+  ],
+  "facts": {
+   "id": "espnnews-50799946",
+   "team": "LA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50799794",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T16:37:49Z",
+  "text": "Dopp, Clay make a board bet on Kyren Williams vs. Chase Brown. Dopp, Clay make a board bet on Kyren Williams vs. Chase Brown",
+  "url": "https://www.espn.com/video/clip/_/id/50799794/dopp-clay-make-board-bet-kyren-williams-vs-chase-brown",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50799794",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50799712",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T16:20:30Z",
+  "text": "Cam Ward vs. Jayden Daniels: Who\u2019s the better Week 15 QB option?. Cam Ward vs. Jayden Daniels: Who\u2019s the better Week 15 QB option?",
+  "url": "https://www.espn.com/video/clip/_/id/50799712/whos-better-week-15-qb-option",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50799712",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50792623",
+  "source": "ESPN",
+  "author": "Field Yates",
+  "time": "2026-12-16T16:14:04Z",
+  "text": "2027 NFL mock draft: Yates predicts all 32 first-round picks, QB landing spots. With the College Football Playoff on deck, Field Yates is projecting which NFL draft prospects could go in Round 1 -- including four QBs in the top 10.",
+  "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
+  "teams": [
+   "ARI",
+   "ATL",
+   "BAL",
+   "BUF",
+   "CAR",
+   "CIN",
+   "CLE",
+   "DAL",
+   "DEN",
+   "DET",
+   "HOU",
+   "KC",
+   "LV",
+   "LAC",
+   "MIA",
+   "MIN",
+   "NE",
+   "NO",
+   "NYG",
+   "NYJ",
+   "PHI",
+   "PIT",
+   "SF",
+   "SEA",
+   "TB",
+   "TEN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50792623",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50798430",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T16:04:56Z",
+  "text": "Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility. Buccaneers running back Bucky Irving wrote that he is \"closing a chapter\" on social media, as sources told ESPN that he is not expected at the team facility as he deals with an ankle injury.",
+  "url": "https://www.espn.com/nfl/story/_/id/50798430/bucky-irving-closing-chapter-post-sources-say-rb-not-expected-facility",
+  "teams": [
+   "TB"
+  ],
+  "facts": {
+   "id": "espnnews-50798430",
+   "team": "TB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50799662",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T15:50:45Z",
+  "text": "How should fantasy managers handle uncertainty with Bucky Irving?. How should fantasy managers handle uncertainty with Bucky Irving?",
+  "url": "https://www.espn.com/video/clip/_/id/50799662/how-fantasy-managers-handle-uncertainty-bucky-irving",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50799662",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50799593",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T15:43:24Z",
+  "text": "Why Stephen A. says Bears-Bills game is more important for Chicago. Why Stephen A. says Bears-Bills game is more important for Chicago",
+  "url": "https://www.espn.com/video/clip/_/id/50799593/why-stephen-says-bears-bills-game-more-important-chicago",
+  "teams": [
+   "CHI",
+   "BUF"
+  ],
+  "facts": {
+   "id": "espnnews-50799593",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50799592",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T15:40:11Z",
+  "text": "Cade Otton's Week 15 fantasy preview. Cade Otton's Week 15 fantasy preview",
+  "url": "https://www.espn.com/video/clip/_/id/50799592/cade-otton-week-15-fantasy-preview",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50799592",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50798806",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T14:49:49Z",
+  "text": "Why Field Yates has Drew Mestemaker as the No. 1 pick in his mock draft. Why Field Yates has Drew Mestemaker as the No. 1 pick in his mock draft",
+  "url": "https://www.espn.com/video/clip/_/id/50798806/why-field-yates-drew-mestemaker-no-1-pick-mock-draft",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50798806",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50798710",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T14:48:40Z",
+  "text": "Should the Browns look to build around Shedeur Sanders?. Should the Browns look to build around Shedeur Sanders?",
+  "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders",
+  "teams": [
+   "CLE"
+  ],
+  "facts": {
+   "id": "espnnews-50798710",
+   "team": "CLE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50799021",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T14:48:19Z",
+  "text": "DeVonta Smith's Week 15 fantasy preview. DeVonta Smith's Week 15 fantasy preview",
+  "url": "https://www.espn.com/video/clip/_/id/50799021/devonta-smith-week-15-fantasy-preview",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50799021",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50771977",
+  "source": "ESPN",
+  "author": "Mel Kiper Jr., Jordan Reid and Field Yates",
+  "time": "2026-12-16T14:35:40Z",
+  "text": "2027 NFL draft rankings: Top players at every position from Kiper, Reid, Yates. Who are the best draft prospects at every position? Our analysts give their top fives, plus their combined overall top-10 ranking for the 2027 class.",
+  "url": "https://www.espn.com/nfl/draft2027/story/_/id/50771977/2027-nfl-draft-rankings-top-prospects-position-board",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50771977",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-49954186",
+  "source": "ESPN",
+  "author": "Tristan H. Cockcroft",
+  "time": "2026-12-16T14:31:41Z",
+  "text": "Fantasy football consistency ratings: 2024 to 2026. The consistency ratings weigh both how consistent and how start-worthy players have been from 2024 to 2026.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/49954186/fantasy-football-rankings-consistency-ratings-start-sit-value",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-49954186",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50798851",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T14:30:10Z",
+  "text": "Jacory Croskey-Merritt's Week 15 fantasy preview. Jacory Croskey-Merritt's Week 15 fantasy preview",
+  "url": "https://www.espn.com/video/clip/_/id/50798851/jacory-croskey-merritt-week-15-fantasy-preview",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50798851",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50119375",
+  "source": "ESPN",
+  "author": "Tristan H. Cockcroft",
+  "time": "2026-12-16T14:27:33Z",
+  "text": "Fantasy football consistency ratings for 2026. The consistency ratings weigh how consistent, as well as how start-worthy, players have been in ESPN fantasy football leagues in 2026.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50119375/2026-fantasy-football-rankings-start-sit",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50119375",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50798757",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T14:13:36Z",
+  "text": "Drake London's Week 15 fantasy preview. Drake London's Week 15 fantasy preview",
+  "url": "https://www.espn.com/video/clip/_/id/50798757/drake-london-week-15-fantasy-preview",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50798757",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50790048",
+  "source": "ESPN",
+  "author": "Sarah Barshop",
+  "time": "2026-12-16T14:08:53Z",
+  "text": "Rams need to fix mental errors if they hope to make playoff run. Los Angeles knows it has to fix it -- and fast -- down the stretch before a playoff spot slips out of reach.",
+  "url": "https://www.espn.com/nfl/story/_/id/50790048/los-angeles-rams-fix-mental-errors-playoff-run",
+  "teams": [
+   "LA"
+  ],
+  "facts": {
+   "id": "espnnews-50790048",
+   "team": "LA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50798676",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-16T13:50:44Z",
+  "text": "Garafolo: Situation around Irving is 'fluid' after cryptic posts about future. Garafolo: Situation around Irving is 'fluid' after cryptic posts about future",
+  "url": "https://www.espn.com/video/clip/_/id/50798676/situation-irving-fluid-cryptic-posts-future",
+  "teams": [
+   "TB"
+  ],
+  "facts": {
+   "id": "espnnews-50798676",
+   "team": "TB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50798513",
+  "source": "ESPN",
+  "author": "Mark Schlabach",
+  "time": "2026-12-16T13:49:45Z",
+  "text": "Sources: Ex-Giants HC Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC. Former Giants head coach Joe Judge is leaving his position at Ole Miss to rejoin Lane Kiffin as LSU's offensive coordinator next season, sources told ESPN.",
+  "url": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu",
+  "teams": [
+   "NYG"
+  ],
+  "facts": {
+   "id": "espnnews-50798513",
+   "team": "NYG",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50772386",
+  "source": "ESPN",
+  "author": "ESPN staff",
+  "time": "2026-12-16T13:19:11Z",
+  "text": "2027 NFL mock drafts: Latest player, team pick predictions. Check out our experts' NFL mock drafts for the 2027 cycle, including projected landing spots for all the top quarterbacks.",
+  "url": "https://www.espn.com/nfl/draft2027/story/_/id/50772386/2027-nfl-mock-drafts-predictions-kiper-yates-reid-jeremiah",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50772386",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50784567",
+  "source": "ESPN",
+  "author": "Marcel Louis-Jacques",
+  "time": "2026-12-16T11:31:49Z",
+  "text": "Dolphins' Hafley, Willis, Sullivan bring 'Green Bay South' to Lambeau vs. Packers. Coach Jeff Hafley and GM Jon-Eric Sullivan are building the Dolphins in the image of their former employer.",
+  "url": "https://www.espn.com/nfl/story/_/id/50784567/dolphins-hafley-willis-green-bay-packers-return",
+  "teams": [
+   "GB",
+   "MIA"
+  ],
+  "facts": {
+   "id": "espnnews-50784567",
+   "team": "GB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50793791",
   "source": "ESPN",
   "author": "Katherine Terrell",
@@ -6052,788 +6850,6 @@
   "facts": {
    "id": "espnnews-50734282",
    "team": "NYJ",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-cf4586391a5f0",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-12-09T21:09:36.923Z",
-  "text": "Free-agent WR Tyreek Hill is suspended for the remainder of the 2026 season, including all regular season and postseason games, for violating the NFL\u2019s Personal Conduct Policy. Hill may sign with a team but is ineligible to participate in any team activity until after the conclusion of the postseason, including the Super Bowl. \n\nHe was informed that any further violation of the Personal Conduct Policy will subject him to additional and more substantial discipline, including banishment from the L",
-  "url": "https://www.espn.com/contributor/adam-schefter/cf4586391a5f0",
-  "teams": [
-   "MIA",
-   "KC"
-  ],
-  "facts": {
-   "id": "espn-cf4586391a5f0",
-   "team": "MIA",
-   "player": null,
-   "position": null,
-   "status": "suspended",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50734116",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T20:57:12Z",
-  "text": "Kyle Hamilton says Ravens need 'animalistic' mindset to close out games. Kyle Hamilton says Ravens need 'animalistic' mindset to close out games",
-  "url": "https://www.espn.com/video/clip/_/id/50734116/kyle-hamilton-says-ravens-need-animalistic-mindset-close-games",
-  "teams": [
-   "BAL"
-  ],
-  "facts": {
-   "id": "espnnews-50734116",
-   "team": "BAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50734003",
-  "source": "ESPN",
-  "author": "Daniel Oyefusi",
-  "time": "2026-12-09T20:46:29Z",
-  "text": "Browns' Shedeur Sanders, always confident, says Todd Monken's belief 'helpful'. Browns QB Shedeur Sanders, always confident, says coach Todd Monken's belief in him is \"definitely helpful.\"",
-  "url": "https://www.espn.com/nfl/story/_/id/50734003/browns-sanders-always-confident-says-monken-belief-helpful",
-  "teams": [
-   "CLE"
-  ],
-  "facts": {
-   "id": "espnnews-50734003",
-   "team": "CLE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50734383",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T20:44:02Z",
-  "text": "Shedeur shares how confidence has helped in his return to starting lineup. Shedeur shares how confidence has helped in his return to starting lineup",
-  "url": "https://www.espn.com/video/clip/_/id/50734383/shedeur-shares-how-confidence-helped-return-starting-lineup",
-  "teams": [
-   "CLE"
-  ],
-  "facts": {
-   "id": "espnnews-50734383",
-   "team": "CLE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50733737",
-  "source": "ESPN",
-  "author": "ESPN staff",
-  "time": "2026-12-09T20:41:51Z",
-  "text": "NFL Week 14 playoff picture: Clinching scenarios, standings. No teams have clinched a playoff spot this NFL season. Here's how two of them could get into the postseason in Week 14.",
-  "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
-  "teams": [
-   "SF",
-   "BUF"
-  ],
-  "facts": {
-   "id": "espnnews-50733737",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50733667",
-  "source": "ESPN",
-  "author": "Jamison Hensley",
-  "time": "2026-12-09T20:08:36Z",
-  "text": "Ravens, facing blown lead record, need mentality change, Kyle Hamilton says. The Ravens have lost five games this season after leading by double digits, leading safety Kyle Hamilton to suggest that Baltimore \"disassociate and just become, I don't know, just animalistic of sorts.\"",
-  "url": "https://www.espn.com/nfl/story/_/id/50733667/kyle-hamilton-suggests-animalistic-mindset-ravens",
-  "teams": [
-   "BAL"
-  ],
-  "facts": {
-   "id": "espnnews-50733667",
-   "team": "BAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50733756",
-  "source": "ESPN",
-  "author": "Max Olson",
-  "time": "2026-12-09T19:49:47Z",
-  "text": "Sorsby says he's 'grateful' to have chance to play again through NFL draft. Brendan Sorsby says his life is \"night and day different\" since seeking treatment for his gambling addiction and taking accountability for his mistakes.",
-  "url": "https://www.espn.com/nfl/story/_/id/50733756/sorsby-taken-accountability-gambling-sooner",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50733756",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50725097",
-  "source": "ESPN",
-  "author": "Courtney Cronin",
-  "time": "2026-12-09T18:18:47Z",
-  "text": "Bears CB Jaylon Johnson finding his groove at perfect time. With no guaranteed money after this season, it's basically a contract year for Johnson, who's making his case.",
-  "url": "https://www.espn.com/nfl/story/_/id/50725097/bears-jaylon-johnson-contract",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50725097",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50732171",
-  "source": "ESPN",
-  "author": "Tristan H. Cockcroft",
-  "time": "2026-12-09T18:15:50Z",
-  "text": "Fantasy football matchup ranks: Barner, Jeanty look to maintain momentum in Week 14. The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50732171/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50732171",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50732418",
-  "source": "ESPN",
-  "author": "Marc Raimondi",
-  "time": "2026-12-09T18:12:05Z",
-  "text": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season. Falcons quarterback Michael Penix Jr. was placed on injured reserve Wednesday because of the shoulder injury he suffered in Sunday's loss to the Lions.",
-  "url": "https://www.espn.com/nfl/story/_/id/50732418/falcons-place-qb-michael-penix-shoulder-ir",
-  "teams": [
-   "ATL"
-  ],
-  "facts": {
-   "id": "espnnews-50732418",
-   "team": "ATL",
-   "player": null,
-   "position": null,
-   "status": "injured reserve",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50733092",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T18:01:45Z",
-  "text": "Kittle to McAfee: 49ers have a lot of real guys who just love to play football. Kittle to McAfee: 49ers have a lot of real guys who just love to play football",
-  "url": "https://www.espn.com/video/clip/_/id/50733092/49ers-lot-real-guys-just-love-play-football",
-  "teams": [
-   "SF"
-  ],
-  "facts": {
-   "id": "espnnews-50733092",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50733073",
-  "source": "ESPN",
-  "author": "DJ Bien-Aime",
-  "time": "2026-12-09T17:53:28Z",
-  "text": "Texans place RB David Montgomery on injured reserve with foot injury. The Texans have placed running back David Montgomery on injured reserve, the team announced Wednesday.",
-  "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
-  "teams": [
-   "HOU"
-  ],
-  "facts": {
-   "id": "espnnews-50733073",
-   "team": "HOU",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-ecd237edfea15",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-12-09T17:18:34.212Z",
-  "text": "Lions RB Jahmyr Gibbs will not participate in the team\u2019s walkthrough practice today due to his sprained ankle.",
-  "url": "https://www.espn.com/contributor/adam-schefter/ecd237edfea15",
-  "teams": [
-   "DET"
-  ],
-  "facts": {
-   "id": "espn-ecd237edfea15",
-   "team": "DET",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-139db567985d2",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-12-09T16:49:01.877Z",
-  "text": "Texans are placing RB David Montgomery on injured reserve due to a season-ending foot injury.",
-  "url": "https://www.espn.com/contributor/adam-schefter/139db567985d2",
-  "teams": [
-   "HOU"
-  ],
-  "facts": {
-   "id": "espn-139db567985d2",
-   "team": "HOU",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50732261",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T16:46:03Z",
-  "text": "Nico Collins or Christian Watson: Who should be ranked higher in Week 14?. Nico Collins or Christian Watson: Who should be ranked higher in Week 14?",
-  "url": "https://www.espn.com/video/clip/_/id/50732261/ranked-higher-week-14",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50732261",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50732346",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T16:44:39Z",
-  "text": "Stephen A.: Dak has everything to do with suffering of Cowboys Nation. Stephen A.: Dak has everything to do with suffering of Cowboys Nation",
-  "url": "https://www.espn.com/video/clip/_/id/50732346/dak-everything-do-suffering-cowboys-nation",
-  "teams": [
-   "DAL"
-  ],
-  "facts": {
-   "id": "espnnews-50732346",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-6b2d7427a8802",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-12-09T16:25:15.28Z",
-  "text": "After undergoing additional examinations on his injured shoulder, Falcons QB Michael Penix Jr. will not need surgery but he is going to be placed on injured reserve, per @rapsheet and me. There would be a chance Penix could return the last week, but the Falcons don\u2019t want him to re-injure or make it worse, so his season could well be over.",
-  "url": "https://www.espn.com/contributor/adam-schefter/6b2d7427a8802",
-  "teams": [
-   "ATL"
-  ],
-  "facts": {
-   "id": "espn-6b2d7427a8802",
-   "team": "ATL",
-   "player": null,
-   "position": null,
-   "status": "injured reserve",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50732250",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T16:22:05Z",
-  "text": "Dopp and Clay debate Jonah Coleman vs. Zach Charbonnet in Week 14. Dopp and Clay debate Jonah Coleman vs. Zach Charbonnet in Week 14",
-  "url": "https://www.espn.com/video/clip/_/id/50732250/dopp-clay-debate-jonah-coleman-vs-zach-charbonnet-week-14",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50732250",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50732242",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T16:18:29Z",
-  "text": "Mendoza or Young: Who's the better fantasy option in Week 14?. Mendoza or Young: Who's the better fantasy option in Week 14?",
-  "url": "https://www.espn.com/video/clip/_/id/50732242/better-fantasy-option-week-14",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50732242",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50722962",
-  "source": "ESPN",
-  "author": "Bill Barnwell",
-  "time": "2026-12-09T16:18:04Z",
-  "text": "Ranking nine potential NFL head coach openings: What are the best, worst jobs?. Could coaching candidates get excited about the Eagles? Cowboys? Texans? Would the Jets be an attractive job? Let's sort out nine possible openings.",
-  "url": "https://www.espn.com/nfl/story/_/id/50722962/ranking-nfl-head-coach-best-worst-potential-openings-2027",
-  "teams": [
-   "DAL",
-   "HOU",
-   "IND",
-   "LAC",
-   "NO",
-   "NYJ",
-   "PHI",
-   "TB",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50722962",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50722406",
-  "source": "ESPN",
-  "author": "Jeremy Fowler and Dan Graziano",
-  "time": "2026-12-09T15:53:55Z",
-  "text": "NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing. Could we see retread coaching hires? Is there any concern in Buffalo? Are things back to normal in Pittsburgh? And which QB2s could get QB1 interest in 2027?",
-  "url": "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026",
-  "teams": [
-   "BUF",
-   "PIT",
-   "ATL",
-   "CLE",
-   "SF",
-   "IND",
-   "NYG",
-   "NE",
-   "MIN",
-   "DAL",
-   "PHI",
-   "ARI",
-   "DET",
-   "TEN",
-   "NO",
-   "TB"
-  ],
-  "facts": {
-   "id": "espnnews-50722406",
-   "team": "BUF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50732033",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T15:43:15Z",
-  "text": "Stephen A.: 'I'd pick Josh Allen over Jordan Love any day of the week'. Stephen A.: 'I'd pick Josh Allen over Jordan Love any day of the week'",
-  "url": "https://www.espn.com/video/clip/_/id/50732033/pick-josh-allen-jordan-love-day-week",
-  "teams": [
-   "BUF"
-  ],
-  "facts": {
-   "id": "espnnews-50732033",
-   "team": "BUF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50731944",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T15:38:13Z",
-  "text": "Kyle Brandt: The Chiefs are the last team you want to see. Kyle Brandt: The Chiefs are the last team you want to see",
-  "url": "https://www.espn.com/video/clip/_/id/50731944/chiefs-last-team-want-see",
-  "teams": [
-   "KC"
-  ],
-  "facts": {
-   "id": "espnnews-50731944",
-   "team": "KC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50731933",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T15:16:47Z",
-  "text": "Mike Gesicki's Week 14 fantasy preview. Mike Gesicki's Week 14 fantasy preview",
-  "url": "https://www.espn.com/video/clip/_/id/50731933/mike-gesicki-week-14-fantasy-preview",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50731933",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50731851",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T15:01:14Z",
-  "text": "Jaylen Waddle's Week 14 fantasy preview. Jaylen Waddle's Week 14 fantasy preview",
-  "url": "https://www.espn.com/video/clip/_/id/50731851/jaylen-waddle-week-14-fantasy-preview",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50731851",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50731748",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T14:47:52Z",
-  "text": "Trevor Lawrence's Week 14 fantasy preview. Trevor Lawrence's Week 14 fantasy preview",
-  "url": "https://www.espn.com/video/clip/_/id/50731748/trevor-lawrence-week-14-fantasy-preview",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50731748",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50731224",
-  "source": "ESPN",
-  "author": "Liz Loza",
-  "time": "2026-12-09T14:29:11Z",
-  "text": "Facts vs. Feelings: Six players who can help you win this week and two that won't. Fernando Mendoza, Carnell Tate and Kyle Monangai are ascendent, Jonathan Taylor might be back, Bijan Robinson is a concern and nobody should be trusting Jaylen Waddle anymore.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50731224/facts-feelings-fantasy-advice-week-14",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50731224",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50731619",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T14:17:04Z",
-  "text": "AJ Barner's Week 14 fantasy preview. AJ Barner's Week 14 fantasy preview",
-  "url": "https://www.espn.com/video/clip/_/id/50731619/aj-barner-week-14-fantasy-preview",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50731619",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50731560",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T14:05:20Z",
-  "text": "Jordan Rodgers: Belichick the only way Dak should stay on Cowboys. Jordan Rodgers: Belichick the only way Dak should stay on Cowboys",
-  "url": "https://www.espn.com/video/clip/_/id/50731560/belichick-only-way-dak-stay-cowboys",
-  "teams": [
-   "DAL"
-  ],
-  "facts": {
-   "id": "espnnews-50731560",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50726225",
-  "source": "ESPN",
-  "author": "Josh Weinfuss",
-  "time": "2026-12-09T13:56:16Z",
-  "text": "Carson Beck or Kedon Slovis? Cardinals' QB saga continues. Having to utilize 5 QBs has created chaos for Arizona, so what should coach Mike LaFleur do?",
-  "url": "https://www.espn.com/nfl/story/_/id/50726225/cardinals-carson-beck-kedon-slovis",
-  "teams": [
-   "ARI"
-  ],
-  "facts": {
-   "id": "espnnews-50726225",
-   "team": "ARI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50731559",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T13:54:57Z",
-  "text": "Jonathan Taylor's Week 14 fantasy preview. Jonathan Taylor's Week 14 fantasy preview",
-  "url": "https://www.espn.com/video/clip/_/id/50731559/jonathan-taylor-week-14-fantasy-preview",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50731559",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50731341",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T13:40:19Z",
-  "text": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender. Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
-  "url": "https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender",
-  "teams": [
-   "MIN"
-  ],
-  "facts": {
-   "id": "espnnews-50731341",
-   "team": "MIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50731353",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-09T13:28:03Z",
-  "text": "Tyrique Stevenson waived by Bears. Tyrique Stevenson waived by Bears",
-  "url": "https://www.espn.com/video/clip/_/id/50731353/tyrique-stevenson-waived-bears",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50731353",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50727080",
-  "source": "ESPN",
-  "author": "Brady Henderson",
-  "time": "2026-12-09T11:35:21Z",
-  "text": "Source: Seahawks adding Joe Mixon to practice squad to bolster backfield depth. With Jadarian Price out for the season, the Seahawks moved to reinforce their running back depth by signing veteran Joe Mixon to their practice squad, a source told ESPN on Tuesday.",
-  "url": "https://www.espn.com/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad",
-  "teams": [
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50727080",
-   "team": "SEA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50724796",
-  "source": "ESPN",
-  "author": "Jeff Legwold",
-  "time": "2026-12-09T11:00:01Z",
-  "text": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense. Second-year players Pat Bryant and RJ Harvey and rookie Jonah Coleman will be key in the Broncos' push for the No. 1 seed.",
-  "url": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
-  "teams": [
-   "DEN"
-  ],
-  "facts": {
-   "id": "espnnews-50724796",
-   "team": "DEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50708433",
-  "source": "ESPN",
-  "author": "Rich Cimini and Jordan Raanan",
-  "time": "2026-12-09T11:00:00Z",
-  "text": "Why the debate for NY rookies Bailey, Reese is about preference, not production. The Jets' David Bailey and the Giants' Arvell Reese are the front-runners for Defensive Rookie of the Year honors.",
-  "url": "https://www.espn.com/nfl/story/_/id/50708433/david-bailey-vs-arvell-reese-rookie-year",
-  "teams": [
-   "NYJ",
-   "NYG"
-  ],
-  "facts": {
-   "id": "espnnews-50708433",
-   "team": "NYJ",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50729575",
-  "source": "ESPN",
-  "author": "Leonard Solms",
-  "time": "2026-12-09T07:17:03Z",
-  "text": "Africans in NFL - Rome Odunze shines on offense and Boye Mafe on defense in week 13. Rome Odunze scored two touchdowns in a Chicago Bears win for the second game running in week 13 as they beat the Jacksonville Jaguars 27-9, while Boye Mafe became the league's sack leader for the 2026 season.",
-  "url": "https://www.espn.com/espn/story/_/id/50729575/africans-nfl-rome-odunze-boye-mafe-week-13",
-  "teams": [
-   "CHI",
-   "CIN"
-  ],
-  "facts": {
-   "id": "espnnews-50729575",
-   "team": "CHI",
    "player": null,
    "position": null,
    "status": "other",
