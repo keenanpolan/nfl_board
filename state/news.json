@@ -1,5 +1,258 @@
 [
  {
+  "id": "espnnews-50827420",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-19T16:46:13Z",
+  "text": "Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas. With a decision about where he will play next year still to be made, NFL scouts are split on whether Texas QB Arch Manning would be a first-round draft pick if he went pro.",
+  "url": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50827420",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50821092",
+  "source": "ESPN",
+  "author": "Jason Jordan",
+  "time": "2026-12-19T16:10:46Z",
+  "text": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title. Many NFL players hoisted a state championship trophy, but these stars surprisingly never achieved the feat.",
+  "url": "https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title",
+  "teams": [
+   "KC",
+   "BAL",
+   "BUF",
+   "LA",
+   "PHI",
+   "CIN",
+   "NYG",
+   "GB"
+  ],
+  "facts": {
+   "id": "espnnews-50821092",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50820282",
+  "source": "ESPN",
+  "author": "Seth Walder",
+  "time": "2026-12-19T13:37:42Z",
+  "text": "How to bet Seahawks-Eagles: Tips, analysis and our top prop plays. Odds, analysis and picks to help you bet Saturday's Seahawks-Eagles game.",
+  "url": "https://www.espn.com/espn/betting/story/_/id/50820282/nfl-week-15-odds-seahawks-eagles-betting-preview-props",
+  "teams": [
+   "SEA",
+   "PHI"
+  ],
+  "facts": {
+   "id": "espnnews-50820282",
+   "team": "SEA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50676367",
+  "source": "ESPN",
+  "author": "Matt Bowen",
+  "time": "2026-12-19T13:37:26Z",
+  "text": "How to bet Bears-Bills: Tips, analysis and our top prop plays. Odds, analysis and picks to help you bet Saturday's Bears-Bills game.",
+  "url": "https://www.espn.com/espn/betting/story/_/id/50676367/nfl-week-15-odds-bears-bills-betting-preview-props",
+  "teams": [
+   "CHI",
+   "BUF"
+  ],
+  "facts": {
+   "id": "espnnews-50676367",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50808871",
+  "source": "ESPN",
+  "author": "Katherine Terrell",
+  "time": "2026-12-19T11:50:50Z",
+  "text": "Healthy and primed, watch out for Saints WR Jordyn Tyson. Wide receivers coach Keith Williams said the rookie's \"got a chance to be a really good player, great player if he continues on this trajectory.\"",
+  "url": "https://www.espn.com/nfl/story/_/id/50808871/new-orleans-saints-jordyn-tyson-rookie-receiver-healthy",
+  "teams": [
+   "NO"
+  ],
+  "facts": {
+   "id": "espnnews-50808871",
+   "team": "NO",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50820070",
+  "source": "ESPN",
+  "author": "Courtney Cronin",
+  "time": "2026-12-19T11:49:59Z",
+  "text": "The Bears' WR room post-DJ Moore is deep and thriving. With Rome Odunze and Luther Burden III leading the way, the Bears no longer rely on one alpha WR like DJ Moore.",
+  "url": "https://www.espn.com/nfl/story/_/id/50820070/bears-bills-dj-moore-rome-odunze-luther-burden",
+  "teams": [
+   "CHI",
+   "BUF"
+  ],
+  "facts": {
+   "id": "espnnews-50820070",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50809979",
+  "source": "ESPN",
+  "author": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
+  "time": "2026-12-19T11:46:24Z",
+  "text": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more. A touchdown for Matthew Golden? Fantasy potential for Cade Otton? And the Commanders taking control of the NFC East? Let's predict 15 things for Week 15.",
+  "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
+  "teams": [
+   "TB",
+   "IND",
+   "LA",
+   "CLE",
+   "GB",
+   "JAX",
+   "NO",
+   "NE",
+   "LV",
+   "CIN",
+   "CAR",
+   "ATL",
+   "MIN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50809979",
+   "team": "TB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50799364",
+  "source": "ESPN",
+  "author": "Jamison Hensley",
+  "time": "2026-12-19T11:00:13Z",
+  "text": "Ravens' Derrick Henry says slump is on him, but others call it 'collective effort'. There are other factors in play for why the Baltimore RB is averaging a career-worst 3.9 yards per carry.",
+  "url": "https://www.espn.com/nfl/story/_/id/50799364/baltimore-ravens-derrick-henry-slump-blame-collective",
+  "teams": [
+   "BAL"
+  ],
+  "facts": {
+   "id": "espnnews-50799364",
+   "team": "BAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50800102",
+  "source": "ESPN",
+  "author": "Nick Suss",
+  "time": "2026-12-19T11:00:12Z",
+  "text": "Why the Bills traded for DJ Moore ahead of the WR's crucial matchup vs. Bears. Buffalo was able to fulfill its need for a WR1 by trading for Moore after three years in Chicago.",
+  "url": "https://www.espn.com/nfl/story/_/id/50800102/bills-dj-moore-trade-face-bears",
+  "teams": [
+   "BUF",
+   "CHI"
+  ],
+  "facts": {
+   "id": "espnnews-50800102",
+   "team": "BUF",
+   "player": null,
+   "position": null,
+   "status": "traded",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50814600",
+  "source": "ESPN",
+  "author": "Ryan McFadden",
+  "time": "2026-12-19T11:00:03Z",
+  "text": "Has the Raiders' lack of interior DL improvement haunted them?. Is the Raiders' lack of improvement along the defensive line costing them? Why it's a glaring issue right now.",
+  "url": "https://www.espn.com/nfl/story/_/id/50814600/las-vegas-raiders-interior-defensive-line-struggles",
+  "teams": [
+   "LV"
+  ],
+  "facts": {
+   "id": "espnnews-50814600",
+   "team": "LV",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50822135",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-19T01:02:42Z",
+  "text": "Jaguars getting help back on special teams. Mike DiRocco explains the reinforcements the Jaguars are getting on special teams.",
+  "url": "https://www.espn.com/video/clip/_/id/50822135/jaguars-getting-help-back-special-teams",
+  "teams": [
+   "JAX"
+  ],
+  "facts": {
+   "id": "espnnews-50822135",
+   "team": "JAX",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50821638",
   "source": "ESPN",
   "author": "Ryan McFadden",
@@ -6511,312 +6764,6 @@
   "facts": {
    "id": "espnnews-50762663",
    "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50759288",
-  "source": "ESPN",
-  "author": "Pete Thamel",
-  "time": "2026-12-12T15:00:22Z",
-  "text": "Oklahoma State's Drew Mestemaker, projected QB1, declaring for NFL draft. Oklahoma State quarterback Drew Mestemaker is declaring for the 2027 NFL draft, he told ESPN, and he will loom as the favorite to be the top QB taken.",
-  "url": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50759288",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-9c08334f598b3",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-12-12T13:31:30.436Z",
-  "text": "Oklahoma State quarterback Drew Mestemaker is declaring for the NFL draft, he told ESPN\u2019s @PeteThamel, and he\u2019ll loom as the favorite to be the top quarterback taken in the 2027 draft.",
-  "url": "https://www.espn.com/contributor/adam-schefter/9c08334f598b3",
-  "teams": [],
-  "facts": {
-   "id": "espn-9c08334f598b3",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50744251",
-  "source": "ESPN",
-  "author": "Mike Kaye",
-  "time": "2026-12-12T12:49:04Z",
-  "text": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor. Fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of championship disappointment.",
-  "url": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
-  "teams": [
-   "BUF",
-   "MIN",
-   "CIN",
-   "ATL",
-   "CAR"
-  ],
-  "facts": {
-   "id": "espnnews-50744251",
-   "team": "BUF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50754946",
-  "source": "ESPN",
-  "author": "Courtney Cronin",
-  "time": "2026-12-12T12:14:36Z",
-  "text": "How Rome Odunze's rise unlocked a new ceiling for Caleb Williams, Bears offense. The 24-year-old's surge in production marks the arrival of what Chicago had always hoped for -- a QB-WR duo defenses must fear.",
-  "url": "https://www.espn.com/nfl/story/_/id/50754946/rome-odunze-caleb-williams-bears-go-wr",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50754946",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50753798",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-12T11:52:10Z",
-  "text": "How fans handle Super Bowl losses. Here's how fans from the Bengals, Vikings, Panthers, Bills and Falcons handle rooting for a franchise without a Super Bowl win.",
-  "url": "https://www.espn.com/video/clip/_/id/50753798/how-fans-handle-super-bowl-losses",
-  "teams": [
-   "ATL",
-   "BUF",
-   "CAR",
-   "CIN",
-   "MIN"
-  ],
-  "facts": {
-   "id": "espnnews-50753798",
-   "team": "ATL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50745197",
-  "source": "ESPN",
-  "author": "Nate Taylor",
-  "time": "2026-12-12T11:41:59Z",
-  "text": "How Chiefs defense has overtaken Vikings Seahawks as NFL's best. Kansas City entered Week 14 with the league's best defense in several categories.",
-  "url": "https://www.espn.com/nfl/story/_/id/50745197/chiefs-defense-nfl-best-vikings-seahawks",
-  "teams": [
-   "KC",
-   "MIN",
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50745197",
-   "team": "KC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50742447",
-  "source": "ESPN",
-  "author": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
-  "time": "2026-12-12T11:40:38Z",
-  "text": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more. Packers upset win over the Bills? Rushing touchdown for Anthony Richardson? 100 receiving yards for Josh Downs? Let's predict 15 things.",
-  "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
-  "teams": [
-   "IND",
-   "LAC",
-   "GB",
-   "LV",
-   "NO",
-   "DEN",
-   "BUF",
-   "JAX",
-   "CHI",
-   "HOU",
-   "KC",
-   "PHI"
-  ],
-  "facts": {
-   "id": "espnnews-50742447",
-   "team": "IND",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50734997",
-  "source": "ESPN",
-  "author": "Seth Walder",
-  "time": "2026-12-12T11:37:45Z",
-  "text": "ESPN's NFL cornerback scores: What to know for the new coverage metrics, stats. ESPN's cornerback scores grade positioning before the throw, ability to deter targets and what happens when the ball comes in a CB's direction.",
-  "url": "https://www.espn.com/nfl/story/_/id/50734997/cornerback-scores-new-coverage-metrics-stats-positioning",
-  "teams": [
-   "IND",
-   "SF",
-   "LA",
-   "TEN",
-   "DAL",
-   "NYG",
-   "CLE"
-  ],
-  "facts": {
-   "id": "espnnews-50734997",
-   "team": "IND",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50741962",
-  "source": "ESPN",
-  "author": "Turron Davenport",
-  "time": "2026-12-12T11:30:16Z",
-  "text": "Despite contention for No. 1 pick, Titans backing Cam Ward. Titans' GM Mike Borgonzi doubled down on his commitment to Ward claiming he is their guy going forward.",
-  "url": "https://www.espn.com/nfl/story/_/id/50741962/despite-contention-nfl-draft-no-1-pick-titans-back-qb-cam-ward",
-  "teams": [
-   "TEN"
-  ],
-  "facts": {
-   "id": "espnnews-50741962",
-   "team": "TEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50741921",
-  "source": "ESPN",
-  "author": "Sarah Barshop",
-  "time": "2026-12-12T11:28:30Z",
-  "text": "Is Aaron Donald's return meeting his expectations?. \"It wasn't what I expected, but I'm enjoying it,\" says the Rams pass rusher after playing in 10 games so far this season.",
-  "url": "https://www.espn.com/nfl/story/_/id/50741921/aaron-donald-return-meeting-expectations-week-14",
-  "teams": [
-   "LA"
-  ],
-  "facts": {
-   "id": "espnnews-50741921",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50747122",
-  "source": "ESPN",
-  "author": "Ryan McFadden",
-  "time": "2026-12-12T11:25:24Z",
-  "text": "Where Raiders RB Ashton Jeanty has excelled -- and struggled -- in 2026. The Las Vegas running back has had an impressive season as a receiver. But can he improve on the ground?",
-  "url": "https://www.espn.com/nfl/story/_/id/50747122/las-vegas-raiders-ashton-jeanty-rushing-receiving-2026",
-  "teams": [
-   "LV"
-  ],
-  "facts": {
-   "id": "espnnews-50747122",
-   "team": "LV",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50742461",
-  "source": "ESPN",
-  "author": "Michael F. Florio",
-  "time": "2026-12-12T01:33:14Z",
-  "text": "Fantasy football Week 14 inactives: Who's in and who's out?. Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-  "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50742461",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50742950",
-  "source": "ESPN",
-  "author": "Ben Solak",
-  "time": "2026-12-12T00:08:56Z",
-  "text": "Predicting 10 key races in the final month of NFL season: NFC North, DPOY, more. Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
-  "url": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding",
-  "teams": [
-   "CHI",
-   "DET",
-   "MIN",
-   "SEA",
-   "HOU",
-   "SF",
-   "TEN",
-   "LV",
-   "BUF",
-   "KC",
-   "DEN",
-   "MIA",
-   "LAC"
-  ],
-  "facts": {
-   "id": "espnnews-50742950",
-   "team": "CHI",
    "player": null,
    "position": null,
    "status": "other",
