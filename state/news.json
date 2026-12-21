@@ -1,5 +1,1036 @@
 [
  {
+  "id": "espnnews-50850741",
+  "source": "ESPN",
+  "author": "Brooke Pryor",
+  "time": "2026-12-21T20:56:06Z",
+  "text": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury. The Steelers will start Will Howard at quarterback on Sunday against the Panthers, coach Mike McCarthy announced Monday.",
+  "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+  "teams": [
+   "PIT",
+   "CAR"
+  ],
+  "facts": {
+   "id": "espnnews-50850741",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "will start",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50849816",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T20:19:45Z",
+  "text": "Sources: Jaguars lose another OT as Cole Van Lanen has fractured ankle. Jaguars offensive tackle Cole Van Lanen suffered a fractured ankle Sunday, sources told NFL Network's Ian Rapoport and Mike Garafolo.",
+  "url": "https://www.espn.com/nfl/story/_/id/50849816/sources-jaguars-ot-cole-van-lanen-fractured-ankle",
+  "teams": [
+   "JAX"
+  ],
+  "facts": {
+   "id": "espnnews-50849816",
+   "team": "JAX",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-2c6ccea9c3b1b",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-21T20:10:11.738Z",
+  "text": "With QB Mason Rudolph dealing with a hamstring injury, the Steelers now will start QB Will Howard vs. the Panthers, per source.",
+  "url": "https://www.espn.com/contributor/adam-schefter/2c6ccea9c3b1b",
+  "teams": [
+   "PIT",
+   "CAR"
+  ],
+  "facts": {
+   "id": "espn-2c6ccea9c3b1b",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "will start",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50675992",
+  "source": "ESPN",
+  "author": "Ben Solak",
+  "time": "2026-12-21T19:58:24Z",
+  "text": "Patriots-Chiefs betting preview: Tips, analysis and our top prop plays. Odds, analysis and recommended plays to help you bet Monday night's Patriots-Chiefs game.",
+  "url": "https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props",
+  "teams": [
+   "NE",
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50675992",
+   "team": "NE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50849544",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T19:53:55Z",
+  "text": "Super Bowl LX field-rushing fans fined, banned from future NFL games, events. Two fans who ran on the field during Super Bowl LX have pleaded guilty for their actions, resulting in fines, community service and a ban from future games and events.",
+  "url": "https://www.espn.com/nfl/story/_/id/50849544/super-bowl-lx-streakers-fined-banned-nfl-events",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50849544",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50838948",
+  "source": "ESPN",
+  "author": "Nate Taylor",
+  "time": "2026-12-21T19:52:39Z",
+  "text": "How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it. Over his 10 NFL seasons, Mahomes is known for having developed an innate instinct to collect the ball after the milestone moments of teammates.",
+  "url": "https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates",
+  "teams": [
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50838948",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50847554",
+  "source": "ESPN",
+  "author": "Eric Karabell",
+  "time": "2026-12-21T19:45:01Z",
+  "text": "Fantasy football pickups: Mendoza, Wilson lead the way for Week 16. Eric Karabell lists the top available players worth adding for the week ahead.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50847554/fantasy-football-waivers-free-agent-pickups-nfl-week-16",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50847554",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50850083",
+  "source": "ESPN",
+  "author": "Marc Raimondi",
+  "time": "2026-12-21T19:17:22Z",
+  "text": "Falcons RB Bijan Robinson has no structural damage in knee. Falcons running back Bijan Robinson has no structural damage in his knee and is day-to-day. Meanwhile, top wideout Drake London is in the concussion protocol.",
+  "url": "https://www.espn.com/nfl/story/_/id/50850083/falcons-rb-bijan-robinson-no-structural-damage-knee",
+  "teams": [
+   "ATL"
+  ],
+  "facts": {
+   "id": "espnnews-50850083",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50849269",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T18:53:35Z",
+  "text": "Should fantasy managers officially be out on Jayden Daniels?. Should fantasy managers officially be out on Jayden Daniels?",
+  "url": "https://www.espn.com/video/clip/_/id/50849269/should-fantasy-managers-officially-jayden-daniels",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50849269",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50849417",
+  "source": "ESPN",
+  "author": "Sarah Barshop",
+  "time": "2026-12-21T17:41:40Z",
+  "text": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks. Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks.",
+  "url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
+  "teams": [
+   "LA",
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50849417",
+   "team": "LA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50845526",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T17:12:33Z",
+  "text": "Early bets for Week 16: 3 favorites to take before lines move. Which Week 16 lines offered immediate value once odds came out? Here are the games we're jumping on now.",
+  "url": "https://www.espn.com/espn/betting/story/_/id/50845526/nfl-week-16-betting-odds-props-early-picks-predictions",
+  "teams": [
+   "BUF",
+   "DEN",
+   "SF",
+   "KC",
+   "TEN",
+   "LV"
+  ],
+  "facts": {
+   "id": "espnnews-50845526",
+   "team": "BUF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50820413",
+  "source": "ESPN",
+  "author": "Mike Reiss",
+  "time": "2026-12-21T17:09:55Z",
+  "text": "Why the Patriots have struggled to recapture their 2025 success this season. The Patriots' keys to success in 2025 -- an easy schedule, good health and strong identity -- haven't been there in 2026, leaving them at 7-6.",
+  "url": "https://www.espn.com/nfl/story/_/id/50820413/new-england-patriots-recapture-success-playoff",
+  "teams": [
+   "NE"
+  ],
+  "facts": {
+   "id": "espnnews-50820413",
+   "team": "NE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50848644",
+  "source": "ESPN",
+  "author": "Ryan McFadden",
+  "time": "2026-12-21T17:00:13Z",
+  "text": "What happened to the Raiders' offense in the 4th quarter against Denver?. Why couldn't the Raiders capitalize on Fernando Mendoza's impressive performance in the fourth quarter?",
+  "url": "https://www.espn.com/nfl/story/_/id/50848644/las-vegas-raiders-broncos-mendoza-offense-fall-short",
+  "teams": [
+   "LV"
+  ],
+  "facts": {
+   "id": "espnnews-50848644",
+   "team": "LV",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50849153",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T16:53:02Z",
+  "text": "Dopp: Malik Nabers still has not hit his fantasy ceiling. Dopp: Malik Nabers still has not hit his fantasy ceiling ",
+  "url": "https://www.espn.com/video/clip/_/id/50849153/malik-nabers-not-hit-fantasy-ceiling",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50849153",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50838870",
+  "source": "ESPN",
+  "author": "Bill Barnwell",
+  "time": "2026-12-21T16:53:00Z",
+  "text": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders. Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+  "url": "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell",
+  "teams": [
+   "BUF",
+   "CAR",
+   "CHI",
+   "CIN",
+   "DEN",
+   "DET",
+   "JAX",
+   "KC",
+   "MIN",
+   "NYG",
+   "PIT",
+   "SF",
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50838870",
+   "team": "BUF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50848749",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T16:41:25Z",
+  "text": "Stephen A: 'Mike McCarthy should be fired the minute the season is over'. Stephen A: 'Mike McCarthy should be fired the minute the season is over' ",
+  "url": "https://www.espn.com/video/clip/_/id/50848749/mike-mccarthy-fired-minute-season-over",
+  "teams": [
+   "PIT"
+  ],
+  "facts": {
+   "id": "espnnews-50848749",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50848741",
+  "source": "ESPN",
+  "author": "Turron Davenport",
+  "time": "2026-12-21T16:15:38Z",
+  "text": "Source: Titans WR Carnell Tate has low-grade ankle sprain, is week-to-week. Tests on Titans WR Carnell Tate's ankle revealed a low-grade ankle sprain that is expected to leave him week-to-week, a source told ESPN's Adam Schefter.",
+  "url": "https://www.espn.com/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain",
+  "teams": [
+   "TEN"
+  ],
+  "facts": {
+   "id": "espnnews-50848741",
+   "team": "TEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50845192",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T16:11:48Z",
+  "text": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills. Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
+  "url": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals",
+  "teams": [
+   "ARI",
+   "ATL",
+   "BAL",
+   "BUF",
+   "CAR",
+   "CHI",
+   "CIN",
+   "CLE",
+   "DAL",
+   "DEN",
+   "DET",
+   "GB",
+   "HOU",
+   "IND",
+   "JAX",
+   "KC",
+   "LV",
+   "LAC",
+   "LA",
+   "MIA",
+   "MIN",
+   "NE",
+   "NO",
+   "NYG",
+   "NYJ",
+   "PHI",
+   "PIT",
+   "SF",
+   "SEA",
+   "TB",
+   "TEN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50845192",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50848750",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T15:43:02Z",
+  "text": "Stephen A. blasts 'trash' Cowboys for third straight season missing the playoffs. Stephen A. blasts 'trash' Cowboys for third straight season missing the playoffs",
+  "url": "https://www.espn.com/video/clip/_/id/50848750/stephen-blasts-trash-cowboys-third-straight-season-missing-playoffs",
+  "teams": [
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50848750",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50848489",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T15:01:49Z",
+  "text": "How dangerous can the Panthers be in the postseason?. How dangerous can the Panthers be in the postseason?",
+  "url": "https://www.espn.com/video/clip/_/id/50848489/how-dangerous-panthers-postseason",
+  "teams": [
+   "CAR"
+  ],
+  "facts": {
+   "id": "espnnews-50848489",
+   "team": "CAR",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50848505",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T15:01:16Z",
+  "text": "Are the Vikings Super Bowl contenders or pretenders with Kirk Cousins?. Are the Vikings Super Bowl contenders or pretenders with Kirk Cousins?",
+  "url": "https://www.espn.com/video/clip/_/id/50848505/are-vikings-super-bowl-contenders-pretenders-kirk-cousins",
+  "teams": [
+   "MIN"
+  ],
+  "facts": {
+   "id": "espnnews-50848505",
+   "team": "MIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50848084",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T14:38:26Z",
+  "text": "Rex slams Mike McCarthy for OT clock management in Steelers tie. Rex slams Mike McCarthy for OT clock management in Steelers tie ",
+  "url": "https://www.espn.com/video/clip/_/id/50848084/rex-slams-mike-mccarthy-ot-clock-management-steelers-tie",
+  "teams": [
+   "PIT"
+  ],
+  "facts": {
+   "id": "espnnews-50848084",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50848291",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T14:34:49Z",
+  "text": "Rex Ryan: Cowboys are the most undisciplined team in the league. Rex Ryan: Cowboys are the most undisciplined team in the league",
+  "url": "https://www.espn.com/video/clip/_/id/50848291/cowboys-most-undisciplined-team-league",
+  "teams": [
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50848291",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50843428",
+  "source": "ESPN",
+  "author": "Brooke Pryor",
+  "time": "2026-12-21T13:35:01Z",
+  "text": "Warren says Steelers lacking game plan, culture after tie against Ravens. Jaylen Warren said the Steelers were missing a game plan and culture after their unsettling tie Sunday against the Ravens.",
+  "url": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
+  "teams": [
+   "PIT"
+  ],
+  "facts": {
+   "id": "espnnews-50843428",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50846041",
+  "source": "ESPN",
+  "author": "Kevin Seifert",
+  "time": "2026-12-21T07:08:56Z",
+  "text": "Kirk Cousins shoulders blame for interception on Vikings' final offensive play. Pressured most of the night, Vikings quarterback Kirk Cousins shouldered nearly all the blame for a disastrous final offensive play in Sunday's 27-24 loss to the Lions, an effort that resulted in a game-sealing interception by Detroit safety Andre Cisco.",
+  "url": "https://www.espn.com/nfl/story/_/id/50846041/cousins-shoulders-blame-vikings-final-offensive-play",
+  "teams": [
+   "MIN",
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50846041",
+   "team": "MIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50843399",
+  "source": "ESPN",
+  "author": "Jamison Hensley",
+  "time": "2026-12-21T07:06:16Z",
+  "text": "Ravens take issue with officials' calls in OT as tie cements playoff-less season. The Ravens questioned some of the officials' calls in OT of their 13-13 tie with the Steelers, which eventually led to their playoff hopes being ended.",
+  "url": "https://www.espn.com/nfl/story/_/id/50843399/ravens-take-issue-officials-calls-ot-vs-steelers",
+  "teams": [
+   "BAL"
+  ],
+  "facts": {
+   "id": "espnnews-50843399",
+   "team": "BAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50845520",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T07:00:38Z",
+  "text": "Detroit Lions vs. Minnesota Vikings: Game Highlights. Detroit Lions vs. Minnesota Vikings: Game Highlights",
+  "url": "https://www.espn.com/video/clip/_/id/50845520/game-highlights",
+  "teams": [
+   "MIN",
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50845520",
+   "team": "MIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50845031",
+  "source": "ESPN",
+  "author": "Eric Woodyard",
+  "time": "2026-12-21T06:43:25Z",
+  "text": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday. Lions wide receiver Amon-Ra St. Brown was ruled out of Sunday night's win over the Vikings because of a rib injury.",
+  "url": "https://www.espn.com/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings",
+  "teams": [
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50845031",
+   "team": "DET",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50810794",
+  "source": "ESPN",
+  "author": "Eric Woodyard and Kevin Seifert",
+  "time": "2026-12-21T06:19:35Z",
+  "text": "Lions forge into first-place tie in NFC North, complete season sweep of Vikings. The Lions used a spirited defensive effort and two touchdowns from Jahmyr Gibbs to grab a key victory over NFC North rival Minnesota.",
+  "url": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
+  "teams": [
+   "DET",
+   "MIN"
+  ],
+  "facts": {
+   "id": "espnnews-50810794",
+   "team": "DET",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50845483",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T05:58:38Z",
+  "text": "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears. \u2014 The Detroit Lions got yet another gritty win under coach Dan Campbell.",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873138",
+  "teams": [
+   "MIN",
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50845483",
+   "team": "MIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50844796",
+  "source": "ESPN",
+  "author": "Todd Archer",
+  "time": "2026-12-21T04:05:13Z",
+  "text": "Prescott 'frustrated' after Cowboys clinch another losing record. Dak Prescott reflected on a \"very, very frustrating\" year that began with him putting Super Bowl expectations on the team and ended with a losing record.",
+  "url": "https://www.espn.com/nfl/story/_/id/50844796/qb-prescott-frustrated-cowboys-clinch-losing-record",
+  "teams": [
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50844796",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50844783",
+  "source": "ESPN",
+  "author": "Jeff Legwold",
+  "time": "2026-12-21T03:55:00Z",
+  "text": "Broncos grasp for answers to tackling woes as issue sours close call vs. Raiders. Against the Raiders, the Broncos missed 10 more tackles, upping their league-worst total to 95, 17 more than the next-worst team, the Dolphins, after Sunday's play.",
+  "url": "https://www.espn.com/nfl/story/_/id/50844783/broncos-grasp-answers-tackling-woes",
+  "teams": [
+   "DEN"
+  ],
+  "facts": {
+   "id": "espnnews-50844783",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50844635",
+  "source": "ESPN",
+  "author": "Sarah Barshop",
+  "time": "2026-12-21T03:42:31Z",
+  "text": "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down. Myles Garrett has been around the league long enough to know when it's time to try a veteran move.",
+  "url": "https://www.espn.com/nfl/story/_/id/50844635/rams-myles-garrett-baited-cowboys-terence-steele-headbutt-fourth-down",
+  "teams": [
+   "LA",
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50844635",
+   "team": "LA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-db76b7e124e8c",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-21T03:20:35.185Z",
+  "text": "Lions now have downgraded WR Amon-Ra St. Brown to out due to his rib injury.",
+  "url": "https://www.espn.com/contributor/adam-schefter/db76b7e124e8c",
+  "teams": [
+   "DET"
+  ],
+  "facts": {
+   "id": "espn-db76b7e124e8c",
+   "team": "DET",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50043976",
+  "source": "ESPN",
+  "author": "Michael DiRocco",
+  "time": "2026-12-21T03:07:53Z",
+  "text": "Tracking Jaguars CB/WR Travis Hunter's 2026 season: Snaps on offense, defense. Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense. Is there a trend in his usage?",
+  "url": "https://www.espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker",
+  "teams": [
+   "JAX"
+  ],
+  "facts": {
+   "id": "espnnews-50043976",
+   "team": "JAX",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50843489",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T03:07:32Z",
+  "text": "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30. \u2014 Even Bo Nix is amazed he and his Denver Broncos teammates keep pulling off these comeback victories, but there seems to be almost an inevitably when they get the ball late and down a possession.",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873137",
+  "teams": [
+   "LV",
+   "DEN"
+  ],
+  "facts": {
+   "id": "espnnews-50843489",
+   "team": "LV",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50838826",
+  "source": "ESPN",
+  "author": "Dan Graziano",
+  "time": "2026-12-21T02:35:55Z",
+  "text": "Judging overreactions to NFL Week 15: Panthers, Packers could get hot?. Are the Panthers set for a playoff run? Are the Jets a year away from crashing the party? Could the Bucs move on from Baker Mayfield? Let's overreact.",
+  "url": "https://www.espn.com/nfl/story/_/id/50838826/week-15-overreactions-2026-graziano-panthers-mayfield-jets",
+  "teams": [
+   "CAR",
+   "MIA",
+   "TB",
+   "NYJ",
+   "GB"
+  ],
+  "facts": {
+   "id": "espnnews-50838826",
+   "team": "CAR",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50843347",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T02:25:32Z",
+  "text": "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford. \u2014 Myles Garrett grew up 10 miles from the Dallas Cowboys' stadium, and his mother is among several big Cowboys fans in his family.",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873136",
+  "teams": [
+   "LA",
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50843347",
+   "team": "LA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50843044",
+  "source": "ESPN",
+  "author": "Katherine Terrell",
+  "time": "2026-12-21T02:05:30Z",
+  "text": "Despite Saints' Week 15 win at Bucs, it's too little, too late. The defining trait of the Kellen Moore era will be that New Orleans almost always plays its best once things are out of reach.",
+  "url": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late",
+  "teams": [
+   "NO"
+  ],
+  "facts": {
+   "id": "espnnews-50843044",
+   "team": "NO",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50842743",
+  "source": "ESPN",
+  "author": "Anthony Gharib",
+  "time": "2026-12-21T01:55:19Z",
+  "text": "Panthers resurface Bengals' Ja'Marr Chase quote, headline NFL Week 15 trolls. The trolls came out in bunches during Week 15 of the NFL season, led by the Carolina Panthers.",
+  "url": "https://www.espn.com/nfl/story/_/id/50842743/nfl-week-15-trolls",
+  "teams": [
+   "CAR",
+   "CIN",
+   "NYG",
+   "CLE",
+   "BUF",
+   "CHI",
+   "ATL",
+   "WAS",
+   "SF",
+   "LAC",
+   "SEA",
+   "PHI",
+   "LA",
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50842743",
+   "team": "CAR",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50841695",
+  "source": "ESPN",
+  "author": "Matt Bowen and Tristan H. Cockcroft",
+  "time": "2026-12-21T01:46:23Z",
+  "text": "Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet. Tetairoa McMillian, Caleb Williams and Josh Allen propelled fantasy teams in Week 15, while CeeDee Lamb, Jonathan Taylor and Jaylen Warren were among the biggest disappointments.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more",
+  "teams": [
+   "CAR"
+  ],
+  "facts": {
+   "id": "espnnews-50841695",
+   "team": "CAR",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50843398",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T00:48:29Z",
+  "text": "Why fantasy managers should stick with Parker Washington. Why fantasy managers should stick with Parker Washington",
+  "url": "https://www.espn.com/video/clip/_/id/50843398/why-fantasy-managers-stick-parker-washington",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50843398",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50843299",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T00:44:49Z",
+  "text": "Why Malik Nabers and Isaiah Likely are safe fantasy bets down the stretch. Why Malik Nabers and Isaiah Likely are safe fantasy bets down the stretch",
+  "url": "https://www.espn.com/video/clip/_/id/50843299/why-malik-nabers-isaiah-likely-safe-fantasy-bets-stretch",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50843299",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50843393",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-21T00:35:43Z",
+  "text": "Denver Broncos vs. Las Vegas Raiders: Game Highlights. Denver Broncos vs. Las Vegas Raiders: Game Highlights",
+  "url": "https://www.espn.com/video/clip/_/id/50843393/game-highlights",
+  "teams": [
+   "DEN",
+   "LV"
+  ],
+  "facts": {
+   "id": "espnnews-50843393",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-269d935cb04be",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-21T00:23:44.868Z",
+  "text": "Cowboys now have been eliminated from playoff contention, marking the third straight year they will miss the postseason.",
+  "url": "https://www.espn.com/contributor/adam-schefter/269d935cb04be",
+  "teams": [
+   "DAL"
+  ],
+  "facts": {
+   "id": "espn-269d935cb04be",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-8952ceffd962f",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-20T23:01:35.859Z",
+  "text": "An MRI today on Eagles QB Joe Milton revealed he sustained a high ankle sprain that will put the remainder of his season in jeopardy, per sources.",
+  "url": "https://www.espn.com/contributor/adam-schefter/8952ceffd962f",
+  "teams": [
+   "PHI"
+  ],
+  "facts": {
+   "id": "espn-8952ceffd962f",
+   "team": "PHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50841112",
   "source": "ESPN",
   "author": "ESPN",
@@ -6002,1711 +7033,6 @@
   "facts": {
    "id": "espnnews-50782913",
    "team": "DET",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-2a384dc85a874",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-12-14T20:31:35.453Z",
-  "text": "NFL is suspending Lions safety Chuck Clark one game for his actions during Sunday\u2019s win over the Titans.",
-  "url": "https://www.espn.com/contributor/adam-schefter/2a384dc85a874",
-  "teams": [
-   "DET",
-   "TEN"
-  ],
-  "facts": {
-   "id": "espn-2a384dc85a874",
-   "team": "DET",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50782448",
-  "source": "ESPN",
-  "author": "Eric Woodyard",
-  "time": "2026-12-14T20:29:21Z",
-  "text": "Lions right tackle Miller to miss six weeks with knee injury. Lions rookie right tackle Blake Miller will miss six weeks with a knee injury sustained in Sunday's 31-24 win over Tennessee, coach Dan Campbell said Monday.",
-  "url": "https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury",
-  "teams": [
-   "DET"
-  ],
-  "facts": {
-   "id": "espnnews-50782448",
-   "team": "DET",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50782339",
-  "source": "ESPN",
-  "author": "Brady Henderson",
-  "time": "2026-12-14T20:21:52Z",
-  "text": "Seahawks' Ty Okada gets 'really great news' on knee, could return this season. Seahawks safety Ty Okada has a bone, not ligament, knee injury, coach Mike Macdonald said Monday. Okada will miss some time but could return this season.",
-  "url": "https://www.espn.com/nfl/story/_/id/50782339/seahawks-ty-okada-bone-not-ligament-injury-knee",
-  "teams": [
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50782339",
-   "team": "SEA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50119009",
-  "source": "ESPN",
-  "author": "ESPN staff",
-  "time": "2026-12-14T20:06:50Z",
-  "text": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage. The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
-  "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings",
-  "teams": [
-   "ARI",
-   "ATL",
-   "BAL",
-   "BUF",
-   "CAR",
-   "CHI",
-   "CIN",
-   "CLE",
-   "DAL",
-   "DEN",
-   "DET",
-   "GB",
-   "HOU",
-   "IND",
-   "JAX",
-   "KC",
-   "LV",
-   "LAC",
-   "LA",
-   "MIA",
-   "MIN",
-   "NE",
-   "NO",
-   "NYG",
-   "NYJ",
-   "PHI",
-   "PIT",
-   "SF",
-   "SEA",
-   "TB",
-   "TEN",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50119009",
-   "team": "ARI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50782310",
-  "source": "ESPN",
-  "author": "Mike Kaye",
-  "time": "2026-12-14T19:36:52Z",
-  "text": "Panthers rule out top LB Devin Lloyd (groin) for Sunday's game vs. Bengals. The Panthers will be without top linebacker Devin Lloyd against MVP candidate quarterback Joe Burrow and the Bengals in Week 15.",
-  "url": "https://www.espn.com/nfl/story/_/id/50782310/panthers-rule-top-lb-devin-lloyd-groin-sunday",
-  "teams": [
-   "CAR"
-  ],
-  "facts": {
-   "id": "espnnews-50782310",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50782230",
-  "source": "ESPN",
-  "author": "Tim McManus",
-  "time": "2026-12-14T19:26:41Z",
-  "text": "Source: Eagles' Jalyx Hunt has broken hand, putting status in question. Eagles edge rusher Jalyx Hunt broke his right hand Sunday against the Indianapolis Colts, a source told NFL Network's Ian Rapoport and Mike Garafolo.",
-  "url": "https://www.espn.com/nfl/story/_/id/50782230/source-eagles-pass-rusher-jalyx-hunt-broken-hand",
-  "teams": [
-   "PHI"
-  ],
-  "facts": {
-   "id": "espnnews-50782230",
-   "team": "PHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50782322",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T19:20:55Z",
-  "text": "Play fantasy in the NFL playoffs. Be the last team standing.. Play fantasy football in the NFL playoffs with our knockout-style game. Can you last long enough to be the last team standing?",
-  "url": "https://www.espn.com/video/clip/_/id/50782322/play-fantasy-nfl-playoffs-last-team-standing",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50782322",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50781175",
-  "source": "ESPN",
-  "author": "Courtney Cronin",
-  "time": "2026-12-14T18:48:09Z",
-  "text": "Source: LB Devin Bush, Bears' second-leading tackler, has torn ACL. Bears linebacker Devin Bush suffered a season-ending torn ACL in his right knee in Sunday's victory over the Dolphins, a source told ESPN's Adam Schefter.",
-  "url": "https://www.espn.com/nfl/story/_/id/50781175/source-bears-lb-devin-bush-torn-acl",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50781175",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50780332",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T18:40:02Z",
-  "text": "Early bets for Week 15: 2 'dogs, 2 favorites to take before the lines move. Lines move fast in the NFL.  We've got four picks we like right now in four matchups with playoff implications in Week 15.",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50780332/nfl-week-15-betting-odds-props-early-picks-predictions",
-  "teams": [
-   "MIN",
-   "CLE",
-   "CAR",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50780332",
-   "team": "MIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50780613",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T18:40:01Z",
-  "text": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups. Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
-  "teams": [
-   "ARI",
-   "ATL",
-   "CAR",
-   "CHI",
-   "CIN",
-   "DAL",
-   "BAL",
-   "CLE",
-   "DEN",
-   "DET",
-   "GB",
-   "HOU",
-   "IND",
-   "JAX",
-   "KC",
-   "LV",
-   "LAC",
-   "LA",
-   "MIA",
-   "MIN",
-   "NE",
-   "NO",
-   "NYG",
-   "NYJ",
-   "PHI",
-   "PIT",
-   "SF",
-   "SEA",
-   "TB",
-   "TEN",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50780613",
-   "team": "ARI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50782000",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T18:33:54Z",
-  "text": "Bill OT Dion Dawkins: The world needs to understand that Josh Allen never left. Bill OT Dion Dawkins: The world needs to understand that Josh Allen never left",
-  "url": "https://www.espn.com/video/clip/_/id/50782000/world-needs-understand-josh-allen-never-left",
-  "teams": [
-   "BUF"
-  ],
-  "facts": {
-   "id": "espnnews-50782000",
-   "team": "BUF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-49466506",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T18:27:26Z",
-  "text": "Betting buzz: Bills take control of the AFC odds board after Chiefs-Bengals battle. As the rest of the AFC waits to see how Steelers-Jaguars impacts the playoffs, the Bills solidified their status.",
-  "url": "https://www.espn.com/espn/betting/story/_/id/49466506/nfl-betting-buzz-odds-updates-line-moves-spreads",
-  "teams": [
-   "BUF",
-   "CIN",
-   "KC",
-   "DEN",
-   "CLE",
-   "JAX",
-   "PIT",
-   "NYG",
-   "ARI"
-  ],
-  "facts": {
-   "id": "espnnews-49466506",
-   "team": "BUF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50673125",
-  "source": "ESPN",
-  "author": "Seth Walder",
-  "time": "2026-12-14T17:45:30Z",
-  "text": "Steelers-Jaguars betting preview: Tips, analysis and our top prop plays. Seth Walder has two defensive props he likes for Monday night's Steelers-Jaguars game.",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50673125/nfl-week-14-odds-cowboys-seahawks-betting-preview-props",
-  "teams": [
-   "PIT",
-   "JAX"
-  ],
-  "facts": {
-   "id": "espnnews-50673125",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50779013",
-  "source": "ESPN",
-  "author": "Eric Karabell",
-  "time": "2026-12-14T17:35:28Z",
-  "text": "Fantasy football pickups: Take some chances on Tampa Bay's top trio. Eric Karabell lists the top available players worth adding for the week ahead.",
-  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50779013/fantasy-football-waivers-free-agent-pickups-nfl-week-15",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50779013",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50781407",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T16:59:56Z",
-  "text": "Stephen A. calls out McVay and Rams for disappointing season. Stephen A. calls out McVay and Rams for disappointing season ",
-  "url": "https://www.espn.com/video/clip/_/id/50781407/stephen-calls-mcvay-rams-disappointing-season",
-  "teams": [
-   "LA"
-  ],
-  "facts": {
-   "id": "espnnews-50781407",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50781286",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T16:47:58Z",
-  "text": "Is Chuba Hubbard fantasy football's MVP?. Is Chuba Hubbard fantasy football's MVP?",
-  "url": "https://www.espn.com/video/clip/_/id/50781286/is-chuba-hubbard-fantasy-football-mvp",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50781286",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50781250",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T16:44:56Z",
-  "text": "Grading Bijan Robinson's fantasy season through 14 weeks. Grading Bijan Robinson's fantasy season through 14 weeks",
-  "url": "https://www.espn.com/video/clip/_/id/50781250/grading-bijan-robinson-fantasy-season-14-weeks",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50781250",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50781178",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T16:40:40Z",
-  "text": "Should fantasy managers have buyer's remorse with Ja'Marr Chase?. Should fantasy managers have buyer's remorse with Ja'Marr Chase?",
-  "url": "https://www.espn.com/video/clip/_/id/50781178/should-fantasy-managers-buyer-remorse-jamarr-chase",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50781178",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50780874",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T16:05:23Z",
-  "text": "Stephen A.: The AFC doesn't fear the Chiefs as it has in years past. Stephen A.: The AFC doesn't fear the Chiefs as it has in years past",
-  "url": "https://www.espn.com/video/clip/_/id/50780874/afc-fear-chiefs-in-years-past",
-  "teams": [
-   "KC"
-  ],
-  "facts": {
-   "id": "espnnews-50780874",
-   "team": "KC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-49545945",
-  "source": "ESPN",
-  "author": "Sarah Barshop",
-  "time": "2026-12-14T16:03:50Z",
-  "text": "How active NFL players continue to redefine all-time sack list. Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
-  "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
-  "teams": [
-   "LA",
-   "PIT",
-   "DAL",
-   "NO",
-   "BAL",
-   "ARI",
-   "ATL",
-   "BUF",
-   "CAR",
-   "CHI",
-   "CIN",
-   "CLE",
-   "DEN",
-   "DET",
-   "GB",
-   "HOU",
-   "IND",
-   "JAX",
-   "KC",
-   "LV",
-   "LAC",
-   "MIA",
-   "MIN",
-   "NE",
-   "NYG",
-   "NYJ",
-   "PHI",
-   "SF",
-   "SEA",
-   "TB",
-   "TEN",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-49545945",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50780719",
-  "source": "ESPN",
-  "author": "Ian Rapoport",
-  "time": "2026-12-14T15:54:44Z",
-  "text": "Sources: NFL investigating leaguewide coaches' headset outage from Sunday slate. The NFL is investigating a leaguewide outage of coaches' headsets during Sunday's games, sources told NFL Network.",
-  "url": "https://www.espn.com/nfl/story/_/id/50780719/sources-nfl-investigating-leaguewide-coach-headset-outage",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50780719",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50780662",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T15:54:15Z",
-  "text": "Why Stephen A. is worried about Packers after they blew 17-point lead to Bills. Why Stephen A. is worried about Packers after they blew 17-point lead to Bills",
-  "url": "https://www.espn.com/video/clip/_/id/50780662/why-stephen-worried-packers-blew-17-point-lead-bills",
-  "teams": [
-   "GB"
-  ],
-  "facts": {
-   "id": "espnnews-50780662",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50779959",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T15:24:04Z",
-  "text": "'Get Up' crew full of praise for Shedeur Sanders after win over Falcons. 'Get Up' crew full of praise for Shedeur Sanders after win over Falcons",
-  "url": "https://www.espn.com/video/clip/_/id/50779959/get-crew-full-praise-shedeur-sanders-win-falcons",
-  "teams": [
-   "CLE"
-  ],
-  "facts": {
-   "id": "espnnews-50779959",
-   "team": "CLE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50780440",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T15:11:28Z",
-  "text": "Is Sirianni on the hot seat after Eagles loss to Colts?. Is Sirianni on the hot seat after Eagles loss to Colts?",
-  "url": "https://www.espn.com/video/clip/_/id/50780440/is-sirianni-hot-seat-eagles-loss-colts",
-  "teams": [
-   "PHI"
-  ],
-  "facts": {
-   "id": "espnnews-50780440",
-   "team": "PHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50779921",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T14:12:24Z",
-  "text": "Domonique Foxworth upset with officiating in Bengals-Chiefs. Domonique Foxworth upset with officiating in Bengals-Chiefs",
-  "url": "https://www.espn.com/video/clip/_/id/50779921/domonique-foxworth-upset-officiating-bengals-chiefs",
-  "teams": [
-   "CIN",
-   "KC"
-  ],
-  "facts": {
-   "id": "espnnews-50779921",
-   "team": "CIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50779481",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T13:46:42Z",
-  "text": "What did Josh Allen, Bills prove in win over Packers?. What did Josh Allen, Bills prove in win over Packers?",
-  "url": "https://www.espn.com/video/clip/_/id/50779481/what-did-josh-allen-bills-prove-win-packers",
-  "teams": [
-   "BUF"
-  ],
-  "facts": {
-   "id": "espnnews-50779481",
-   "team": "BUF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50777334",
-  "source": "ESPN",
-  "author": "Brady Henderson",
-  "time": "2026-12-14T04:45:12Z",
-  "text": "Sam Darnold breaks out with 5 TDs as Seahawks tout 'remarkable' display by QB. After injuries and interceptions defined Sam Darnold's first three months, his teammates were happy to revel in his five-touchdown performance Sunday.",
-  "url": "https://www.espn.com/nfl/story/_/id/50777334/seahawks-sam-darnold-breaks-5-tds-vs-giants",
-  "teams": [
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50777334",
-   "team": "SEA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50777048",
-  "source": "ESPN",
-  "author": "Alanis Thames",
-  "time": "2026-12-14T03:44:50Z",
-  "text": "QB Justin Herbert has best game of season in Chargers' rout of Raiders. Quarterback Justin Herbert threw for a season-high 272 yards and accounted for four touchdowns in the Chargers' first game since firing offensive coordinator Mike McDaniel, a 41-18 win over the Raiders.",
-  "url": "https://www.espn.com/nfl/story/_/id/50777048/justin-herbert-best-game-season-chargers-rout-raiders",
-  "teams": [
-   "LAC"
-  ],
-  "facts": {
-   "id": "espnnews-50777048",
-   "team": "LAC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50776745",
-  "source": "ESPN",
-  "author": "Rob Demovsky",
-  "time": "2026-12-14T03:20:07Z",
-  "text": "Packers' Tucker Kraft carted off with knee injury vs. Bills. Packers TE Tucker Kraft was carted off with a knee injury Sunday night.",
-  "url": "https://www.espn.com/nfl/story/_/id/50776745/packers-tucker-kraft-carted-knee-injury-vs-bills",
-  "teams": [
-   "GB"
-  ],
-  "facts": {
-   "id": "espnnews-50776745",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50776812",
-  "source": "ESPN",
-  "author": "Nick Wagoner",
-  "time": "2026-12-14T03:19:36Z",
-  "text": "49ers clinch NFC West, earliest they've wrapped up division since 2011. The 49ers clinched the NFC West with their win Sunday against the Rams, the earliest they've wrapped up the division since 2011.",
-  "url": "https://www.espn.com/nfl/story/_/id/50776812/49ers-beat-rams-clinch-nfc-west-4-games-left",
-  "teams": [
-   "SF",
-   "LA"
-  ],
-  "facts": {
-   "id": "espnnews-50776812",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50776778",
-  "source": "ESPN",
-  "author": "Courtney Cronin",
-  "time": "2026-12-14T03:18:41Z",
-  "text": "Bears vow to be better after sloppy victory vs. 1-win Dolphins. The Bears admitted they were far from their best in a narrow 29-23 victory over the one-win Dolphins but were ultimately satisfied to extend their league-best winning streak.",
-  "url": "https://www.espn.com/nfl/story/_/id/50776778/bears-vow-better-sloppy-win-vs-one-win-dolphins",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50776778",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50776564",
-  "source": "ESPN",
-  "author": "Sarah Barshop",
-  "time": "2026-12-14T03:17:50Z",
-  "text": "Rams' Matthew Stafford: Elbow fine, able to make throws all over field. Rams QB Matthew Stafford said his ailing elbow isn't affecting his ability to make throws to all parts of the field.",
-  "url": "https://www.espn.com/nfl/story/_/id/50776564/rams-matthew-stafford-eases-worries-ailing-elbow",
-  "teams": [
-   "LA"
-  ],
-  "facts": {
-   "id": "espnnews-50776564",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50773100",
-  "source": "ESPN",
-  "author": "ESPN Staff",
-  "time": "2026-12-14T03:06:28Z",
-  "text": "NFL Week 14 trolls: Colts take aim at Eagles with Philly-themed posts. The Colts went full Philly on the Eagles, and the Panthers went into the archives after scoring 52 points.",
-  "url": "https://www.espn.com/nfl/story/_/id/50773100/week-14-nfl-trolls",
-  "teams": [
-   "ATL",
-   "CAR",
-   "CLE",
-   "DEN",
-   "IND",
-   "PHI",
-   "WAS",
-   "NO",
-   "LAC",
-   "LV",
-   "SEA",
-   "NYG"
-  ],
-  "facts": {
-   "id": "espnnews-50773100",
-   "team": "ATL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50769294",
-  "source": "ESPN",
-  "author": "NFL Nation",
-  "time": "2026-12-14T03:00:22Z",
-  "text": "Week 14 NFL highlights: Best plays, moments, touchdowns, more. Check here for Sunday's top moments and TDs as Josh Allen and Jordan Love take the field.",
-  "url": "https://www.espn.com/nfl/story/_/id/50769294/week-14-sunday-highlights-best-plays-touchdowns-2026",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50769294",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775811",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T02:47:32Z",
-  "text": "Jaxon Smith-Njigba catches 3 of Sam Darnold's 5 TD passes as Seahawks rout Giants 38-10. \u2014 Jaxon Smith-Njigba caught three of Sam Darnold's five touchdown passes, and the Seattle Seahawks rolled to a 38-10 win over the New York Giants on Sunday.",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873121",
-  "teams": [
-   "SEA",
-   "NYG"
-  ],
-  "facts": {
-   "id": "espnnews-50775811",
-   "team": "SEA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50774344",
-  "source": "ESPN",
-  "author": "Matt Bowen and Tristan H. Cockcroft",
-  "time": "2026-12-14T02:21:02Z",
-  "text": "Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop. Chuba Hubbard, Jameson Williams and Baker Mayfield propelled fantasy teams in Week 14, while Kenneth Walker III and DeVonta Smith were among the biggest disappointments.",
-  "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50774344/nfl-week-14-fantasy-football-winners-losers-injuries-rankings-more",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50774344",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50776655",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T02:17:40Z",
-  "text": "Can Bryce Young be trusted for the fantasy playoffs?. Can Bryce Young be trusted for the fantasy playoffs?",
-  "url": "https://www.espn.com/video/clip/_/id/50776655/can-bryce-young-trusted-fantasy-playoffs",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50776655",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775063",
-  "source": "ESPN",
-  "author": "Ben Baby",
-  "time": "2026-12-14T02:13:54Z",
-  "text": "Joe Burrow: Win vs. K.C. 'big,' but Bengals already considered selves contenders. The notion that Sunday's 30-20 victory over the Chiefs was required to instill self-confidence with the Bengals felt like \"hyperbole\" to quarterback Joe Burrow.",
-  "url": "https://www.espn.com/nfl/story/_/id/50775063/joe-burrow-win-vs-chiefs-big-bengals-already-contenders",
-  "teams": [
-   "CIN"
-  ],
-  "facts": {
-   "id": "espnnews-50775063",
-   "team": "CIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50776537",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T02:12:21Z",
-  "text": "Anthony Richardson is QB1 material for his Week 15 matchup. Anthony Richardson is QB1 material for his Week 15 matchup",
-  "url": "https://www.espn.com/video/clip/_/id/50776537/anthony-richardson-qb1-material-week-15-matchup",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50776537",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50776469",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T02:00:58Z",
-  "text": "Why Kyle Monangai is set up for a strong finish to the season. Why Kyle Monangai is set up for a strong finish to the season",
-  "url": "https://www.espn.com/video/clip/_/id/50776469/why-kyle-monangai-set-strong-finish-season",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50776469",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50770979",
-  "source": "ESPN",
-  "author": "NFL Nation",
-  "time": "2026-12-14T01:58:56Z",
-  "text": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games. Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
-  "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
-  "teams": [
-   "CLE",
-   "ATL",
-   "IND",
-   "PHI",
-   "CAR",
-   "NO",
-   "DET",
-   "TEN",
-   "MIA",
-   "CHI",
-   "KC",
-   "CIN",
-   "TB",
-   "BAL",
-   "WAS",
-   "HOU",
-   "DEN",
-   "NYJ",
-   "SF",
-   "LA",
-   "LAC",
-   "LV",
-   "NYG",
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50770979",
-   "team": "CLE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775479",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T01:58:41Z",
-  "text": "The 49ers clinch the NFC West with a 27-12 victory over the Rams. \u2014 The San Francisco 49ers knocked off their first goals for the season with plenty of time to spare, clinching the NFC West with four weeks remaining. Next up is wrapping up the No. 1 seed and...",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873120",
-  "teams": [
-   "SF",
-   "LA"
-  ],
-  "facts": {
-   "id": "espnnews-50775479",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775388",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T01:57:32Z",
-  "text": "Justin Herbert accounts for 4 TDs as Chargers beat Raiders 41-18 in Shane Day's play-calling debut. \u2014 Chargers coach Jim Harbaugh deflected questions about whether he should have made Shane Day the play-caller earlier in the season.",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873118",
-  "teams": [
-   "LV",
-   "LAC"
-  ],
-  "facts": {
-   "id": "espnnews-50775388",
-   "team": "LV",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50776398",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T01:53:44Z",
-  "text": "Nico Collins rounding into form for the fantasy playoffs. Nico Collins rounding into form for the fantasy playoffs",
-  "url": "https://www.espn.com/video/clip/_/id/50776398/nico-collins-rounding-form-fantasy-playoffs",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50776398",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775959",
-  "source": "ESPN",
-  "author": "Nate Taylor",
-  "time": "2026-12-14T01:49:34Z",
-  "text": "Patrick Mahomes takes blame for end zone INT, recent fourth-quarter woes. Patrick Mahomes took the blame for a late-game INT at the 2-yard line while acknowledging the Chiefs' recent struggles in the fourth quarter of close games.",
-  "url": "https://www.espn.com/nfl/story/_/id/50775959/mahomes-takes-blame-endzone-int-recent-4th-quarter-woes",
-  "teams": [
-   "KC"
-  ],
-  "facts": {
-   "id": "espnnews-50775959",
-   "team": "KC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775831",
-  "source": "ESPN",
-  "author": "Katherine Terrell",
-  "time": "2026-12-14T01:39:56Z",
-  "text": "Saints' Cameron Jordan on playoff drought: 'Feels like we failed the city'. The veteran is at the end of his storied career, saying \"it's bigger than just not being in the playoffs. It's realizing that we did not capture potential.\"",
-  "url": "https://www.espn.com/nfl/story/_/id/50775831/cameron-jordan-new-orleans-saints-playoff-drought",
-  "teams": [
-   "NO"
-  ],
-  "facts": {
-   "id": "espnnews-50775831",
-   "team": "NO",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50770748",
-  "source": "ESPN",
-  "author": "Dan Graziano",
-  "time": "2026-12-14T01:32:18Z",
-  "text": "Judging overreactions to NFL Week 14: Mahomes-Burrow rematch, Anthony Richardson. Is a Joe Burrow-Patrick Mahomes AFC title game rematch coming? Are the Commanders playoff-bound after all? We're overreacting to Week 14.",
-  "url": "https://www.espn.com/nfl/story/_/id/50770748/week-14-overreactions-2026-graziano-bengals-chiefs-rematch",
-  "teams": [
-   "CIN",
-   "KC",
-   "CLE",
-   "NE",
-   "IND",
-   "LAC",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50770748",
-   "team": "CIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775781",
-  "source": "ESPN",
-  "author": "Jeff Legwold",
-  "time": "2026-12-14T01:23:45Z",
-  "text": "Broncos stun Jets late, win 17th straight one-score game in regular season. Sunday was the 17th consecutive time the Broncos have won a one-score game in the regular season, something Sean Payton said isn't an accident.",
-  "url": "https://www.espn.com/nfl/story/_/id/50775781/broncos-win-17th-straight-one-score-game-regular-season",
-  "teams": [
-   "NYJ",
-   "DEN"
-  ],
-  "facts": {
-   "id": "espnnews-50775781",
-   "team": "NYJ",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775234",
-  "source": "ESPN",
-  "author": "Mike Kaye",
-  "time": "2026-12-14T01:20:56Z",
-  "text": "Panthers, fans celebrate Jonathon Brooks' 1st career TD after long journey back. Jonathon Brooks' first career touchdown was a long time coming as the Panthers running back had been sidelined for 40 of 47 regular-season games over his three-year tenure in Carolina.",
-  "url": "https://www.espn.com/nfl/story/_/id/50775234/panthers-fans-celebrate-jonathon-brooks-first-career-touchdown-long-journey-back",
-  "teams": [
-   "CAR"
-  ],
-  "facts": {
-   "id": "espnnews-50775234",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775268",
-  "source": "ESPN",
-  "author": "Marcel Louis-Jacques",
-  "time": "2026-12-14T01:16:09Z",
-  "text": "Dolphins blame themselves for Bears fans' Hard Rock Stadium takeover in Miami. Bears fans took up an overwhelming majority of the seats at Hard Rock Stadium during the team's 29-23 win.",
-  "url": "https://www.espn.com/nfl/story/_/id/50775268/bears-fans-hard-rock-stadium-dolphins-fans",
-  "teams": [
-   "MIA"
-  ],
-  "facts": {
-   "id": "espnnews-50775268",
-   "team": "MIA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775200",
-  "source": "ESPN",
-  "author": "Rich Cimini",
-  "time": "2026-12-14T01:00:11Z",
-  "text": "How the Jets' costly Cover 0 blitz delivered another painful loss. New York is 2-6 in one-score games, with the latest against the Broncos cementing another losing season.",
-  "url": "https://www.espn.com/nfl/story/_/id/50775200/jets-cover-0-blitz-loss-broncos",
-  "teams": [
-   "NYJ"
-  ],
-  "facts": {
-   "id": "espnnews-50775200",
-   "team": "NYJ",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775182",
-  "source": "ESPN",
-  "author": "Stephen Holder",
-  "time": "2026-12-14T00:50:31Z",
-  "text": "Anthony Richardson Sr. reflects on journey after emotional win leading Colts. Anthony Richardson Sr., the once-embattled ex-first-round pick, had tears of joy streaming down his face near the end of the Colts' 27-0 win vs. the Eagles.",
-  "url": "https://www.espn.com/nfl/story/_/id/50775182/anthony-richardson-sr-reflects-journey-colts-win",
-  "teams": [
-   "IND"
-  ],
-  "facts": {
-   "id": "espnnews-50775182",
-   "team": "IND",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775346",
-  "source": "ESPN",
-  "author": "Jamison Hensley",
-  "time": "2026-12-14T00:47:37Z",
-  "text": "Baker Mayfield stuns Ravens, throws 1st walk-off TD pass in Buccaneers' history. Mayfield made some dramatic history to keep the Buccaneers in the playoff hunt and extend the Ravens' misery in close games.",
-  "url": "https://www.espn.com/nfl/story/_/id/50775346/mayfield-throws-1st-walk-td-pass-buccaneers-history",
-  "teams": [
-   "TB",
-   "BAL"
-  ],
-  "facts": {
-   "id": "espnnews-50775346",
-   "team": "TB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50774907",
-  "source": "ESPN",
-  "author": "John Keim",
-  "time": "2026-12-14T00:41:09Z",
-  "text": "Jayden Daniels leans on his legs in Commanders' OT win vs. Texans. Commanders quarterback Jayden Daniels threw for only 79 yards Sunday against the Texans but rushed for 75, including a 29-yard run in overtime to set up Drew Stevens' game-winning 35-yard field goal.",
-  "url": "https://www.espn.com/nfl/story/_/id/50774907/jayden-daniels-29-yard-run-helps-commanders-beat-texans-over",
-  "teams": [
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50774907",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775549",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T00:32:35Z",
-  "text": "New York Giants vs. Seattle Seahawks: Game Highlights. New York Giants vs. Seattle Seahawks: Game Highlights",
-  "url": "https://www.espn.com/video/clip/_/id/50775549/game-highlights",
-  "teams": [
-   "NYG",
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50775549",
-   "team": "NYG",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775470",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T00:28:57Z",
-  "text": "Los Angeles Chargers vs. Las Vegas Raiders: Game Highlights. Los Angeles Chargers vs. Las Vegas Raiders: Game Highlights",
-  "url": "https://www.espn.com/video/clip/_/id/50775470/game-highlights",
-  "teams": [
-   "LAC",
-   "LV"
-  ],
-  "facts": {
-   "id": "espnnews-50775470",
-   "team": "LAC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50774410",
-  "source": "ESPN",
-  "author": "Tim McManus",
-  "time": "2026-12-14T00:26:40Z",
-  "text": "Eagles players throw support behind 'glue' Nick Sirianni after 27-0 loss. Eagles players threw their support behind coach Nick Sirianni after being shut out at home 27-0 by the Colts on Sunday.",
-  "url": "https://www.espn.com/nfl/story/_/id/50774410/eagles-players-throw-support-glue-nick-sirianni",
-  "teams": [
-   "PHI"
-  ],
-  "facts": {
-   "id": "espnnews-50774410",
-   "team": "PHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espn-aa7fda72e7ea1",
-  "source": "ESPN",
-  "author": "Adam Schefter",
-  "time": "2026-12-14T00:21:39.959Z",
-  "text": "With today\u2019s win over the Rams, the 49ers now have clinched the NFC West.",
-  "url": "https://www.espn.com/contributor/adam-schefter/aa7fda72e7ea1",
-  "teams": [
-   "SF",
-   "LA"
-  ],
-  "facts": {
-   "id": "espn-aa7fda72e7ea1",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775267",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-14T00:20:06Z",
-  "text": "49ers take down Rams to clinch NFC West crown. 49ers take down Rams to clinch NFC West crown",
-  "url": "https://www.espn.com/video/clip/_/id/50775267/49ers-take-rams-clinch-nfc-west-crown",
-  "teams": [
-   "SF",
-   "LA"
-  ],
-  "facts": {
-   "id": "espnnews-50775267",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50774742",
-  "source": "ESPN",
-  "author": "Daniel Oyefusi",
-  "time": "2026-12-14T00:09:59Z",
-  "text": "Browns' Shedeur Sanders completes 30 of 33 passes, beats dad's former team. Shedeur Sanders completed 30 of 33 passes for 235 yards and one touchdown in the Browns' 27-13 win.",
-  "url": "https://www.espn.com/nfl/story/_/id/50774742/browns-shedeur-sanders-dazzles-deion-hand",
-  "teams": [
-   "CLE"
-  ],
-  "facts": {
-   "id": "espnnews-50774742",
-   "team": "CLE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50774125",
-  "source": "ESPN",
-  "author": "Marc Raimondi",
-  "time": "2026-12-13T23:56:22Z",
-  "text": "Andy Dalton to remain Falcons' starter despite loss, another playoff-less year. Andy Dalton will remain the Falcons' starter next weekend against the Commanders.",
-  "url": "https://www.espn.com/nfl/story/_/id/50774125/qb-andy-dalton-remain-starter-falcons",
-  "teams": [
-   "ATL"
-  ],
-  "facts": {
-   "id": "espnnews-50774125",
-   "team": "ATL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775082",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T23:54:36Z",
-  "text": "KC Concepcion continues to be a plug-and-play WR in fantasy. KC Concepcion continues to be a plug-and-play WR in fantasy",
-  "url": "https://www.espn.com/video/clip/_/id/50775082/kc-concepcion-continues-plug-play-wr-fantasy",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50775082",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50775006",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T23:49:58Z",
-  "text": "Why Shedeur Sanders is a serviceable QB for the fantasy playoffs. Why Shedeur Sanders is a serviceable QB for the fantasy playoffs",
-  "url": "https://www.espn.com/video/clip/_/id/50775006/why-shedeur-sanders-serviceable-qb-fantasy-playoffs",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50775006",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50773386",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T23:40:32Z",
-  "text": "Mayfield's TD pass to Otton on final play gives Bucs 33-32 win, hands Ravens 8th straight loss. \u2014 In the chaotic aftermath of Cade Otton's game-winning touchdown, Tampa Bay coach Todd Bowles mistakenly thought someone else had made that diving snag.",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873116",
-  "teams": [
-   "BAL",
-   "TB"
-  ],
-  "facts": {
-   "id": "espnnews-50773386",
-   "team": "BAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50774846",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T23:40:00Z",
-  "text": "Why Travis Kelce still has weekly upside in fantasy. Why Travis Kelce still has weekly upside in fantasy",
-  "url": "https://www.espn.com/video/clip/_/id/50774846/why-travis-kelce-weekly-upside-fantasy",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50774846",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50774728",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T23:37:02Z",
-  "text": "Could Raheim Sanders earn a bigger share of the Browns' backfield?. Could Raheim Sanders earn a bigger share of the Browns' backfield?",
-  "url": "https://www.espn.com/video/clip/_/id/50774728/could-raheim-sanders-earn-bigger-share-browns-backfield",
-  "teams": [
-   "CLE"
-  ],
-  "facts": {
-   "id": "espnnews-50774728",
-   "team": "CLE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50773484",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T23:34:33Z",
-  "text": "Bo Nix sparks a frantic late rally as Broncos stun Jets 24-22 on last-second kick by Wil Lutz. \u2014 Bo Nix and the Denver Broncos have been in this position plenty of times, comeback kids who thrive in one-score contests.",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873112",
-  "teams": [
-   "NYJ",
-   "DEN"
-  ],
-  "facts": {
-   "id": "espnnews-50773484",
-   "team": "NYJ",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50774674",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T23:32:50Z",
-  "text": "Why Cam Ward is blossoming into must-start fantasy QB. Why Cam Ward is blossoming into must-start fantasy QB",
-  "url": "https://www.espn.com/video/clip/_/id/50774674/why-cam-ward-blossoming-start-fantasy-qb",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50774674",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50774658",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T23:29:54Z",
-  "text": "Is Jared Goff a viable QB for the fantasy playoffs?. Is Jared Goff a viable QB for the fantasy playoffs?",
-  "url": "https://www.espn.com/video/clip/_/id/50774658/is-jared-goff-viable-qb-fantasy-playoffs",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50774658",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50773306",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T23:26:32Z",
-  "text": "Bryce Young and Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35. \u2014 Bryce Young admitted that sometimes after he hands the ball off to Chuba Hubbard, he'll just stand there and watch the running back do his thing.",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873115",
-  "teams": [
-   "CAR",
-   "NO"
-  ],
-  "facts": {
-   "id": "espnnews-50773306",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50773686",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T22:14:29Z",
-  "text": "Indianapolis Colts vs. Philadelphia Eagles - Game Highlights. Indianapolis Colts vs. Philadelphia Eagles - Game Highlights ",
-  "url": "https://www.espn.com/video/clip/_/id/50773686/indianapolis-colts-vs-philadelphia-eagles-game-highlights",
-  "teams": [
-   "IND",
-   "PHI"
-  ],
-  "facts": {
-   "id": "espnnews-50773686",
-   "team": "IND",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50773590",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T22:09:39Z",
-  "text": "Houston Texans vs. Washington Commanders: Game Highlight. Houston Texans vs. Washington Commanders: Game Highlight",
-  "url": "https://www.espn.com/video/clip/_/id/50773590/game-highlight",
-  "teams": [
-   "WAS",
-   "HOU"
-  ],
-  "facts": {
-   "id": "espnnews-50773590",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50773390",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T21:56:32Z",
-  "text": "Chicago Bears vs. Miami Dolphins: Game Highlight. Chicago Bears vs. Miami Dolphins: Game Highlight",
-  "url": "https://www.espn.com/video/clip/_/id/50773390/game-highlight",
-  "teams": [
-   "MIA",
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50773390",
-   "team": "MIA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50773364",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T21:52:22Z",
-  "text": "Buccaneers send Ravens to their 8th-straight loss with thrilling win. Buccaneers send Ravens to their 8th-straight loss with thrilling win",
-  "url": "https://www.espn.com/video/clip/_/id/50773364/buccaneers-send-ravens-their-8th-straight-loss-thrilling-win",
-  "teams": [
-   "TB",
-   "BAL"
-  ],
-  "facts": {
-   "id": "espnnews-50773364",
-   "team": "TB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50773382",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-13T21:52:03Z",
-  "text": "Denver Broncos vs. New York Jets: Game Highlights. Denver Broncos vs. New York Jets: Game Highlights",
-  "url": "https://www.espn.com/video/clip/_/id/50773382/game-highlights",
-  "teams": [
-   "DEN",
-   "NYJ"
-  ],
-  "facts": {
-   "id": "espnnews-50773382",
-   "team": "DEN",
    "player": null,
    "position": null,
    "status": "other",
