@@ -1,5 +1,956 @@
 [
  {
+  "id": "espnnews-50860740",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-22T19:41:05Z",
+  "text": "Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs. Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs",
+  "url": "https://www.espn.com/video/clip/_/id/50860740/nick-allegretti-dalton-risner-reflect-memorable-gifts-qbs",
+  "teams": [
+   "CIN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50860740",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50850356",
+  "source": "ESPN",
+  "author": "Tristan H. Cockcroft",
+  "time": "2026-12-22T19:15:45Z",
+  "text": "Knockout league pickups for Week 16-17: Ranking the best players for the final weeks. Who are the top stars for managers to turn to for the final weeks of Knockout league campaigns?",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50850356/fantasy-football-knockout-league-pickups-week-16-17",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50850356",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50859041",
+  "source": "ESPN",
+  "author": "Stephen Holder",
+  "time": "2026-12-22T18:56:21Z",
+  "text": "Colts' CJ Allen, Grover Stewart to IR, done for season. Colts linebacker CJ Allen and nose tackle Grover Stewart have been placed on injured reserve and are done for the season.",
+  "url": "https://www.espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season",
+  "teams": [
+   "IND"
+  ],
+  "facts": {
+   "id": "espnnews-50859041",
+   "team": "IND",
+   "player": null,
+   "position": null,
+   "status": "injured reserve",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-49742016",
+  "source": "ESPN",
+  "author": "ESPN Analytics",
+  "time": "2026-12-22T18:02:48Z",
+  "text": "2026 NFL pass rush, run stop, blocking win rate rankings. Our win rate metrics stack the NFL's top teams and players in run blocking, run stopping, pass protection and pass rushing.",
+  "url": "https://www.espn.com/nfl/story/_/id/49742016/2026-win-rates-team-player-rankings-pass-rush-run-stop-blocking",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-49742016",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50859032",
+  "source": "ESPN",
+  "author": "Marc Raimondi",
+  "time": "2026-12-22T17:39:20Z",
+  "text": "Sources: Falcons to start Daniel Jones vs. Bucs. The Falcons are planning to start Daniel Jones at quarterback, sources told ESPN's Adam Schefter. He will be the team's fourth starting QB this season.",
+  "url": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
+  "teams": [
+   "ATL"
+  ],
+  "facts": {
+   "id": "espnnews-50859032",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50850544",
+  "source": "ESPN",
+  "author": "Eric Karabell",
+  "time": "2026-12-22T17:32:18Z",
+  "text": "Fantasy football flex and superflex rankings for Week 16. Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50850544",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50858667",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-22T17:28:04Z",
+  "text": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts. Bengals RB Chase Brown suffered an ankle sprain that puts his availability for the game vs. the Colts in real doubt, sources told NFL Network's Ian Rapoport",
+  "url": "https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain",
+  "teams": [
+   "CIN"
+  ],
+  "facts": {
+   "id": "espnnews-50858667",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50858786",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-22T17:17:26Z",
+  "text": "Yates, Clay face off on Taylor vs. Cook as a better fantasy RB play in Week 16. Yates, Clay face off on Taylor vs. Cook as a better fantasy RB play in Week 16",
+  "url": "https://www.espn.com/video/clip/_/id/50858786/yates-clay-face-taylor-vs-cook-better-fantasy-rb-play-week-16",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50858786",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50858777",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-22T17:15:40Z",
+  "text": "Is Jordan Love or Fernando Mendoza a better fantasy play in Week 16?. Is Jordan Love or Fernando Mendoza a better fantasy play in Week 16?",
+  "url": "https://www.espn.com/video/clip/_/id/50858777/is-jordan-love-fernando-mendoza-better-fantasy-play-week-16",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50858777",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50850102",
+  "source": "ESPN",
+  "author": "ESPN staff",
+  "time": "2026-12-22T17:07:22Z",
+  "text": "NFL Week 16 playoff picture: Clinching scenarios for postseason spots, divisions. Four teams have clinched playoff spots and division titles. Here's how five more can get into the postseason in Week 16, plus scenarios for the two 1-seeds.",
+  "url": "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16",
+  "teams": [
+   "BUF",
+   "DEN",
+   "CHI",
+   "DET",
+   "MIN",
+   "SF",
+   "NYG"
+  ],
+  "facts": {
+   "id": "espnnews-50850102",
+   "team": "BUF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50858896",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-22T16:46:36Z",
+  "text": "Is Pat Bryant or Nico Collins a better fantasy football play in Week 16?. Is Pat Bryant or Nico Collins a better fantasy football play in Week 16?",
+  "url": "https://www.espn.com/video/clip/_/id/50858896/is-pat-bryant-nico-collins-better-fantasy-football-play-week-16",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50858896",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50850321",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-22T16:41:42Z",
+  "text": "Fantasy football rankings for Week 16: Running back. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50850321",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50855235",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-22T16:38:48Z",
+  "text": "Fantasy football rankings for Week 16: IDP. Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855235/nfl-fantasy-football-rankings-2026-idp",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50855235",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50855070",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-22T16:37:45Z",
+  "text": "Fantasy football rankings for Week 16: Kicker. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855070/nfl-fantasy-football-rankings-2026-k-kicker",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50855070",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50855167",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-22T16:36:52Z",
+  "text": "Fantasy football rankings for Week 16: D/ST. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50855167",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50854954",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-22T16:36:14Z",
+  "text": "Fantasy football rankings for Week 16: Tight end. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50854954",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50850471",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-22T16:35:02Z",
+  "text": "Fantasy football rankings for Week 16: Wide receiver. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50850471",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50858801",
+  "source": "ESPN",
+  "author": "Jamison Hensley",
+  "time": "2026-12-22T16:33:23Z",
+  "text": "NFL puts Ravens' Rashod Bateman on commissioner exempt list after indictment. The NFL has placed Ravens WR Rashod Bateman on the commissioner exempt list after he was indicted by a Georgia grand jury in a domestic violence case.",
+  "url": "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list",
+  "teams": [
+   "BAL"
+  ],
+  "facts": {
+   "id": "espnnews-50858801",
+   "team": "BAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50850131",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-22T16:26:11Z",
+  "text": "Fantasy football rankings for Week 16: Quarterback. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850131/nfl-fantasy-football-rankings-2026-qb-quarterback",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50850131",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-224289cd4ff98",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-22T16:20:19.2Z",
+  "text": "Falcons are planning to start QB Daniel Jones for Sunday\u2019s game vs. the Buccaneers, per sources. Andy Dalton will return to the bench, and the Falcons now will be going on their fourth different starting QB this season.",
+  "url": "https://www.espn.com/contributor/adam-schefter/224289cd4ff98",
+  "teams": [
+   "TB",
+   "ATL"
+  ],
+  "facts": {
+   "id": "espn-224289cd4ff98",
+   "team": "TB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-50d5f2622f19b",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-22T16:14:46.759Z",
+  "text": "The NFL now has placed Ravens WR Rashod Bateman on the Commissioner Exempt List. Bateman may not practice nor attend games while on the list.\n\nBateman was indicted Friday by a Georgia grand jury in a domestic violence case involving the mother of his child.",
+  "url": "https://www.espn.com/contributor/adam-schefter/50d5f2622f19b",
+  "teams": [
+   "BAL"
+  ],
+  "facts": {
+   "id": "espn-50d5f2622f19b",
+   "team": "BAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-05516599a68ab",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-22T16:10:40.685Z",
+  "text": "Flex: the Week 17 Eagles-49ers\u2019 game is being removed from Sunday Night Football and replaced with an AFC Championship rematch Broncos-Patriots game.",
+  "url": "https://www.espn.com/contributor/adam-schefter/05516599a68ab",
+  "teams": [
+   "PHI",
+   "SF",
+   "NE",
+   "DEN"
+  ],
+  "facts": {
+   "id": "espn-05516599a68ab",
+   "team": "PHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50858521",
+  "source": "ESPN",
+  "author": "Kevin Seifert",
+  "time": "2026-12-22T15:54:22Z",
+  "text": "Source: Vikings, still seeking dependable No. 3 WR, reach deal with Slayton. The Vikings have agreed to terms with veteran receiver Darius Slayton, a source told ESPN's Jeremy Fowler on Tuesday.",
+  "url": "https://www.espn.com/nfl/story/_/id/50858521/vikings-reach-deal-wr-darius-slayton",
+  "teams": [
+   "MIN"
+  ],
+  "facts": {
+   "id": "espnnews-50858521",
+   "team": "MIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50852811",
+  "source": "ESPN",
+  "author": "Mike Kaye",
+  "time": "2026-12-22T15:39:39Z",
+  "text": "Panthers' potent offense leaves defenses picking their poison. One of the NFL's most well-rounded offenses is leaning into its multitude of options behind Bryce Young & Co.",
+  "url": "https://www.espn.com/nfl/story/_/id/50852811/carolina-panthers-nfl-bryce-young-potent-offense-poison",
+  "teams": [
+   "CAR"
+  ],
+  "facts": {
+   "id": "espnnews-50852811",
+   "team": "CAR",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50857960",
+  "source": "ESPN",
+  "author": "Tim McManus",
+  "time": "2026-12-22T15:31:25Z",
+  "text": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured. The Eagles will start Tanner McKee at quarterback Thursday night against the Texans with Joe Milton sidelined with an ankle injury.",
+  "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
+  "teams": [
+   "PHI"
+  ],
+  "facts": {
+   "id": "espnnews-50857960",
+   "team": "PHI",
+   "player": null,
+   "position": null,
+   "status": "will start",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50858313",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-22T15:29:52Z",
+  "text": "Stephen A Smith: Mahomes is in a situation where he can no longer be the hero.   Stephen A Smith: Mahomes is in a situation where he can no longer be the hero",
+  "url": "https://www.espn.com/video/clip/_/id/50858313/mahomes-situation-where-no-longer-hero",
+  "teams": [
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50858313",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50850166",
+  "source": "ESPN",
+  "author": "NFL Nation",
+  "time": "2026-12-22T15:28:24Z",
+  "text": "NFL Power Rankings: Stacking 32 teams for Week 16, plus offseason wish lists. How does every NFL team stack up heading into Week 16? We made our 1-32 ranking and picked the No. 1 thing on each team's offseason wish list.",
+  "url": "https://www.espn.com/nfl/story/_/id/50850166/nfl-power-rankings-week-16-offseason-signings-trades-draft",
+  "teams": [
+   "KC",
+   "LAC",
+   "LV",
+   "DEN",
+   "NE",
+   "NYJ",
+   "MIA",
+   "BUF",
+   "BAL",
+   "PIT",
+   "CLE",
+   "CIN",
+   "HOU",
+   "IND",
+   "TEN",
+   "JAX",
+   "SEA",
+   "SF",
+   "LA",
+   "ARI",
+   "PHI",
+   "WAS",
+   "NYG",
+   "DAL",
+   "DET",
+   "CHI",
+   "GB",
+   "MIN",
+   "TB",
+   "ATL",
+   "CAR",
+   "NO"
+  ],
+  "facts": {
+   "id": "espnnews-50850166",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50858296",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-22T15:27:40Z",
+  "text": "Chris Jones: Super Bowl 'far-fetched' for Chiefs after another close loss. After losing another close game and three of their past four, Chiefs defensive tackle Chris Jones says \"right now, Super Bowl is so far-fetched.\"",
+  "url": "https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats",
+  "teams": [
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50858296",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-49869659",
+  "source": "ESPN",
+  "author": "Mike Clay",
+  "time": "2026-12-22T14:47:00Z",
+  "text": "Expected fantasy points (xFP): 2026 leaderboard for WRs. xFP focuses solely on opportunity. Here are the leaders for 2026.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/49869659/fantasy-football-2026-expected-fantasy-points-xfp-wr",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-49869659",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-49869631",
+  "source": "ESPN",
+  "author": "Mike Clay",
+  "time": "2026-12-22T14:44:34Z",
+  "text": "Expected fantasy points (xFP): 2026 leaderboard for RBs. xFP focuses solely on opportunity. Here are the leaders for 2026.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/49869631/2026-fantasy-football-expected-fantasy-points-xfp-rb",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-49869631",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-49869194",
+  "source": "ESPN",
+  "author": "Mike Clay",
+  "time": "2026-12-22T14:41:38Z",
+  "text": "NFL expected touchdown (xTD) leaderboard for 2026. Opportunity-adjusted TD leaders tell you not only who's scoring but who's getting the opportunities to score.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/49869194/2026-fantasy-football-rankings-nfl-expected-td-opportunity-xtd",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-49869194",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50849837",
+  "source": "ESPN",
+  "author": "Ben Solak",
+  "time": "2026-12-22T14:40:34Z",
+  "text": "Seven things Solak thinks for NFL Week 16: Takes on MVP, Steelers, Broncos, more. Let's kick off Week 16 with takes on Brock Purdy's MVP case, the Broncos' late-game heroics, Mike McCarthy's latest snafu and the No. 1 pick race.",
+  "url": "https://www.espn.com/nfl/story/_/id/50849837/week-16-seven-things-solak-thinks-mvp-purdy-broncos-steelers",
+  "teams": [
+   "SF",
+   "CAR",
+   "SEA",
+   "MIA",
+   "LAC",
+   "PIT",
+   "DEN",
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50849837",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50856885",
+  "source": "ESPN",
+  "author": "Michael F. Florio",
+  "time": "2026-12-22T14:39:40Z",
+  "text": "Still alive in the fantasy playoffs? Here are five tips to help you win in Week 16. With six NFL games on the schedule before Sunday, Michael F. Florio offers tips to help improve your title chances.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50856885/espn-fantasy-football-how-navigate-week-16-tips-win",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50856885",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-47879765",
+  "source": "ESPN",
+  "author": "Mike Clay",
+  "time": "2026-12-22T14:38:31Z",
+  "text": "Fantasy football 2026 defensive depth charts. Your guide to each NFL team's most valuable fantasy defensive players for the 2026 season.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/47879765/fantasy-football-2026-defensive-depth-charts",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-47879765",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50857693",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-22T14:36:53Z",
+  "text": "Can Will Howard save the Steelers?. Can Will Howard save the Steelers?",
+  "url": "https://www.espn.com/video/clip/_/id/50857693/can-howard-save-steelers",
+  "teams": [
+   "PIT"
+  ],
+  "facts": {
+   "id": "espnnews-50857693",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-47879613",
+  "source": "ESPN",
+  "author": "Mike Clay",
+  "time": "2026-12-22T14:36:14Z",
+  "text": "Fantasy football 2026 offensive depth charts. Your guide to each NFL team's most valuable offensive players from a fantasy standpoint for the 2026 season.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/47879613/fantasy-football-2026-offensive-depth-charts",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-47879613",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-41965450",
+  "source": "ESPN",
+  "author": "Keith Jenkins",
+  "time": "2026-12-22T14:32:50Z",
+  "text": "What are the longest NFL postseason droughts?. Some NFL teams routinely reach the postseason, while others aren't so lucky. Here's a look at the longest postseason droughts in history.",
+  "url": "https://www.espn.com/nfl/story/_/id/41965450/what-longest-nfl-postseason-droughts",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-41965450",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50857826",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-22T14:25:53Z",
+  "text": "Steve Smith Sr. believes Pickens needs to leave Dallas. Steve Smith Sr. believes Pickens needs to leave Dallas",
+  "url": "https://www.espn.com/video/clip/_/id/50857826/steve-smith-sr-believes-pickens-needs-leave-dallas",
+  "teams": [
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50857826",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50857506",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-22T14:25:07Z",
+  "text": "Can the Chiefs be trusted in playoffs?. Can the Chiefs be trusted in playoffs? ",
+  "url": "https://www.espn.com/video/clip/_/id/50857506/can-chiefs-trusted-playoffs",
+  "teams": [
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50857506",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50117108",
+  "source": "ESPN",
+  "author": "Mike Clay",
+  "time": "2026-12-22T14:09:12Z",
+  "text": "Strength of schedule (SOS): Every team's year-to-date and rest-of-season ratings. Ranking each team's remaining schedule and how it might impact every position's fantasy performance.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50117108/fantasy-football-2026-strength-schedule-rest-season",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50117108",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50851043",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-22T13:29:30Z",
+  "text": "Fantasy football: Live Knockout, free agency, lineup advice with ESPN expert. ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50851043/fantasy-football-waiver-wire-knockout-chat-week-16",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50851043",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50851510",
+  "source": "ESPN",
+  "author": "Rich Cimini",
+  "time": "2026-12-22T13:14:48Z",
+  "text": "Can the Jets carry momentum from recent winning ways into final 3 games?. After wining three of its last four, New York is hoping it can continue its winning ways.",
+  "url": "https://www.espn.com/nfl/story/_/id/50851510/jets-winning-ways-momentum-aaron-glenn",
+  "teams": [
+   "NYJ"
+  ],
+  "facts": {
+   "id": "espnnews-50851510",
+   "team": "NYJ",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50850330",
+  "source": "ESPN",
+  "author": "Jeff Legwold",
+  "time": "2026-12-22T13:00:27Z",
+  "text": "The underrated All-Pro: No one torments quarterbacks like Broncos DT Zach Allen. Zach Allen doesn't get the same spotlight that many of the NFL's top pass rushers do, but no one hits QBs more often than the star Broncos defensive tackle.",
+  "url": "https://www.espn.com/nfl/story/_/id/50850330/broncos-dt-zach-allen-all-pro-underrated-quarterback-hits",
+  "teams": [
+   "DEN"
+  ],
+  "facts": {
+   "id": "espnnews-50850330",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50855580",
+  "source": "ESPN",
+  "author": "Mike Reiss",
+  "time": "2026-12-22T12:59:37Z",
+  "text": "Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF. New England Patriots quarterback Tommy DeVito engineered a 23-20 comeback victory over the Kansas City Chiefs on Monday night at Arrowhead Stadium, a win that now puts his 8-6 club in control of its playoff hopes in the AFC with three games remaining.",
+  "url": "https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs",
+  "teams": [
+   "NE",
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50855580",
+   "team": "NE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50849159",
+  "source": "ESPN",
+  "author": "Nick Wagoner",
+  "time": "2026-12-22T11:00:02Z",
+  "text": "Has Kaelon Black solved the 49ers' RB2 spot behind Christian McCaffrey?. For years, the 49ers struggled to keep the run game going when Christian McCaffrey was on the sideline. But they might have found an answer in Kaelon Black.",
+  "url": "https://www.espn.com/nfl/story/_/id/50849159/san-francisco-49ers-christian-mccaffrey-kaelon-black-rotation",
+  "teams": [
+   "SF"
+  ],
+  "facts": {
+   "id": "espnnews-50849159",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50851930",
   "source": "ESPN",
   "author": "Jamison Hensley",
@@ -6096,908 +7047,6 @@
    "status": "released",
    "starting_qb": null,
    "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50790930",
-  "source": "ESPN",
-  "author": "Daniel Oyefusi",
-  "time": "2026-12-15T19:33:02Z",
-  "text": "Deion shreds Shedeur critics' predraft racial stereotypes after seeing son win. Deion Sanders said on \"The Pivot Podcast\" that he was \"brought to tears\" watching his son Shedeur Sanders' latest winning performance with the Browns.",
-  "url": "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win",
-  "teams": [
-   "CLE"
-  ],
-  "facts": {
-   "id": "espnnews-50790930",
-   "team": "CLE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50790994",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T19:22:07Z",
-  "text": "Sonny Styles joins McAfee, details adjustment from college to NFL. Sonny Styles joins McAfee, details adjustment from college to NFL",
-  "url": "https://www.espn.com/video/clip/_/id/50790994/sonny-styles-joins-mcafee-details-adjustment-college-nfl",
-  "teams": [
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50790994",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50789710",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T19:12:46Z",
-  "text": "Is Ted Hurst III a good fantasy candidate down the stretch?. Is Ted Hurst III a good fantasy candidate down the stretch?",
-  "url": "https://www.espn.com/video/clip/_/id/50789710/is-ted-hurst-iii-good-fantasy-candidate-stretch",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50789710",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50790074",
-  "source": "ESPN",
-  "author": "Eric Karabell",
-  "time": "2026-12-15T18:50:31Z",
-  "text": "Fantasy football flex and superflex rankings for Week 15. Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50790074",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50790548",
-  "source": "ESPN",
-  "author": "Courtney Cronin",
-  "time": "2026-12-15T18:28:43Z",
-  "text": "Governor signs legislation aimed to create path for Bears to stay in Illinois. The bill Illinois Governor JB Pritzker signed Tuesday would allow Cook County municipalities to create stadium authorities in an effort to keep Bears.",
-  "url": "https://www.espn.com/nfl/story/_/id/50790548/illinois-governor-signs-act-aimed-keep-bears-illinois",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50790548",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-47819308",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T18:05:12Z",
-  "text": "Super Bowl 2027 on ESPN: Date, location, venue, more details. The 2027 Super Bowl will air on ESPN for the first time in network history. Learn more information about Super Bowl LXI festivities now.",
-  "url": "https://www.espn.com/nfl/story/_/id/47819308/super-bowl-2027-espn-how-watch-schedule-facts-stats",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-47819308",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50790146",
-  "source": "ESPN",
-  "author": "Tim McManus",
-  "time": "2026-12-15T17:11:57Z",
-  "text": "Sirianni rejects notion losing better for Eagles: 'We're fighting for our lives'. Nick Sirianni gave a passionate response during a radio interview when asked about the sentiment that losing at this point would be better for the Eagles.",
-  "url": "https://www.espn.com/nfl/story/_/id/50790146/nick-sirianni-rejects-notion-losing-eagles-best-interest",
-  "teams": [
-   "PHI"
-  ],
-  "facts": {
-   "id": "espnnews-50790146",
-   "team": "PHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50789822",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T17:11:40Z",
-  "text": "Field Yates: I'm not playing Bo Nix this week. Field Yates: I'm not playing Bo Nix this week",
-  "url": "https://www.espn.com/video/clip/_/id/50789822/not-playing-bo-nix-week",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50789822",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50789698",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T16:47:01Z",
-  "text": "Dopp: Pat Bryant is legitimately the Broncos' WR1. Dopp: Pat Bryant is legitimately the Broncos' WR1",
-  "url": "https://www.espn.com/video/clip/_/id/50789698/pat-bryant-legitimately-broncos-wr1",
-  "teams": [
-   "DEN"
-  ],
-  "facts": {
-   "id": "espnnews-50789698",
-   "team": "DEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50789829",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T16:46:18Z",
-  "text": "Should fantasy managers consider sitting Derrick Henry?. Should fantasy managers consider sitting Derrick Henry?",
-  "url": "https://www.espn.com/video/clip/_/id/50789829/should-fantasy-managers-consider-sitting-derrick-henry",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50789829",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50789755",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T16:45:31Z",
-  "text": "Is Quentin Johnston a worthwhile fantasy play this week?. Is Quentin Johnston a worthwhile fantasy play this week?",
-  "url": "https://www.espn.com/video/clip/_/id/50789755/is-quentin-johnston-worthwhile-fantasy-play-week",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50789755",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50789493",
-  "source": "ESPN",
-  "author": "Pete Thamel",
-  "time": "2026-12-15T16:33:26Z",
-  "text": "Clemson All-American DB Ashton Hampton declares for NFL draft. Clemson defensive back Ashton Hampton is declaring for the NFL draft, where he projects to be a top-10 pick.",
-  "url": "https://www.espn.com/college-football/story/_/id/50789493/clemson-db-ashton-hampton-declares-nfl-draft",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50789493",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50786140",
-  "source": "ESPN",
-  "author": "ESPN Fantasy",
-  "time": "2026-12-15T15:39:40Z",
-  "text": "Fantasy football rankings for Week 15: IDP. Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
-  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786140/nfl-fantasy-football-rankings-2026-idp",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50786140",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50786086",
-  "source": "ESPN",
-  "author": "ESPN Fantasy",
-  "time": "2026-12-15T15:36:15Z",
-  "text": "Fantasy football rankings for Week 15: Kicker. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786086/nfl-fantasy-football-rankings-2026-k-kicker",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50786086",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50789565",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T15:35:04Z",
-  "text": "Why Stephen A. hopes Steelers miss playoffs. Why Stephen A. hopes Steelers miss playoffs",
-  "url": "https://www.espn.com/video/clip/_/id/50789565/why-stephen-hopes-steelers-miss-playoffs",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50789565",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50785986",
-  "source": "ESPN",
-  "author": "ESPN Fantasy",
-  "time": "2026-12-15T15:34:31Z",
-  "text": "Fantasy football rankings for Week 15: D/ST. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785986/nfl-fantasy-football-rankings-2026-dst-defense",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50785986",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50785709",
-  "source": "ESPN",
-  "author": "ESPN Fantasy",
-  "time": "2026-12-15T15:32:36Z",
-  "text": "Fantasy football rankings for Week 15: Tight end. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785709/nfl-fantasy-football-rankings-2026-te-tight-end",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50785709",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50785565",
-  "source": "ESPN",
-  "author": "ESPN Fantasy",
-  "time": "2026-12-15T15:29:46Z",
-  "text": "Fantasy football rankings for Week 15: Wide receiver. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785565/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50785565",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50785259",
-  "source": "ESPN",
-  "author": "ESPN Fantasy",
-  "time": "2026-12-15T15:26:50Z",
-  "text": "Fantasy football rankings for Week 15: Running back. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785259/nfl-fantasy-football-rankings-2026-rb-running-back",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50785259",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50785050",
-  "source": "ESPN",
-  "author": "ESPN Fantasy",
-  "time": "2026-12-15T15:23:59Z",
-  "text": "Fantasy football rankings for Week 15: Quarterback. Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-  "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785050/nfl-fantasy-football-rankings-2026-qb-quarterback",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50785050",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50783370",
-  "source": "ESPN",
-  "author": "NFL Nation",
-  "time": "2026-12-15T15:23:21Z",
-  "text": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking stats. How does every NFL team stack up heading into Week 15? We made our 1-32 list and picked the most surprising statistical rankings for each squad.",
-  "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats",
-  "teams": [
-   "KC",
-   "LAC",
-   "LV",
-   "DEN",
-   "NE",
-   "NYJ",
-   "MIA",
-   "BUF",
-   "BAL",
-   "PIT",
-   "CLE",
-   "CIN",
-   "HOU",
-   "IND",
-   "TEN",
-   "JAX",
-   "SEA",
-   "SF",
-   "LA",
-   "ARI",
-   "PHI",
-   "WAS",
-   "NYG",
-   "DAL",
-   "DET",
-   "CHI",
-   "GB",
-   "MIN",
-   "TB",
-   "ATL",
-   "CAR",
-   "NO"
-  ],
-  "facts": {
-   "id": "espnnews-50783370",
-   "team": "KC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50789235",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T15:11:23Z",
-  "text": "Trevor Lawrence reports concussion symptoms after win over Steelers. Trevor Lawrence reports concussion symptoms after win over Steelers",
-  "url": "https://www.espn.com/video/clip/_/id/50789235/trevor-lawrence-reports-concussion-symptoms-win-steelers",
-  "teams": [
-   "JAX"
-  ],
-  "facts": {
-   "id": "espnnews-50789235",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50789441",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T15:09:44Z",
-  "text": "Steve Smith Sr.: JSN could be the Jerry Rice of our time. Steve Smith Sr.: JSN could be the Jerry Rice of our time",
-  "url": "https://www.espn.com/video/clip/_/id/50789441/jsn-jerry-rice-our",
-  "teams": [
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50789441",
-   "team": "SEA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50783365",
-  "source": "ESPN",
-  "author": "Ben Solak",
-  "time": "2026-12-15T15:03:48Z",
-  "text": "Seven things Solak thinks for NFL Week 15: Takes on Packers, Aaron Glenn, Chiefs. Let's kick off Week 15 with takes on the Packers' postseason chances, two coaches and a GM on the hot seat, and Chuba Hubbard's breakout.",
-  "url": "https://www.espn.com/nfl/story/_/id/50783365/week-15-seven-things-solak-thinks-packers-jets-chiefs",
-  "teams": [
-   "SF",
-   "HOU",
-   "BAL",
-   "NYJ",
-   "CAR",
-   "GB",
-   "KC"
-  ],
-  "facts": {
-   "id": "espnnews-50783365",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-49869463",
-  "source": "ESPN",
-  "author": "Mike Clay",
-  "time": "2026-12-15T15:03:26Z",
-  "text": "2026 expected fantasy points against (xFPA) by position. Measuring the best defenses against specific positions by using expected points vs. actual fantasy production.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/49869463/2026-fantasy-football-expected-points-xfpa-position-qb-rb-wr-te",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-49869463",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-49745176",
-  "source": "ESPN",
-  "author": "ESPN staff",
-  "time": "2026-12-15T14:58:16Z",
-  "text": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 14. With Week 14 complete, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
-  "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-49745176",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-49869566",
-  "source": "ESPN",
-  "author": "Mike Clay",
-  "time": "2026-12-15T14:55:16Z",
-  "text": "Expected fantasy points (xFP): 2026 leaderboard for QBs. xFP focuses solely on opportunity. Here are the leaders for 2026.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/49869566/2026-fantasy-football-expected-fantasy-points-xfp-qb",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-49869566",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50788949",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T14:31:25Z",
-  "text": "Are the Steelers worse without Aaron Rodgers?. Are the Steelers worse without Aaron Rodgers? ",
-  "url": "https://www.espn.com/video/clip/_/id/50788949/are-steelers-worse-aaron-rodgers",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50788949",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50783312",
-  "source": "ESPN",
-  "author": "Ben Baby",
-  "time": "2026-12-15T13:25:44Z",
-  "text": "He's not WR1, but Bengals star Tee Higgins is a vital X factor. Higgins made a catch Sunday that few others can pull off, enhancing his reputation for coming up big in big moments.",
-  "url": "https://www.espn.com/nfl/story/_/id/50783312/bengals-tee-higgins-passing-offense",
-  "teams": [
-   "CIN"
-  ],
-  "facts": {
-   "id": "espnnews-50783312",
-   "team": "CIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50781282",
-  "source": "ESPN",
-  "author": "Todd Archer",
-  "time": "2026-12-15T13:20:09Z",
-  "text": "Is Quinnen Williams having a DPOY season for Cowboys?. Williams is posting some high-end stats, but the Cowboys have one of the worst defenses in the NFL.",
-  "url": "https://www.espn.com/nfl/story/_/id/50781282/dallas-cowboys-quinnen-williams-dpoy",
-  "teams": [
-   "DAL"
-  ],
-  "facts": {
-   "id": "espnnews-50781282",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50788882",
-  "source": "ESPN",
-  "author": "Leonard Solms",
-  "time": "2026-12-15T13:19:55Z",
-  "text": "JSN, Chuba Hubbard both record triple touchdowns in huge offensive week for NFL stars with Africa links. While there have been many notable performances by NFL stars of proud African heritage over decades in the league, week 14 saw two of the best in recent memory.",
-  "url": "https://www.espn.com/espn/story/_/id/50788882/jsn-chuba-hubbard-record-triple-touchdowns-huge-offensive-week-nfl-stars-africa-links",
-  "teams": [
-   "CAR",
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50788882",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-49794361",
-  "source": "ESPN",
-  "author": "ESPN staff",
-  "time": "2026-12-15T12:00:48Z",
-  "text": "2027 NFL draft order projections for Round 1, chances for top pick after Week 14. It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 ahead of Week 15.",
-  "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-  "teams": [
-   "ARI",
-   "ATL",
-   "BAL",
-   "BUF",
-   "CAR",
-   "CIN",
-   "CLE",
-   "DAL",
-   "DEN",
-   "DET",
-   "HOU",
-   "KC",
-   "LV",
-   "LAC",
-   "MIA",
-   "MIN",
-   "NE",
-   "NO",
-   "NYG",
-   "NYJ",
-   "PHI",
-   "PIT",
-   "SF",
-   "SEA",
-   "TB",
-   "TEN",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-49794361",
-   "team": "ARI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50781944",
-  "source": "ESPN",
-  "author": "Mike Kaye and Ryan McFadden",
-  "time": "2026-12-15T11:33:55Z",
-  "text": "Who's catching 'em all? A look at the Pok\u00e9mon craze that's taking over the NFL. A dozen NFL players share how they've turned a hobby into a passion and, in some cases, a money-making obsession.",
-  "url": "https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu",
-  "teams": [
-   "CAR",
-   "ATL",
-   "ARI",
-   "LA",
-   "CIN",
-   "LV",
-   "PIT",
-   "PHI",
-   "NE"
-  ],
-  "facts": {
-   "id": "espnnews-50781944",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50786598",
-  "source": "ESPN",
-  "author": "Michael Dirocco",
-  "time": "2026-12-15T08:29:58Z",
-  "text": "Jaguars place Trevor Lawrence in concussion protocol after win. Jaguars QB Trevor Lawrence suffered a concussion in Monday night's win over the Steelers, and he has been placed in the concussion protocol.",
-  "url": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
-  "teams": [
-   "JAX"
-  ],
-  "facts": {
-   "id": "espnnews-50786598",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50787037",
-  "source": "ESPN",
-  "author": "Michael Dirocco",
-  "time": "2026-12-15T07:26:57Z",
-  "text": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos. J.K. Dobbins rushed for 47 yards and a touchdown on nine carries in his first game with Jacksonville after getting waived by Denver earlier this month.",
-  "url": "https://www.espn.com/nfl/story/_/id/50787037/dobbins-says-jaguars-debut-shows-done-dirty-broncos",
-  "teams": [
-   "JAX",
-   "DEN"
-  ],
-  "facts": {
-   "id": "espnnews-50787037",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50771972",
-  "source": "ESPN",
-  "author": "Michael DiRocco and Brooke Pryor",
-  "time": "2026-12-15T05:55:30Z",
-  "text": "Jags dominate Steelers, move to brink of AFC South title. Jacksonville can clinch the division next week after its defense shut down Pittsburgh.",
-  "url": "https://www.espn.com/nfl/story/_/id/50771972/2026-nfl-week-14-pittsburgh-steelers-jacksonville-jaguars",
-  "teams": [
-   "PIT",
-   "JAX"
-  ],
-  "facts": {
-   "id": "espnnews-50771972",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50786135",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T05:28:34Z",
-  "text": "Jaguars lean on ground game and defense to beat Steelers 27-9 in a steady rain. \u2014 Between cranes, scaffolding and temporary lights positioned in a tarped-off upper deck, Jacksonville's stadium hardly looked ready for primetime.",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873123",
-  "teams": [
-   "JAX",
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50786135",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50786518",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T05:20:56Z",
-  "text": "Travis Hunter addresses on-field exchange with DK Metcalf. Travis Hunter addresses on-field exchange with DK Metcalf",
-  "url": "https://www.espn.com/video/clip/_/id/50786518/travis-hunter-addresses-field-exchange-dk-metcalf",
-  "teams": [
-   "JAX",
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50786518",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50785706",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T04:44:04Z",
-  "text": "James Harrison trolls Peyton Manning's form in the weight room. James Harrison trolls Peyton Manning's form in the weight room",
-  "url": "https://www.espn.com/video/clip/_/id/50785706/james-harrison-trolls-peyton-manning-form-weight-room",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50785706",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50786146",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-15T04:18:52Z",
-  "text": "Jaguars make easy work of Steelers in the rain on MNF. Jaguars make easy work of Steelers in the rain on MNF",
-  "url": "https://www.espn.com/video/clip/_/id/50786146/jaguars-make-easy-work-steelers-rain-mnf",
-  "teams": [
-   "JAX",
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50786146",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50783904",
-  "source": "ESPN",
-  "author": "Kevin Seifert",
-  "time": "2026-12-15T03:40:33Z",
-  "text": "Vikings LB Blake Cashman acknowledges frustration with contract situation. Vikings linebacker Blake Cashman said Monday he believes he deserves a contract extension and is \"frustrated\" that he hasn't received one yet, with his deal set to expire after this season.",
-  "url": "https://www.espn.com/nfl/story/_/id/50783904/minnesota-vikings-blake-cashman-frustrated-contract-situation",
-  "teams": [
-   "MIN"
-  ],
-  "facts": {
-   "id": "espnnews-50783904",
-   "team": "MIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
    "summary": null
   }
  }
