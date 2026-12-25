@@ -1,5 +1,582 @@
 [
  {
+  "id": "espnnews-50875482",
+  "source": "ESPN",
+  "author": "ESPN Staff",
+  "time": "2026-12-24T23:59:07Z",
+  "text": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals. NFL players set the tone in Week 16 by arriving in style.",
+  "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+  "teams": [
+   "SF",
+   "LAC",
+   "SEA",
+   "PHI",
+   "ARI",
+   "ATL",
+   "BAL",
+   "BUF",
+   "CAR",
+   "CHI",
+   "CIN",
+   "CLE",
+   "DAL",
+   "DEN",
+   "DET",
+   "GB",
+   "HOU",
+   "IND",
+   "JAX",
+   "KC",
+   "LV",
+   "LA",
+   "MIA",
+   "MIN",
+   "NE",
+   "NO",
+   "NYG",
+   "NYJ",
+   "PIT",
+   "TB",
+   "TEN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50875482",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50858086",
+  "source": "ESPN",
+  "author": "Michael F. Florio",
+  "time": "2026-12-24T23:54:55Z",
+  "text": "Fantasy football Week 16 inactives: Who is playing, who is out for Friday's games. Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+  "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50858086",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50875333",
+  "source": "ESPN",
+  "author": "Josh Weinfuss",
+  "time": "2026-12-24T23:29:01Z",
+  "text": "Cardinals' Jeremiyah Love activated from IR, might return Sunday vs. Saints. Cardinals running back Jeremiyah Love was a limited participant at Thursday's practice and could return from a six-game absence Sunday against the Saints.",
+  "url": "https://www.espn.com/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints",
+  "teams": [
+   "ARI"
+  ],
+  "facts": {
+   "id": "espnnews-50875333",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50875118",
+  "source": "ESPN",
+  "author": "Courtney Cronin",
+  "time": "2026-12-24T23:13:51Z",
+  "text": "Bears TE Colston Loveland set to return Christmas Day against Packers. Bears tight end Colston Loveland, who has been out since injuring his knee Nov. 26, will make his return Christmas Day against the Packers.",
+  "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
+  "teams": [
+   "CHI"
+  ],
+  "facts": {
+   "id": "espnnews-50875118",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50875446",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-24T23:05:33Z",
+  "text": "Titans' Cam Ward faces Raiders' Fernando Mendoza in a rare matchup of No. 1 pick QBs. \u2014 If their college history is any indication, Sunday's meeting involving quarterbacks Cam Ward of Tennessee and Fernando Mendoza of Las Vegas should make for quite an offensive show.",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873152",
+  "teams": [
+   "LV",
+   "TEN"
+  ],
+  "facts": {
+   "id": "espnnews-50875446",
+   "team": "LV",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50875352",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-24T22:56:32Z",
+  "text": "Buccaneers are looking to complete sweep as Falcons turn to QB Daniel Jones with an eye on 2027. \u2014 An Atlanta Falcons team with four wins will unveil its fourth starting quarterback of the season when Daniel...",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873146",
+  "teams": [
+   "ATL",
+   "TB"
+  ],
+  "facts": {
+   "id": "espnnews-50875352",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50875336",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-24T22:47:33Z",
+  "text": "Seahawks and Rams set for Christmas Day showdown with playoff implications. \u2014 The Los Angeles Rams and Seattle Seahawks will face each other twice in the final three games of the regular season \u2014 beginning on Christmas Day \u2014 in matchups with major playoff implications.",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873143",
+  "teams": [
+   "SEA",
+   "LA"
+  ],
+  "facts": {
+   "id": "espnnews-50875336",
+   "team": "SEA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50875230",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-24T22:41:50Z",
+  "text": "Lions' Amon-Ra St. Brown hopes to play through broken rib against Giants. Lions receiver Amon-Ra St. Brown said he suffered a broken rib last week against the Vikings but will \"do everything I can to be out there\" Monday night against the Giants.",
+  "url": "https://www.espn.com/nfl/story/_/id/50875230/lions-amon-ra-st-brown-hopes-play-broken-rib-vs-giants",
+  "teams": [
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50875230",
+   "team": "DET",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50875170",
+  "source": "ESPN",
+  "author": "Brady Henderson",
+  "time": "2026-12-24T22:17:21Z",
+  "text": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield. The Seattle Seahawks ruled out running back Zach Charbonnet on Thursday for their Christmas Day matchup against the Los Angeles Rams because of a concussion.",
+  "url": "https://www.espn.com/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams",
+  "teams": [
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50875170",
+   "team": "SEA",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50875185",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-24T22:06:33Z",
+  "text": "Dolphins, Chargers set to play Sunday in a game with big draft implications. \u2014 The Miami Dolphins have the NFL's worst record at 1-13. The Los Angeles Chargers have the NFL's second-worst record at 2-12.",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873150",
+  "teams": [
+   "MIA",
+   "LAC"
+  ],
+  "facts": {
+   "id": "espnnews-50875185",
+   "team": "MIA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50875184",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-24T22:05:33Z",
+  "text": "Lions, Giants meet on Monday night in Motown, both hoping to take step toward winning division title. \u2014 The Detroit Lions have put themselves in position to potentially win the NFC North for the third time in four years despite losing some of their best players to injuries, with All-Pro receiver ",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873155",
+  "teams": [
+   "DET",
+   "NYG"
+  ],
+  "facts": {
+   "id": "espnnews-50875184",
+   "team": "DET",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50875178",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-24T22:02:33Z",
+  "text": "Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys. \u2014 Trevor Lawrence is expected to return for the Jacksonville Jaguars after spending more than a week in concussion protocol, which...",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873154",
+  "teams": [
+   "DAL",
+   "JAX"
+  ],
+  "facts": {
+   "id": "espnnews-50875178",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50875136",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-24T21:48:32Z",
+  "text": "Tommy DeVito and Patriots will try to keep playoff push going when they face Geno Smith and Jets. \u2014 Geno Smith is not at all surprised by how Tommy DeVito has stepped in for the New England Patriots at quarterback and kept them in the thick of the AFC...",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873151",
+  "teams": [
+   "NYJ",
+   "NE"
+  ],
+  "facts": {
+   "id": "espnnews-50875136",
+   "team": "NYJ",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50874973",
+  "source": "ESPN",
+  "author": "Jeff Legwold",
+  "time": "2026-12-24T21:38:25Z",
+  "text": "Sources: Broncos' Alex Singleton has ankle procedure, targets playoff return. Broncos LB Alex Singleton, who has an NFL-high 155 tackles, had a procedure on his right ankle and is targeting a return during the playoffs, sources told ESPN.",
+  "url": "https://www.espn.com/nfl/story/_/id/50874973/sources-broncos-alex-singleton-ankle-playoffs",
+  "teams": [
+   "DEN"
+  ],
+  "facts": {
+   "id": "espnnews-50874973",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-6599be00f761c",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-24T21:37:38.159Z",
+  "text": "Lions WR Amon-Ra St. Brown told reporters that he broke a rib and whether he can play Monday night vs. the Giants will be a pain tolerance issue.",
+  "url": "https://www.espn.com/contributor/adam-schefter/6599be00f761c",
+  "teams": [
+   "DET",
+   "NYG"
+  ],
+  "facts": {
+   "id": "espn-6599be00f761c",
+   "team": "DET",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50875062",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-24T21:25:33Z",
+  "text": "Roles are reversed as the playoff-chasing Browns try to complete a sweep of the eliminated Ravens. If Cleveland's win over Baltimore back in Week 6 felt like some major fluke at the time, the weeks since then have put that notion to rest.",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873149",
+  "teams": [
+   "BAL",
+   "CLE"
+  ],
+  "facts": {
+   "id": "espnnews-50875062",
+   "team": "BAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50874917",
+  "source": "ESPN",
+  "author": "Ben Baby",
+  "time": "2026-12-24T21:24:39Z",
+  "text": "Bengals' Chase Brown (ankle) questionable but trending toward playing vs. Colts. Bengals running back Chase Brown (ankle) is questionable but trending toward playing Sunday vs. the Colts after being a full participant at practice on Wednesday.",
+  "url": "https://www.espn.com/nfl/story/_/id/50874917/bengals-rb-chase-brown-ankle-questionable-vs-colts",
+  "teams": [
+   "CIN"
+  ],
+  "facts": {
+   "id": "espnnews-50874917",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "questionable",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50860890",
+  "source": "ESPN",
+  "author": "Anthony Gharib",
+  "time": "2026-12-24T21:10:40Z",
+  "text": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look. Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+  "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
+  "teams": [
+   "ARI",
+   "ATL",
+   "BAL",
+   "BUF",
+   "CAR",
+   "CHI",
+   "CIN",
+   "CLE",
+   "DAL",
+   "DEN",
+   "DET",
+   "GB",
+   "HOU",
+   "IND",
+   "JAX",
+   "KC",
+   "LV",
+   "LAC",
+   "LA",
+   "MIA",
+   "MIN",
+   "NE",
+   "NO",
+   "NYG",
+   "NYJ",
+   "PHI",
+   "PIT",
+   "SF",
+   "SEA",
+   "TB",
+   "TEN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50860890",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50874761",
+  "source": "ESPN",
+  "author": "Michael DiRocco",
+  "time": "2026-12-24T21:07:11Z",
+  "text": "Jaguars' Trevor Lawrence clears concussion protocol, to start. Jaguars quarterback Trevor Lawrence is out of the NFL's concussion protocol and will return to the field against the Cowboys on Sunday.",
+  "url": "https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start",
+  "teams": [
+   "JAX",
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50874761",
+   "team": "JAX",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50874972",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-24T21:05:33Z",
+  "text": "Saints QB Rattler looks to continue his recent ascent vs. the Cardinals and rookie Beck. \u2014 Saints rookie receiver Jordyn Tyson figures a number of Arizona football fans will be curious to see if quarterback Spencer Rattler can maintain his recent ascendance with New Orleans.",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873148",
+  "teams": [
+   "NO",
+   "ARI"
+  ],
+  "facts": {
+   "id": "espnnews-50874972",
+   "team": "NO",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50874968",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-24T21:02:33Z",
+  "text": "49ers can make their postseason path easier by finally beating their nemesis, the Chiefs. \u2014 The San Francisco 49ers have lost five straight games to the Kansas City Chiefs, including two Super Bowls in heartbreaking fashion.",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873153",
+  "teams": [
+   "KC",
+   "SF"
+  ],
+  "facts": {
+   "id": "espnnews-50874968",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50874641",
+  "source": "ESPN",
+  "author": "Todd Archer",
+  "time": "2026-12-24T20:51:26Z",
+  "text": "Cowboys' Jerry Jones laments 'bum rap' about spending on coaches. Cowboys owner Jerry Jones said he has a \"bum rap\" about not spending money on coaching and that nobody in the NFL has spent more than he has.",
+  "url": "https://www.espn.com/nfl/story/_/id/50874641/cowboys-jerry-jones-laments-bum-rap-coach-spending",
+  "teams": [
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50874641",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50874908",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-24T20:46:06Z",
+  "text": "'You only get one brain': Lawrence details importance of reporting concussions. 'You only get one brain': Lawrence details importance of reporting concussions",
+  "url": "https://www.espn.com/video/clip/_/id/50874908/lawrence-details-importance-reporting-concussions",
+  "teams": [
+   "JAX"
+  ],
+  "facts": {
+   "id": "espnnews-50874908",
+   "team": "JAX",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50874692",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-24T19:50:33Z",
+  "text": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh. \u2014 The hangover effect in the NFL is real. The Pittsburgh Steelers know they can't afford one when they host newly minted NFC South champion...",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873144",
+  "teams": [
+   "PIT",
+   "CAR"
+  ],
+  "facts": {
+   "id": "espnnews-50874692",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50874565",
   "source": "ESPN",
   "author": "ESPN",
@@ -6575,705 +7152,6 @@
   "facts": {
    "id": "espnnews-50815370",
    "team": "LAC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50793237",
-  "source": "ESPN",
-  "author": "Anthony Gharib",
-  "time": "2026-12-18T00:58:32Z",
-  "text": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'. Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
-  "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
-  "teams": [
-   "ARI",
-   "ATL",
-   "BAL",
-   "BUF",
-   "CAR",
-   "CHI",
-   "CIN",
-   "CLE",
-   "DAL",
-   "DEN",
-   "DET",
-   "GB",
-   "HOU",
-   "IND",
-   "JAX",
-   "KC",
-   "LV",
-   "LAC",
-   "LA",
-   "MIA",
-   "MIN",
-   "NE",
-   "NO",
-   "NYG",
-   "NYJ",
-   "PHI",
-   "PIT",
-   "SF",
-   "SEA",
-   "TB",
-   "TEN",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50793237",
-   "team": "ARI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50813336",
-  "source": "ESPN",
-  "author": "ESPN Staff",
-  "time": "2026-12-18T00:42:11Z",
-  "text": "NFL Week 15 Arrivals: Brock Purdy keeps it clean ahead of 49ers-Chargers. Players in the NFL show us their best fits to set the tone during pregame in Week 15.",
-  "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
-  "teams": [
-   "SF",
-   "LAC"
-  ],
-  "facts": {
-   "id": "espnnews-50813336",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50813403",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-18T00:25:33Z",
-  "text": "Commanders and standout rookie LB Sonny Styles hope to shut down Falcons' running game. \u2014 As with any player taken with the seventh pick in the NFL draft, the Washington Commanders had high hopes for linebacker Sonny Styles.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873127",
-  "teams": [
-   "WAS",
-   "ATL"
-  ],
-  "facts": {
-   "id": "espnnews-50813403",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50813292",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-18T00:05:40Z",
-  "text": "Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment. \u2014 Although the Dallas Cowboys and the Los Angeles Rams are still part of the NFC playoff race, they're currently on the outside looking in \u2014 and...",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873136",
-  "teams": [
-   "LA",
-   "DAL"
-  ],
-  "facts": {
-   "id": "espnnews-50813292",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50813228",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T23:44:44Z",
-  "text": "Broncos chase another AFC West title while Raiders seek a spark in rematch. \u2014 The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873137",
-  "teams": [
-   "LV",
-   "DEN"
-  ],
-  "facts": {
-   "id": "espnnews-50813228",
-   "team": "LV",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50813160",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T23:36:33Z",
-  "text": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend. \u2014 Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873129",
-  "teams": [
-   "CAR",
-   "CIN"
-  ],
-  "facts": {
-   "id": "espnnews-50813160",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50812976",
-  "source": "ESPN",
-  "author": "Brady Henderson",
-  "time": "2026-12-17T23:36:24Z",
-  "text": "Seahawks' Zach Charbonnet set to face Eagles as knee issue not deemed serious. The Seahawks expect Zach Charbonnet to play against the Eagles on Saturday at Lincoln Financial Field despite listing the running back as questionable.",
-  "url": "https://www.espn.com/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles",
-  "teams": [
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50812976",
-   "team": "SEA",
-   "player": null,
-   "position": null,
-   "status": "questionable",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50813145",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T23:32:33Z",
-  "text": "After a big win and long break, Cardinals look to continue momentum vs. the Jets. \u2014 The Arizona Cardinals were in a pretty dark place as a franchise just a couple of weeks ago after dropping four straight games and carrying the...",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873135",
-  "teams": [
-   "ARI",
-   "NYJ"
-  ],
-  "facts": {
-   "id": "espnnews-50813145",
-   "team": "ARI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50813128",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T23:26:33Z",
-  "text": "Harbaugh and Monken reunite when Giants host Browns with both teams in playoff position. \u2014 New York Giants coach John Harbaugh will be facing a former assistant for the second straight week when the Cleveland Browns visit MetLife Stadium this weekend.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873130",
-  "teams": [
-   "NYG",
-   "CLE"
-  ],
-  "facts": {
-   "id": "espnnews-50813128",
-   "team": "NYG",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50813108",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T23:22:33Z",
-  "text": "Defending Super Bowl champion Seahawks must keep playoff hopes alive with win against woeful Eagles. \u2014 The NFL has improbably turned its regular-season schedule release each spring into one of the most anticipated days of the sports calendar.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873125",
-  "teams": [
-   "PHI",
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50813108",
-   "team": "PHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50812796",
-  "source": "ESPN",
-  "author": "Eric Woodyard",
-  "time": "2026-12-17T23:18:05Z",
-  "text": "Lions' Jahmyr Gibbs says ankle feels '90-95%,' trending toward return. Lions star Jahmyr Gibbs is trending toward playing Sunday night against the Vikings after missing last week's win over the Titans due to a low ankle sprain.",
-  "url": "https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings",
-  "teams": [
-   "DET",
-   "MIN"
-  ],
-  "facts": {
-   "id": "espnnews-50812796",
-   "team": "DET",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50811595",
-  "source": "ESPN",
-  "author": "John Keim",
-  "time": "2026-12-17T23:15:03Z",
-  "text": "Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games. Washington is thrilled so far with Styles -- by his play, work ethic, demeanor and desire to improve.",
-  "url": "https://www.espn.com/nfl/story/_/id/50811595/commanders-thrilled-sonny-styles-rookie-roy-nfl-draft",
-  "teams": [
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50811595",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50812451",
-  "source": "ESPN",
-  "author": "Todd Archer",
-  "time": "2026-12-17T23:01:58Z",
-  "text": "Dak Prescott to check scoreboard as Cowboys need help to stay alive. The Cowboys, at 5-8 and in third place in the NFC East, will need help from the Giants and Commanders if they want to win the division.",
-  "url": "https://www.espn.com/nfl/story/_/id/50812451/dak-prescott-check-scoreboard-cowboys-need-help",
-  "teams": [
-   "DAL",
-   "NYG",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50812451",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50812936",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T22:54:33Z",
-  "text": "Buccaneers don't expect to have Irving as they chase playoff spot vs. spoiler-minded Saints. \u2014 After nearly 10 years as an NFL head coach, not much surprises Todd Bowles.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873134",
-  "teams": [
-   "TB",
-   "NO"
-  ],
-  "facts": {
-   "id": "espnnews-50812936",
-   "team": "TB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50812520",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T22:13:45Z",
-  "text": "Patriots and Chiefs understand the playoff stakes when they meet Monday night at Arrowhead Stadium. \u2014 The Kansas City Chiefs are headed home for the first time in nearly a month to begin a four-game fight for a possible division title.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873139",
-  "teams": [
-   "KC",
-   "NE"
-  ],
-  "facts": {
-   "id": "espnnews-50812520",
-   "team": "KC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50812495",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T22:12:33Z",
-  "text": "Lions-Vikings clash kicks off a thrilling final stretch for the loaded NFC North. \u2014 Over the 25 seasons of the NFL 's 32-team era, none of the eight divisions have been stacked quite like this version of the NFC North.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873138",
-  "teams": [
-   "MIN",
-   "DET"
-  ],
-  "facts": {
-   "id": "espnnews-50812495",
-   "team": "MIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50811093",
-  "source": "ESPN",
-  "author": "Jordan Raanan",
-  "time": "2026-12-17T22:03:44Z",
-  "text": "Sources: Giants center Bryan Hudson to miss rest of season. Giants center Bryan Hudson will miss the rest of the season with an ankle injury, sources told ESPN, with John Michael Schmitz returning to the starting role.",
-  "url": "https://www.espn.com/nfl/story/_/id/50811093/sources-giants-lose-center-bryan-hudson-rest-season",
-  "teams": [
-   "NYG"
-  ],
-  "facts": {
-   "id": "espnnews-50811093",
-   "team": "NYG",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50812014",
-  "source": "ESPN",
-  "author": "Michael DiRocco",
-  "time": "2026-12-17T21:58:38Z",
-  "text": "Jacksonville Jaguars star Travis Hunter dives into his fish collection. The Jaguars CB/WR has bass, catfish and more in outdoor ponds and indoor tanks at his home.",
-  "url": "https://www.espn.com/nfl/story/_/id/50812014/travis-hunter-jacksonville-jaguars-fish",
-  "teams": [
-   "JAX"
-  ],
-  "facts": {
-   "id": "espnnews-50812014",
-   "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50812348",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T21:56:32Z",
-  "text": "Trevor Lawrence and the Jaguars can clinch the AFC South title with a win over division-rival Texans. \u2014 Jacksonville Jaguars coach Liam Coen needs to say very little to get his team ready this week to ",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873132",
-  "teams": [
-   "HOU",
-   "JAX"
-  ],
-  "facts": {
-   "id": "espnnews-50812348",
-   "team": "HOU",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50811373",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T21:54:49Z",
-  "text": "Robinson supporting Irving as RB says on IG, 'I'm not a football player anymore'. Buccaneers offensive coordinator Zac Robinson said Thursday that everyone on the team is supporting the star running back.",
-  "url": "https://www.espn.com/nfl/story/_/id/50811373/buccaneers-oc-zac-robinson-says-supporting-bucky-irving",
-  "teams": [
-   "TB"
-  ],
-  "facts": {
-   "id": "espnnews-50811373",
-   "team": "TB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-29098001",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T21:50:04Z",
-  "text": "NFL depth charts for all 32 teams for 2026 season. Here are the latest NFL depth charts for all 32 teams.",
-  "url": "https://www.espn.com/nfl/story/_/id/29098001/nfl-depth-charts-all-32-teams",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-29098001",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50812237",
-  "source": "ESPN",
-  "author": "Alanis Thames",
-  "time": "2026-12-17T21:48:29Z",
-  "text": "Chargers star safety Derwin James activated from IR. The Chargers activated safety Derwin James Jr. from injured reserve ahead of Thursday night's game against the 49ers.",
-  "url": "https://www.espn.com/nfl/story/_/id/50812237/chargers-safety-derwin-james-activated-ir",
-  "teams": [
-   "LAC"
-  ],
-  "facts": {
-   "id": "espnnews-50812237",
-   "team": "LAC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50812276",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T21:42:32Z",
-  "text": "Bears coach Johnson sees plenty of similarities as Chicago faces the Bills in matchup of 11-2 teams. \u2014 It didn\u2019t take Chicago Bears coach Ben Johnson long when scouting the Buffalo Bills this week to see the similarities between two of the NFL\u2019s more explosive offenses.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873126",
-  "teams": [
-   "BUF",
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50812276",
-   "team": "BUF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50811759",
-  "source": "ESPN",
-  "author": "Nate Taylor",
-  "time": "2026-12-17T21:26:23Z",
-  "text": "Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots. Chiefs QB Patrick Mahomes expects to play vs. the Patriots, and he said he doesn't anticipate that he'll have any limitations despite straining his hamstring.",
-  "url": "https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots",
-  "teams": [
-   "KC",
-   "NE"
-  ],
-  "facts": {
-   "id": "espnnews-50811759",
-   "team": "KC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50811924",
-  "source": "ESPN",
-  "author": "John Keim",
-  "time": "2026-12-17T21:19:26Z",
-  "text": "Brandon Aiyuk, on comeback trail, misses 1st practice since joining Commanders. Brandon Aiyuk didn't practice Thursday, the first time the WR has sat out since joining the Commanders three weeks ago.",
-  "url": "https://www.espn.com/nfl/story/_/id/50811924/brandon-aiyuk-misses-1st-practice-joining-commanders",
-  "teams": [
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50811924",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50811854",
-  "source": "ESPN",
-  "author": "Courtney Cronin",
-  "time": "2026-12-17T21:04:23Z",
-  "text": "Bears RB D'Andre Swift to return to lineup vs. Bills. Bears running back D'Andre Swift will be back in the lineup Saturday against the Bills after missing last week's win over the Dolphins.",
-  "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50811854",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50811905",
-  "source": "ESPN",
-  "author": "Brooke Pryor",
-  "time": "2026-12-17T21:02:12Z",
-  "text": "Steelers' DK Metcalf explains root of MNF sideline frustration: 'I hate losing'. Steelers wide receiver DK Metcalf on Thursday explained the root of his frustrations Monday night and downplayed the tense moment.",
-  "url": "https://www.espn.com/nfl/story/_/id/50811905/steelers-dk-metcalf-explains-root-mnf-sideline-frustration",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50811905",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50811899",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T20:37:33Z",
-  "text": "Steelers and Ravens face off with new faces on the sideline, but the same old intensity. \u2014 Cam Heyward has been part of one of the NFL's most bitter rivalries for the better part of two decades.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873128",
-  "teams": [
-   "PIT",
-   "BAL"
-  ],
-  "facts": {
-   "id": "espnnews-50811899",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50810863",
-  "source": "ESPN",
-  "author": "Michael Rothstein",
-  "time": "2026-12-17T20:11:04Z",
-  "text": "Records show Eagles have abandoned attempt to trademark 'Tush Push'. The team initially filed the application in December 2023.",
-  "url": "https://www.espn.com/nfl/story/_/id/50810863/philadelphia-eagles-trademark-tush-push-abandon",
-  "teams": [
-   "PHI"
-  ],
-  "facts": {
-   "id": "espnnews-50810863",
-   "team": "PHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50811427",
-  "source": "ESPN",
-  "author": "Rich Cimini",
-  "time": "2026-12-17T20:09:02Z",
-  "text": "Frank Reich says he has 'underperformed' amid Jets' prolonged red zone struggles. Offensive coordinator Frank Reich said he has \"underperformed\" amid the Jets' struggles this season in the red zone.",
-  "url": "https://www.espn.com/nfl/story/_/id/50811427/jets-frank-reich-says-underperformed-amid-rz-struggles",
-  "teams": [
-   "NYJ"
-  ],
-  "facts": {
-   "id": "espnnews-50811427",
-   "team": "NYJ",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50811393",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-17T19:36:33Z",
-  "text": "Titans chase a rare Colts sweep as both teams fight through rough seasons. \u2014 The Tennessee Titans have a chance Sunday to do something this franchise has not done since 2022 or much at all against the Indianapolis Colts....",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873131",
-  "teams": [
-   "TEN",
-   "IND"
-  ],
-  "facts": {
-   "id": "espnnews-50811393",
-   "team": "TEN",
    "player": null,
    "position": null,
    "status": "other",
