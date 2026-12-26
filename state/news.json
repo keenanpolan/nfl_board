@@ -1,5 +1,371 @@
 [
  {
+  "id": "espnnews-50880467",
+  "source": "ESPN",
+  "author": "Rob Demovsky and Courtney Cronin",
+  "time": "2026-12-26T00:42:01Z",
+  "text": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai. Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
+  "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
+  "teams": [
+   "GB",
+   "CHI"
+  ],
+  "facts": {
+   "id": "espnnews-50880467",
+   "team": "GB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50880331",
+  "source": "ESPN",
+  "author": "Todd Archer and Michael Dirocco",
+  "time": "2026-12-26T00:09:50Z",
+  "text": "Schottenheimer: Cowboys' scout team cards found, not game plan. Cowboys coach Brian Schottenheimer said the team left a packet of scout team cards inside Ford Field, not their game plan, as had been previously reported.",
+  "url": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+  "teams": [
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50880331",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50879280",
+  "source": "ESPN",
+  "author": "Courtney Cronin",
+  "time": "2026-12-26T00:09:40Z",
+  "text": "Bears center Logan Jones draws praise after first NFL start. Bears rookie center Logan Jones replaced veteran Garrett Bradbury in the lineup and started his first NFL game against the Packers on Friday.",
+  "url": "https://www.espn.com/nfl/story/_/id/50879280/bears-center-jones-replaces-bradbury-makes-first-nfl-start",
+  "teams": [
+   "CHI"
+  ],
+  "facts": {
+   "id": "espnnews-50879280",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50880005",
+  "source": "ESPN",
+  "author": "Brady Henderson",
+  "time": "2026-12-25T22:48:07Z",
+  "text": "Seahawks elevate RB Joe Mixon off practice squad to play vs. Rams. Seahawks elevated RB Joe Mixon off their practice squad, and he is in line to start against the Rams on Friday night.",
+  "url": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
+  "teams": [
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50880005",
+   "team": "SEA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50880246",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-25T22:47:15Z",
+  "text": "Zaire Franklin defends himself after Kyle Monangai's injury. Zaire Franklin defends himself after Kyle Monangai's injury",
+  "url": "https://www.espn.com/video/clip/_/id/50880246/zaire-franklin-defends-kyle-monangai-injury",
+  "teams": [
+   "CHI",
+   "GB"
+  ],
+  "facts": {
+   "id": "espnnews-50880246",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50878714",
+  "source": "ESPN",
+  "author": "Courtney Cronin and Rob Demovsky",
+  "time": "2026-12-25T22:33:07Z",
+  "text": "Bears clinch playoff berth with wild win over Packers. The Bears took an early lead but had to hold on by denying a 2-point conversion attempt.",
+  "url": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love",
+  "teams": [
+   "CHI",
+   "GB"
+  ],
+  "facts": {
+   "id": "espnnews-50878714",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50879937",
+  "source": "ESPN",
+  "author": "Nick Wagoner",
+  "time": "2026-12-25T22:01:51Z",
+  "text": "Receivers Evans, Samuel among four 49ers ruled out Sunday. The 49ers will be without four key starters for Sunday afternoon's game against the Chiefs, including receivers Mike Evans and Deebo Samuel.",
+  "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
+  "teams": [
+   "SF"
+  ],
+  "facts": {
+   "id": "espnnews-50879937",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50879864",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-25T21:47:32Z",
+  "text": "Swift scores 2 TDs as the Bears beat the Packers 21-19 to clinch playoff spot. \u2014 D\u2019Andre Swift rushed for two touchdowns in the second half, and Chicago held off Jordan Love and the Green Bay Packers for a 21-19 victory on Friday that clinched a playoff spot for the Bears for the second straight season.",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873141",
+  "teams": [
+   "CHI",
+   "GB"
+  ],
+  "facts": {
+   "id": "espnnews-50879864",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50879760",
+  "source": "ESPN",
+  "author": "Daniel Oyefusi",
+  "time": "2026-12-25T21:41:45Z",
+  "text": "Browns RB Judkins to return from 2-game absence vs. Ravens. Browns running back Quinshon Judkins will return to the lineup and play in Sunday's road game against the Ravens after missing the last two games because of a concussion.",
+  "url": "https://www.espn.com/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens",
+  "teams": [
+   "CLE"
+  ],
+  "facts": {
+   "id": "espnnews-50879760",
+   "team": "CLE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50879793",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-25T21:20:19Z",
+  "text": "Green Bay Packers vs. Chicago Bears Game Highlights. Green Bay Packers vs. Chicago Bears Game Highlights",
+  "url": "https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights",
+  "teams": [
+   "GB",
+   "CHI"
+  ],
+  "facts": {
+   "id": "espnnews-50879793",
+   "team": "GB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50879618",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-25T21:19:04Z",
+  "text": "Falcons without star RB Bijan Robinson, WR Drake London vs. Buccaneers. Running back Bijan Robinson and wide receiver Drake London have both been ruled out for the  Falcons for their game Sunday against the Buccaneers.",
+  "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
+  "teams": [
+   "ATL"
+  ],
+  "facts": {
+   "id": "espnnews-50879618",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-ecd3ba39dbba1",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-25T21:11:19.355Z",
+  "text": "With today\u2019s win, the Bears clinched playoff berth. It\u2019s their first time making the playoffs in two straight seasons since 2005 and 2006.\n\nWith the Packers\u2019 loss today, the Lions also clinched a playoff berth.",
+  "url": "https://www.espn.com/contributor/adam-schefter/ecd3ba39dbba1",
+  "teams": [
+   "GB",
+   "CHI",
+   "DET"
+  ],
+  "facts": {
+   "id": "espn-ecd3ba39dbba1",
+   "team": "GB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50879594",
+  "source": "ESPN",
+  "author": "Jamison Hensley",
+  "time": "2026-12-25T21:08:31Z",
+  "text": "Ravens sack leader Green ruled out vs. Browns with foot injury. Ravens sacks leader Mike Green has been ruled out for Sunday's game against the Browns.",
+  "url": "https://www.espn.com/nfl/story/_/id/50879594/ravens-sack-leader-green-ruled-vs-browns-foot-injury",
+  "teams": [
+   "BAL"
+  ],
+  "facts": {
+   "id": "espnnews-50879594",
+   "team": "BAL",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-eb81b1a99ae10",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-25T21:02:30.187Z",
+  "text": "49ers ruled out WRs Mike Evans (Achilles) and WR Deebo Samuel for Sunday\u2019s game against the Chiefs.",
+  "url": "https://www.espn.com/contributor/adam-schefter/eb81b1a99ae10",
+  "teams": [
+   "KC",
+   "SF"
+  ],
+  "facts": {
+   "id": "espn-eb81b1a99ae10",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50879568",
+  "source": "ESPN",
+  "author": "Turron Davenport",
+  "time": "2026-12-25T20:56:07Z",
+  "text": "Titans rookie WR Carnell Tate ruled out vs. Raiders with ankle injury. The Titans will be without rookie wide receiver Carnell Tate when they face the Raiders on Sunday. Tate was ruled out after missing practice this week due to an ankle injury.",
+  "url": "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury",
+  "teams": [
+   "TEN"
+  ],
+  "facts": {
+   "id": "espnnews-50879568",
+   "team": "TEN",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-060379cddce25",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-25T20:31:32.929Z",
+  "text": "Falcons ruled out RB Bijan Robinson and WR Drake London for Sunday's game vs. the Buccaneers.",
+  "url": "https://www.espn.com/contributor/adam-schefter/060379cddce25",
+  "teams": [
+   "TB",
+   "ATL"
+  ],
+  "facts": {
+   "id": "espn-060379cddce25",
+   "team": "TB",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50879364",
+  "source": "ESPN",
+  "author": "Josh Weinfuss",
+  "time": "2026-12-25T20:18:32Z",
+  "text": "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints. Cardinals rookie running back Jeremiyah Love was activated to the 53-man roster Friday, and the plan is for him to play Sunday against the Saints, albeit under a watchful eye, coach Mike LaFleur said Friday.",
+  "url": "https://www.espn.com/nfl/story/_/id/50879364/cardinals-rb-jeremiyah-love-play-play-count",
+  "teams": [
+   "ARI"
+  ],
+  "facts": {
+   "id": "espnnews-50879364",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50878816",
   "source": "ESPN",
   "author": "Rob Demovsky",
@@ -6471,255 +6837,6 @@
    "status": "other",
    "starting_qb": null,
    "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50821638",
-  "source": "ESPN",
-  "author": "Ryan McFadden",
-  "time": "2026-12-18T23:51:51Z",
-  "text": "Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process. While the Raiders admire rookie Fernando Mendoza's determination to be great, they want him to allow a bit of grace for himself and trust the process. \"Rome wasn't built in a day,\" QB coach Mike Sullivan said. \"It's a process. There's no shortcut.\"",
-  "url": "https://www.espn.com/nfl/story/_/id/50821638/raiders-want-rookie-qb-fernando-mendoza-evergreen-tree-trust-process",
-  "teams": [
-   "LV"
-  ],
-  "facts": {
-   "id": "espnnews-50821638",
-   "team": "LV",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50821305",
-  "source": "ESPN",
-  "author": "Max Olson",
-  "time": "2026-12-18T23:17:53Z",
-  "text": "Arizona State receiver Reed Harris to enter NFL draft. Arizona State's Reed Harris, rated as the 18th-best NFL prospect by ESPN's Mel Kiper, will enter the draft after leading the Big 12 with 1,332 receiving yards.",
-  "url": "https://www.espn.com/college-football/story/_/id/50821305/arizona-state-wide-receiver-reed-harris-enter-nfl-draft",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50821305",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50809116",
-  "source": "ESPN",
-  "author": "Michael F. Florio",
-  "time": "2026-12-18T23:07:35Z",
-  "text": "Fantasy football Week 15 inactives: Who's in and who's out?. Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-  "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50809116",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50821430",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-18T23:03:13Z",
-  "text": "What has gone wrong with the Steelers offense?. What Brooke Pryor reports on the Steelers failing offense with Mason McCormick and Chris Boswell out on injury.",
-  "url": "https://www.espn.com/video/clip/_/id/50821430/what-gone-wrong-steelers-offense",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50821430",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50821308",
-  "source": "ESPN",
-  "author": "Rob Demovsky",
-  "time": "2026-12-18T22:54:18Z",
-  "text": "Micah Parsons puts Packers' recent struggles on the players, not coaches. Packers star Micah Parsons says coach Matt LaFleur and his staff are not to blame for team's recent struggles: \"It's not playcalls. It's players.\"",
-  "url": "https://www.espn.com/nfl/story/_/id/50821308/parsons-puts-packers-struggles-players-not-coaches",
-  "teams": [
-   "GB"
-  ],
-  "facts": {
-   "id": "espnnews-50821308",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50820622",
-  "source": "ESPN",
-  "author": "Nick Wagoner",
-  "time": "2026-12-18T21:34:28Z",
-  "text": "49ers' Mike Evans, Deebo Samuel likely not out long term. 49ers coach Kyle Shanahan said injuries to Mike Evans and Deebo Samuel will be monitored, and he was optimistic that neither player would be out long term.",
-  "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
-  "teams": [
-   "SF"
-  ],
-  "facts": {
-   "id": "espnnews-50820622",
-   "team": "SF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50820509",
-  "source": "ESPN",
-  "author": "Sarah Barshop",
-  "time": "2026-12-18T21:33:40Z",
-  "text": "Rams' McVay downplays speculation over his future: 'There's no news there'. Rams head coach Sean McVay downplayed recent speculation about his future in L.A., saying \"there's no news there\" when asked about the matter Friday.",
-  "url": "https://www.espn.com/nfl/story/_/id/50820509/rams-mcvay-downplays-speculation-future-la",
-  "teams": [
-   "LA"
-  ],
-  "facts": {
-   "id": "espnnews-50820509",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50820296",
-  "source": "ESPN",
-  "author": "Jamison Hensley",
-  "time": "2026-12-18T21:25:05Z",
-  "text": "Ravens to place Trey Hendrickson (elbow) on IR. The Ravens are putting edge rusher Trey Hendrickson on IR with an elbow injury, ending a disappointing first season in Baltimore.",
-  "url": "https://www.espn.com/nfl/story/_/id/50820296/ravens-place-trey-hendrickson-elbow-ir",
-  "teams": [
-   "BAL"
-  ],
-  "facts": {
-   "id": "espnnews-50820296",
-   "team": "BAL",
-   "player": null,
-   "position": null,
-   "status": "injured reserve",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50820580",
-  "source": "ESPN",
-  "author": "Ben Baby",
-  "time": "2026-12-18T21:18:27Z",
-  "text": "Bengals RB Samaje Perine questionable with hip injury. Bengals running back Samaje Perine is questionable for Sunday's game against the Carolina Panthers because of a hip injury.",
-  "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
-  "teams": [
-   "CIN"
-  ],
-  "facts": {
-   "id": "espnnews-50820580",
-   "team": "CIN",
-   "player": null,
-   "position": null,
-   "status": "questionable",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50799439",
-  "source": "ESPN",
-  "author": "Turron Davenport",
-  "time": "2026-12-18T20:09:36Z",
-  "text": "Water treadmills, weights and workouts: Inside Titans RB Tony Pollard's routine. The success of Tennessee's 29-year-old featured back is a testament to the sweat equity he puts in leading up to game days.",
-  "url": "https://www.espn.com/nfl/story/_/id/50799439/tennessee-titans-rb-tony-pollard-workout-routine",
-  "teams": [
-   "TEN"
-  ],
-  "facts": {
-   "id": "espnnews-50799439",
-   "team": "TEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50820210",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-18T19:51:56Z",
-  "text": "Chuba Hubbard credits Panthers' 'superstar character' for team's success. Chuba Hubbard credits Panthers' 'superstar character' for team's success",
-  "url": "https://www.espn.com/video/clip/_/id/50820210/chuba-hubbard-credits-panthers-superstar-character-team-success",
-  "teams": [
-   "CAR"
-  ],
-  "facts": {
-   "id": "espnnews-50820210",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50819938",
-  "source": "ESPN",
-  "author": "Daniel Oyefusi",
-  "time": "2026-12-18T19:16:51Z",
-  "text": "Browns RB Quinshon Judkins again ruled out after concussion. The Browns ruled out RB Quinshon Judkins for Sunday's game at the Giants as he continues to recover from a concussion, while WR Denzel Boston is questionable.",
-  "url": "https://www.espn.com/nfl/story/_/id/50819938/browns-rb-quinshon-judkins-again-ruled-concussion",
-  "teams": [
-   "CLE",
-   "NYG"
-  ],
-  "facts": {
-   "id": "espnnews-50819938",
-   "team": "CLE",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
    "summary": null
   }
  }
