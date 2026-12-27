@@ -1,5 +1,463 @@
 [
  {
+  "id": "espnnews-50894360",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T22:44:32Z",
+  "text": "Chargers find a way at the end, beat Dolphins 22-20 in matchup of teams with NFL's worst records. \u2014 By winning on Sunday, the Los Angeles Chargers almost certainly won\u2019t end up with the No. 1 pick in next year\u2019s NFL draft.",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873150",
+  "teams": [
+   "MIA",
+   "LAC"
+  ],
+  "facts": {
+   "id": "espnnews-50894360",
+   "team": "MIA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50894392",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T22:37:32Z",
+  "text": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee. \u2014 Geno Smith went down, Cade Klubnik stepped in and the New York Jets rolled to a rare \u2014 and stunning \u2014 blowout victory over the New England Patriots.",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873151",
+  "teams": [
+   "NYJ",
+   "NE"
+  ],
+  "facts": {
+   "id": "espnnews-50894392",
+   "team": "NYJ",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50894926",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T22:18:21Z",
+  "text": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights. Carolina Panthers vs. Pittsburgh Steelers Game Highlights",
+  "url": "https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
+  "teams": [
+   "CAR",
+   "PIT"
+  ],
+  "facts": {
+   "id": "espnnews-50894926",
+   "team": "CAR",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50894313",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T22:17:47Z",
+  "text": "Mayfield completes first 14 passes as Buccaneers shut down Falcons 26-9 to complete season sweep. \u2014 Baker Mayfield completed his first 14 passes, including a touchdown toss to Emeka Egbuka, and the Tampa Bay Buccaneers beat Atlanta 26-9 on Sunday for their first sweep of the...",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873146",
+  "teams": [
+   "ATL",
+   "TB"
+  ],
+  "facts": {
+   "id": "espnnews-50894313",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-49545945",
+  "source": "ESPN",
+  "author": "Sarah Barshop",
+  "time": "2026-12-27T22:17:22Z",
+  "text": "How active NFL players continue to redefine all-time sack list. Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+  "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+  "teams": [
+   "LA",
+   "PIT",
+   "DAL",
+   "NO",
+   "BAL",
+   "ARI",
+   "ATL",
+   "BUF",
+   "CAR",
+   "CHI",
+   "CIN",
+   "CLE",
+   "DEN",
+   "DET",
+   "GB",
+   "HOU",
+   "IND",
+   "JAX",
+   "KC",
+   "LV",
+   "LAC",
+   "MIA",
+   "MIN",
+   "NE",
+   "NYG",
+   "NYJ",
+   "PHI",
+   "SF",
+   "SEA",
+   "TB",
+   "TEN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-49545945",
+   "team": "LA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50894729",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T22:03:51Z",
+  "text": "Los Angeles Chargers vs. Miami Dolphins: Game Highlights. Los Angeles Chargers vs. Miami Dolphins: Game Highlights",
+  "url": "https://www.espn.com/video/clip/_/id/50894729/game-highlights",
+  "teams": [
+   "MIA",
+   "LAC"
+  ],
+  "facts": {
+   "id": "espnnews-50894729",
+   "team": "MIA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50894655",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T21:57:33Z",
+  "text": "Ravens blow another late lead, but this time they prevail 23-20 in overtime against Browns. \u2014 Tyler Loop kicked a 44-yard field goal with 6 seconds left in overtime, and the Baltimore Ravens snapped their nine-game winless streak with a 23-20 victory over the Cleveland Browns on Sunday.",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873149",
+  "teams": [
+   "BAL",
+   "CLE"
+  ],
+  "facts": {
+   "id": "espnnews-50894655",
+   "team": "BAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50894607",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T21:55:41Z",
+  "text": "Ravens pick up first win since October in wild one over the Browns. Ravens pick up first win since October in wild one over the Browns",
+  "url": "https://www.espn.com/video/clip/_/id/50894607/ravens-pick-first-win-october-wild-one-browns",
+  "teams": [
+   "BAL",
+   "CLE"
+  ],
+  "facts": {
+   "id": "espnnews-50894607",
+   "team": "BAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50894613",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T21:55:29Z",
+  "text": "Tampa Bay Buccaneers vs. Atlanta Falcons: Game Highlight. Tampa Bay Buccaneers vs. Atlanta Falcons: Game Highlight",
+  "url": "https://www.espn.com/video/clip/_/id/50894613/game-highlight",
+  "teams": [
+   "ATL",
+   "TB"
+  ],
+  "facts": {
+   "id": "espnnews-50894613",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-40699880",
+  "source": "ESPN",
+  "author": "ESPN Fantasy",
+  "time": "2026-12-27T21:52:58Z",
+  "text": "Fantasy football buzz: Leading scorers in Week 16 through Sunday's early games. The leading scorers in fantasy football for Week 16.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-40699880",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50894556",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T21:46:43Z",
+  "text": "New England Patriots vs New York Jets: Game Highlights. New England Patriots vs New York Jets: Game Highlights",
+  "url": "https://www.espn.com/video/clip/_/id/50894556/game-highlights",
+  "teams": [
+   "NE",
+   "NYJ"
+  ],
+  "facts": {
+   "id": "espnnews-50894556",
+   "team": "NE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50894536",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T21:40:32Z",
+  "text": "Spencer Rattler's 293 yards and 3 TDs lead the Saints to a 41-16 victory over the Cardinals. \u2014 Spencer Rattler passed for 293 yards and three touchdowns, Saints defenders forced Cardinals rookie Carson Beck into four turnovers, and New Orleans defeated Arizona 41-16 on Sunday.",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873148",
+  "teams": [
+   "NO",
+   "ARI"
+  ],
+  "facts": {
+   "id": "espnnews-50894536",
+   "team": "NO",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50894271",
+  "source": "ESPN",
+  "author": "Turron Davenport",
+  "time": "2026-12-27T21:35:21Z",
+  "text": "Titans CB Alontae Taylor sustains concussion in pregame collision. Titans CB Alontae Taylor was ruled out of Sunday's game against the Raiders after he suffered a concussion from colliding with another Titans player pregame.",
+  "url": "https://www.espn.com/nfl/story/_/id/50894271/titans-cb-alontae-taylor-sustains-concussion-pregame-collision",
+  "teams": [
+   "TEN"
+  ],
+  "facts": {
+   "id": "espnnews-50894271",
+   "team": "TEN",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50893338",
+  "source": "ESPN",
+  "author": "Rich Cimini",
+  "time": "2026-12-27T21:34:57Z",
+  "text": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams. Jets quarterback Geno Smith injured his left knee on a low hit late in the first quarter against the Patriots and was ruled out for the second half.",
+  "url": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out",
+  "teams": [
+   "NYJ",
+   "NE"
+  ],
+  "facts": {
+   "id": "espnnews-50893338",
+   "team": "NYJ",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50894470",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T21:30:33Z",
+  "text": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory. \u2014 The Carolina Panthers overwhelmed Pittsburgh Steelers quarterback Will Howard in his NFL debut, picking off the former Ohio State star four times in a 16-6 victory on Sunday.",
+  "url": "http://www.espn.com/nfl/recap?gameId=401873144",
+  "teams": [
+   "PIT",
+   "CAR"
+  ],
+  "facts": {
+   "id": "espnnews-50894470",
+   "team": "PIT",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50894395",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T21:27:07Z",
+  "text": "Saints win big over the Cardinals at home. Saints win big over the Cardinals at home",
+  "url": "https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home",
+  "teams": [
+   "NO",
+   "ARI"
+  ],
+  "facts": {
+   "id": "espnnews-50894395",
+   "team": "NO",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50893247",
+  "source": "ESPN",
+  "author": "Mike Kaye",
+  "time": "2026-12-27T20:02:44Z",
+  "text": "Panthers lose LG Damien Lewis to knee injury vs. Steelers. Panthers starting left guard Damien Lewis was bent backward awkwardly in the second quarter and immediately grabbed his right leg on the ground before being ruled out with a knee injury.",
+  "url": "https://www.espn.com/nfl/story/_/id/50893247/panthers-g-damien-lewis-injures-knee-vs-steelers-ruled-out",
+  "teams": [
+   "CAR"
+  ],
+  "facts": {
+   "id": "espnnews-50893247",
+   "team": "CAR",
+   "player": null,
+   "position": null,
+   "status": "out",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50893089",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T19:23:13Z",
+  "text": "Why Adam Rank expects Caleb Williams to bounce back in Week 17. Why Adam Rank expects Caleb Williams to bounce back in Week 17",
+  "url": "https://www.espn.com/video/clip/_/id/50893089/why-adam-rank-expects-caleb-williams-bounce-back-week-17",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50893089",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50893018",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-27T19:20:54Z",
+  "text": "Why Tyler Warren should be in fantasy championship lineups. Why Tyler Warren should be in fantasy championship lineups",
+  "url": "https://www.espn.com/video/clip/_/id/50893018/why-tyler-warren-fantasy-championship-lineups",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50893018",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50892704",
+  "source": "ESPN",
+  "author": "Ben Baby",
+  "time": "2026-12-27T19:10:08Z",
+  "text": "Source: Bengals DE Shemar Stewart week-to-week with knee injury. Bengals defensive end Shemar Stewart is considered week-to-week with a knee injury, a source told NFL Network's Ian Rapoport.",
+  "url": "https://www.espn.com/nfl/story/_/id/50892704/bengals-de-shemar-stewart-week-week-knee-injury",
+  "teams": [
+   "CIN"
+  ],
+  "facts": {
+   "id": "espnnews-50892704",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50892515",
   "source": "ESPN",
   "author": "Katherine Terrell",
@@ -6588,323 +7046,6 @@
   "facts": {
    "id": "espn-8952ceffd962f",
    "team": "PHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50841112",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-20T21:44:45Z",
-  "text": "Indianapolis Colts vs. Tennessee Titans: Game Highlight. Indianapolis Colts vs. Tennessee Titans: Game Highlight",
-  "url": "https://www.espn.com/video/clip/_/id/50841112/game-highlight",
-  "teams": [
-   "TEN",
-   "IND"
-  ],
-  "facts": {
-   "id": "espnnews-50841112",
-   "team": "TEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50841140",
-  "source": "ESPN",
-  "author": "Courtney Cronin",
-  "time": "2026-12-20T21:44:38Z",
-  "text": "Bears expected to bring back C.J. Gardner-Johnson, coach Ben Johnson says. The injury-plagued Bears are expected to bring back veteran defensive back C.J. Gardner-Johnson, coach Ben Johnson said Sunday.",
-  "url": "https://www.espn.com/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50841140",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50839214",
-  "source": "ESPN",
-  "author": "Marc Raimondi",
-  "time": "2026-12-20T21:42:31Z",
-  "text": "Falcons WR Drake London suffers concussion against Commanders. Falcons wide receiver Drake London was ruled out due to a concussion in the second quarter against the Commanders.",
-  "url": "https://www.espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
-  "teams": [
-   "ATL"
-  ],
-  "facts": {
-   "id": "espnnews-50839214",
-   "team": "ATL",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50839573",
-  "source": "ESPN",
-  "author": "Turron Davenport",
-  "time": "2026-12-20T21:42:00Z",
-  "text": "Titans star rookie WR Carnell Tate leaves victory with ankle injury. Titans rookie receiver Carnell Tate was ruled out for the remainder of Sunday's game because of an ankle injury.",
-  "url": "https://www.espn.com/nfl/story/_/id/50839573/titans-star-rookie-wr-carnell-tate-leaves-ankle-injury",
-  "teams": [
-   "TEN"
-  ],
-  "facts": {
-   "id": "espnnews-50839573",
-   "team": "TEN",
-   "player": null,
-   "position": null,
-   "status": "out",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50840912",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-20T21:38:26Z",
-  "text": "Atlanta Falcons vs. Washington Commanders: Game Highlight. Atlanta Falcons vs. Washington Commanders: Game Highlight",
-  "url": "https://www.espn.com/video/clip/_/id/50840912/game-highlight",
-  "teams": [
-   "WAS",
-   "ATL"
-  ],
-  "facts": {
-   "id": "espnnews-50840912",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50840921",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-20T21:35:34Z",
-  "text": "Jaguars grind out a gritty 16-10 win over the Texans to clinch a second straight AFC South title. \u2014 Bhayshul Tuten had a touchdown run and Jacksonville\u2019s defense made some big plays to help the Jaguars clinch a second straight AFC South title with a 16-10 victory over the Houston Texans on Sunday.",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873132",
-  "teams": [
-   "HOU",
-   "JAX"
-  ],
-  "facts": {
-   "id": "espnnews-50840921",
-   "team": "HOU",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50840902",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-20T21:32:32Z",
-  "text": "Bryce Young throws 4 TDs as Panthers clobber Bengals 45-20 to clinch 2nd straight NFC South title. \u2014 Bryce Young threw for 340 yards and four touchdowns, Tetairoa McMillan caught five passes for 171 yards and two TDs, and the Carolina Panthers hammered the...",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873129",
-  "teams": [
-   "CAR",
-   "CIN"
-  ],
-  "facts": {
-   "id": "espnnews-50840902",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50840898",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-20T21:31:33Z",
-  "text": "Andy Dalton leads Falcons rally with late touchdown, 2-point conversion to stun Commanders 22-21. \u2014 Andy Dalton threw a 29-yard touchdown pass to Zachariah Branch on fourth down with 25 seconds left and then completed a 2-point conversion toss to Chris Blair to lead the Atlanta Falcons to a stunning 22-21 victory over the Washington Commanders on...",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873127",
-  "teams": [
-   "WAS",
-   "ATL"
-  ],
-  "facts": {
-   "id": "espnnews-50840898",
-   "team": "WAS",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50840229",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-20T21:26:09Z",
-  "text": "Why Adam Rank is starting Tetairoa McMillan no matter the matchup. Why Adam Rank is starting Tetairoa McMillan no matter the matchup",
-  "url": "https://www.espn.com/video/clip/_/id/50840229/why-adam-rank-starting-tetairoa-mcmillan-no-matter-matchup",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50840229",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50840721",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-20T21:22:00Z",
-  "text": "Panthers put on a show in home win over the Bengals. Panthers put on a show in home win over the Bengals",
-  "url": "https://www.espn.com/video/clip/_/id/50840721/panthers-put-show-home-win-bengals",
-  "teams": [
-   "CAR",
-   "CIN"
-  ],
-  "facts": {
-   "id": "espnnews-50840721",
-   "team": "CAR",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50840607",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-20T21:19:33Z",
-  "text": "Abdul Carter and Malik Nabers take over as the Giants rally to beat the Browns 21-13. \u2014 Abdul Carter forced a fumble and had 10 tackles as part of a monster effort, Malik Nabers made six catches for 91 yards and a touchdown, and the New York Giants rallied from a 10-point halftime deficit to ",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873130",
-  "teams": [
-   "NYG",
-   "CLE"
-  ],
-  "facts": {
-   "id": "espnnews-50840607",
-   "team": "NYG",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50840581",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-20T21:04:36Z",
-  "text": "Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7. \u2014 Jordan Love threw two touchdown passes and ran for a 12-yard score and the Green Bay Packers rushed for a season-high 163 yards in a 28-7 victory over the Miami Dolphins on Sunday.",
-  "url": "http://www.espn.com/nfl/recap?gameId=401873133",
-  "teams": [
-   "GB",
-   "MIA"
-  ],
-  "facts": {
-   "id": "espnnews-50840581",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50839522",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-20T20:25:09Z",
-  "text": "Why Caleb Williams has to be started in fantasy vs. the Packers. Why Caleb Williams has to be started in fantasy vs. the Packers",
-  "url": "https://www.espn.com/video/clip/_/id/50839522/why-caleb-williams-started-fantasy-vs-packers",
-  "teams": [
-   "GB"
-  ],
-  "facts": {
-   "id": "espnnews-50839522",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50839338",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-20T19:30:00Z",
-  "text": "Is JSN worthy of consideration for the top overall fantasy pick in 2027?. Is JSN worthy of consideration for the top overall fantasy pick in 2027?",
-  "url": "https://www.espn.com/video/clip/_/id/50839338/is-jsn-worthy-consideration-top-overall-fantasy-pick-2027",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50839338",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50839267",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-20T19:26:07Z",
-  "text": "Eric Moody: DJ Moore a WR2 with WR1 upside. Eric Moody: DJ Moore a WR2 with WR1 upside",
-  "url": "https://www.espn.com/video/clip/_/id/50839267/dj-moore-wr2-wr1-upside",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50839267",
-   "team": null,
    "player": null,
    "position": null,
    "status": "other",
