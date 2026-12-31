@@ -1,5 +1,898 @@
 [
  {
+  "id": "espnnews-50931630",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T20:09:33Z",
+  "text": "The 49ers pursue the NFC's No. 1 seed, while the Eagles play out the string of a losing season. \u2014 The stakes when the Philadelphia Eagles and San Francisco 49ers have met in recent years couldn't have been much higher with two...",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873170",
+  "teams": [
+   "SF",
+   "PHI"
+  ],
+  "facts": {
+   "id": "espnnews-50931630",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50931510",
+  "source": "ESPN",
+  "author": "Kevin Seifert",
+  "time": "2026-12-31T20:08:13Z",
+  "text": "Vikings, with glut of QBs, waive veteran Carson Wentz. The Vikings waived veteran quarterback Carson Wentz, clearing a logjam of players at the position on their 53-man roster.",
+  "url": "https://www.espn.com/nfl/story/_/id/50931510/vikings-glut-qbs-waive-veteran-carson-wentz",
+  "teams": [
+   "MIN"
+  ],
+  "facts": {
+   "id": "espnnews-50931510",
+   "team": "MIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50931465",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T19:42:33Z",
+  "text": "Jahmyr Gibbs-led Lions play Caleb Williams and the Bears for the NFC North title. \u2014 On one side, it's Jared Goff, Jahmyr Gibbs and the rolling Detroit Lions. On the other side, it's Caleb Williams, Jeffery Simmons and the loaded Chicago Bears.",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873169",
+  "teams": [
+   "CHI",
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50931465",
+   "team": "CHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50931436",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T19:35:49Z",
+  "text": "Jaxon Smith-Njigba chasing history as surging Seahawks look to clinch playoff spot against Panthers. \u2014 The surging Seattle Seahawks are chasing a playoff spot.",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873167",
+  "teams": [
+   "CAR",
+   "SEA"
+  ],
+  "facts": {
+   "id": "espnnews-50931436",
+   "team": "CAR",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50930275",
+  "source": "ESPN",
+  "author": "Adam Rank",
+  "time": "2026-12-31T19:14:12Z",
+  "text": "One thing you need to do when setting your championship fantasy football lineup. Adam Rank catches you up on the vital information and insight before you make your toughest lineup decisions.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50930275/week-17-lineup-need-know-tips-advice-players-picks",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50930275",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50931224",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T19:06:33Z",
+  "text": "Cousins returns to MetLife Stadium, but with Vikings this time and chasing playoff clincher vs. Jets. \u2014 The previous time Kirk Cousins faced the New York Jets, he was leading the Las Vegas Raiders to a...",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873163",
+  "teams": [
+   "NYJ",
+   "MIN"
+  ],
+  "facts": {
+   "id": "espnnews-50931224",
+   "team": "NYJ",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50930690",
+  "source": "ESPN",
+  "author": "Marc Raimondi",
+  "time": "2026-12-31T19:04:03Z",
+  "text": "Sources: Falcons release Pearce after 2 fights with teammate Smith. The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+  "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
+  "teams": [
+   "ATL"
+  ],
+  "facts": {
+   "id": "espnnews-50930690",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "released",
+   "starting_qb": null,
+   "confirmed": true,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50931166",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T19:00:34Z",
+  "text": "Broncos, Patriots meet in AFC championship game rematch with playoff positioning still up in the air. \u2014 The Denver Broncos ' visit to the New England Patriots on Sunday was always going to have meaning since it's a rematch of last season\u2019s AFC...",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873157",
+  "teams": [
+   "NE",
+   "DEN"
+  ],
+  "facts": {
+   "id": "espnnews-50931166",
+   "team": "NE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50902429",
+  "source": "ESPN",
+  "author": "Mike Clay",
+  "time": "2026-12-31T18:31:24Z",
+  "text": "Fantasy playbook: Week 17's lineup locks and projected scores for each game. An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50902429/fantasy-playbook-projections-lineup-locks-week-17-shadow",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50902429",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50930926",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T18:29:45Z",
+  "text": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins. \u2014 If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873161",
+  "teams": [
+   "MIA",
+   "BUF"
+  ],
+  "facts": {
+   "id": "espnnews-50930926",
+   "team": "MIA",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50930920",
+  "source": "ESPN",
+  "author": "Mike Clay",
+  "time": "2026-12-31T18:29:17Z",
+  "text": "DraftKings DFS cheat sheet: Best values for Sunday's main slate. Build a winning DFS lineup with our DraftKings NFL Week 17 cheat sheet identifying the best stacks and values",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50930920/draftkings-nfl-dfs-values-week-17",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50930920",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-83894cddc019c",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-31T17:40:36.942Z",
+  "text": "Falcons edge James Pearce Jr. and fellow pass-rusher Za\u2019Darius Smith got into a fight at practice that then spilled into the locker room. After their on-field fight, Pearce Jr. fought Smith for a second time in the locker room and injured Smith. Now Smith\u2019s status for Sunday\u2019s game against the Saints is in question due to his fight with Pearce.",
+  "url": "https://www.espn.com/contributor/adam-schefter/83894cddc019c",
+  "teams": [
+   "NO",
+   "ATL"
+  ],
+  "facts": {
+   "id": "espn-83894cddc019c",
+   "team": "NO",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50930613",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T17:38:33Z",
+  "text": "Jameis Winston is back in charge for New York's playoff push as Giants visit Cowboys. \u2014 Jameis Winston's on-again, off-again time of leading the offense for the New York Giants is back on, and figures to stay that way for the final two...",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873165",
+  "teams": [
+   "DAL",
+   "NYG"
+  ],
+  "facts": {
+   "id": "espnnews-50930613",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espn-79e1dd9e13d8c",
+  "source": "ESPN",
+  "author": "Adam Schefter",
+  "time": "2026-12-31T17:27:46.192Z",
+  "text": "Falcons plan to release former first-round pick James Pearce Jr., per source.",
+  "url": "https://www.espn.com/contributor/adam-schefter/79e1dd9e13d8c",
+  "teams": [
+   "ATL"
+  ],
+  "facts": {
+   "id": "espn-79e1dd9e13d8c",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50930548",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T17:27:36Z",
+  "text": "Jaguars host Commanders with playoff implications and a franchise first at stake. \u2014 The Jacksonville Jaguars have a chance to accomplish something they failed to do in their previous 31 seasons: finish undefeated at...",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873160",
+  "teams": [
+   "JAX",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50930548",
+   "team": "JAX",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50929617",
+  "source": "ESPN",
+  "author": "Marc Raimondi",
+  "time": "2026-12-31T17:21:17Z",
+  "text": "Source: Falcons' Pearce misses practice for violating team policies, out Sunday. Falcons defensive end James Pearce Jr. was held out of practice Wednesday for disciplinary reasons that are unrelated to his pending criminal case in Florida, a league source told ESPN.",
+  "url": "https://www.espn.com/nfl/story/_/id/50929617/source-discipline-falcons-pearce-unrelated-pending-case",
+  "teams": [
+   "ATL"
+  ],
+  "facts": {
+   "id": "espnnews-50929617",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50930535",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T17:18:33Z",
+  "text": "No margin for error as the Browns need a win over the Colts and help to reach playoffs. \u2014 Denzel Ward knows the scenario for the Cleveland Browns if they want to keep their playoff hopes alive.",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873162",
+  "teams": [
+   "CLE",
+   "IND"
+  ],
+  "facts": {
+   "id": "espnnews-50930535",
+   "team": "CLE",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50922447",
+  "source": "ESPN",
+  "author": "Ben Baby",
+  "time": "2026-12-31T17:09:03Z",
+  "text": "Bengals can clinch AFC North, snap 3-year playoff drought. The Bengals are 10.5-point favorites to beat the Ravens and win the division, which is the first goal on their mission.",
+  "url": "https://www.espn.com/nfl/story/_/id/50922447/bengals-afc-north-clinch-ravens",
+  "teams": [
+   "CIN"
+  ],
+  "facts": {
+   "id": "espnnews-50922447",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50930287",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T16:40:33Z",
+  "text": "Pressure on the Chargers as winless home season looms vs the playoff-seeking Chiefs. \u2014 The pressure is on the Los Angeles Chargers in their final home game of the season. Long out of the playoff picture, they'll be trying to avoid an...",
+  "url": "http://www.espn.com/nfl/preview?gameId=401873158",
+  "teams": [
+   "LAC",
+   "KC"
+  ],
+  "facts": {
+   "id": "espnnews-50930287",
+   "team": "LAC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50930123",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T16:21:26Z",
+  "text": "Why David Dennis Jr. wants to see Dak on another team besides Cowboys. Why David Dennis Jr. wants to see Dak on another team besides Cowboys",
+  "url": "https://www.espn.com/video/clip/_/id/50930123/why-david-dennis-jr-wants-see-dak-another-team-besides-cowboys",
+  "teams": [
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50930123",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50929775",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T16:15:28Z",
+  "text": "Why Gerald McCoy believes Chiefs are Bills 'biggest threat'. Why Gerald McCoy believes Chiefs are Bills 'biggest threat'",
+  "url": "https://www.espn.com/video/clip/_/id/50929775/why-gerald-mccoy-believes-chiefs-bills-biggest-threat",
+  "teams": [
+   "KC",
+   "BUF"
+  ],
+  "facts": {
+   "id": "espnnews-50929775",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50929110",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T15:48:21Z",
+  "text": "Get ready for Texans vs. Packers on Monday Night Football. Get ready for Texans vs. Packers on Monday Night Football",
+  "url": "https://www.espn.com/video/clip/_/id/50929110/get-ready-texans-vs-packers-monday-night-football",
+  "teams": [
+   "GB",
+   "HOU"
+  ],
+  "facts": {
+   "id": "espnnews-50929110",
+   "team": "GB",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50445324",
+  "source": "ESPN",
+  "author": "Matt Bowen",
+  "time": "2026-12-31T15:18:39Z",
+  "text": "Best bets and top prop plays for Thursday's Ravens-Bengals game. Odds, analysis and recommended plays to help you bet Thursday night's game between the Ravens and Bengals.",
+  "url": "https://www.espn.com/espn/betting/story/_/id/50445324/nfl-week-16-odds-ravens-bengals-betting-preview-props",
+  "teams": [
+   "BAL",
+   "CIN"
+  ],
+  "facts": {
+   "id": "espnnews-50445324",
+   "team": "BAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50929126",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T14:51:18Z",
+  "text": "Should the Eagles keep Nick Sirianni?. Should the Eagles keep Nick Sirianni?",
+  "url": "https://www.espn.com/video/clip/_/id/50929126/should-eagles-keep-nick-sirianni",
+  "teams": [
+   "PHI"
+  ],
+  "facts": {
+   "id": "espnnews-50929126",
+   "team": "PHI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50929118",
+  "source": "ESPN",
+  "author": "Ben Baby",
+  "time": "2026-12-31T14:41:44Z",
+  "text": "Bengals RG Dalton Risner hospitalized after emergency surgery for knee infection. Bengals right guard Dalton Risner needed emergency surgery ahead of Thursday's game against the Ravens because of a left knee infection.",
+  "url": "https://www.espn.com/nfl/story/_/id/50929118/bengals-rg-dalton-risner-hospitalized-knee-infection",
+  "teams": [
+   "CIN"
+  ],
+  "facts": {
+   "id": "espnnews-50929118",
+   "team": "CIN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50921183",
+  "source": "ESPN",
+  "author": "ESPN Staff",
+  "time": "2026-12-31T14:14:25Z",
+  "text": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026. We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+  "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics",
+  "teams": [
+   "KC",
+   "NE",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50921183",
+   "team": "KC",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50923168",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T14:14:18Z",
+  "text": "The biggest sports moments of 2026. The biggest sports moments of 2026 ",
+  "url": "https://www.espn.com/video/clip/_/id/50923168/the-biggest-sports-moments-2026",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50923168",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50928984",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T14:09:23Z",
+  "text": "Do the Giants need to add a veteran QB to back up Jameis Winston?. Do the Giants need to add a veteran QB to back up Jameis Winston? ",
+  "url": "https://www.espn.com/video/clip/_/id/50928984/do-giants-need-add-veteran-qb-back-jameis-winston",
+  "teams": [
+   "NYG"
+  ],
+  "facts": {
+   "id": "espnnews-50928984",
+   "team": "NYG",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50928261",
+  "source": "ESPN",
+  "author": "Ian Rapoport",
+  "time": "2026-12-31T14:04:59Z",
+  "text": "Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta. The Giants explored a reunion with Daniel Jones earlier this week, and while the veteran quarterback nearly made the move, he opted to remain with the Falcons, sources told NFL Network.",
+  "url": "https://www.espn.com/nfl/story/_/id/50928261/sources-giants-explored-reunion-former-qb-daniel-jones",
+  "teams": [
+   "NYG",
+   "ATL"
+  ],
+  "facts": {
+   "id": "espnnews-50928261",
+   "team": "NYG",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50924602",
+  "source": "ESPN",
+  "author": "Jeff Legwold",
+  "time": "2026-12-31T11:59:48Z",
+  "text": "Broncos lead the NFL in missed tackles: Can they fix the issue before playoffs?. The Broncos have missed a lot of tackles this season, often in bunches. And tightening up there will be key for Denver's defense in the postseason.",
+  "url": "https://www.espn.com/nfl/story/_/id/50924602/denver-broncos-defense-most-missed-tackles-nfl-afc-playoffs",
+  "teams": [
+   "DEN"
+  ],
+  "facts": {
+   "id": "espnnews-50924602",
+   "team": "DEN",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50924328",
+  "source": "ESPN",
+  "author": "Matt Bowen",
+  "time": "2026-12-31T11:25:09Z",
+  "text": "Four players to start and three to sit in fantasy football championships. Matt Bowen looks at the players he's confident starting in fantasy championship games and who he's avoiding.",
+  "url": "https://www.espn.com/fantasy/football/story/_/id/50924328/fantasy-football-playoffs-finals-start-sit-nfl-week-17",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50924328",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50915240",
+  "source": "ESPN",
+  "author": "Bill Barnwell",
+  "time": "2026-12-31T11:20:44Z",
+  "text": "Ranking the 2026 NFL season's top 40 most important moments entering Week 17. As 2026 comes to a close, let's count down the most influential moments of the NFL season through Week 16 -- starting and ending with Thanksgiving games.",
+  "url": "https://www.espn.com/nfl/story/_/id/50915240/ranking-top-2026-season-most-important-moments-barnwell",
+  "teams": [
+   "ATL",
+   "BAL",
+   "BUF",
+   "CAR",
+   "CHI",
+   "CIN",
+   "CLE",
+   "DAL",
+   "DEN",
+   "DET",
+   "GB",
+   "HOU",
+   "IND",
+   "JAX",
+   "KC",
+   "LA",
+   "MIA",
+   "MIN",
+   "NE",
+   "NYG",
+   "PHI",
+   "PIT",
+   "SF",
+   "SEA",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50915240",
+   "team": "ATL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50910943",
+  "source": "ESPN",
+  "author": "Jamison Hensley",
+  "time": "2026-12-31T11:00:13Z",
+  "text": "How Ravens' blown leads defied odds, decimated title mindset. Baltimore was \"expecting something bad to happen\" throughout the season. A look at its historic second-half collapses in six plays.",
+  "url": "https://www.espn.com/nfl/story/_/id/50910943/baltimore-ravens-blown-leads-defied-odds-title-mindset",
+  "teams": [
+   "BAL"
+  ],
+  "facts": {
+   "id": "espnnews-50910943",
+   "team": "BAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50912722",
+  "source": "ESPN",
+  "author": "NFL Nation",
+  "time": "2026-12-31T04:07:14Z",
+  "text": "2027 Pro Bowl rosters for AFC, NFC: Which of the NFL's top players made it?. One team had 10 selections while 7 didn't have any. Here are the picks, including one rookie, and one \"did you know\" nugget for each team.",
+  "url": "https://www.espn.com/nfl/story/_/id/50912722/2027-nfl-pro-bowl-rosters-afc-nfc-top-players",
+  "teams": [
+   "ARI",
+   "ATL",
+   "BAL",
+   "BUF",
+   "CAR",
+   "CHI",
+   "CIN",
+   "CLE",
+   "DAL",
+   "DEN",
+   "DET",
+   "GB",
+   "HOU",
+   "IND",
+   "JAX",
+   "KC",
+   "LV",
+   "LAC",
+   "LA",
+   "MIA",
+   "MIN",
+   "NE",
+   "NO",
+   "NYG",
+   "NYJ",
+   "PHI",
+   "PIT",
+   "SF",
+   "SEA",
+   "TB",
+   "TEN",
+   "WAS"
+  ],
+  "facts": {
+   "id": "espnnews-50912722",
+   "team": "ARI",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50925986",
+  "source": "ESPN",
+  "author": "Michael Dirocco",
+  "time": "2026-12-31T03:43:50Z",
+  "text": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out. Nine of the 49ers' NFL-high 10 Pro Bowl selections were named NFC starters, while seven teams didn't have a player make the rosters, including the Panthers and Patriots.",
+  "url": "https://www.espn.com/nfl/story/_/id/50925986/49ers-lead-nfl-10-pro-bowl-picks-bengals-land-seven",
+  "teams": [
+   "SF",
+   "CIN",
+   "CAR",
+   "CHI"
+  ],
+  "facts": {
+   "id": "espnnews-50925986",
+   "team": "SF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50922319",
+  "source": "ESPN",
+  "author": "Katherine Terrell",
+  "time": "2026-12-31T03:42:50Z",
+  "text": "2027 Pro Bowl contract incentives: Who will cash in?. ESPN examined the contracts of every Pro Bowl player this season to determine the players who will benefit from being named to the initial roster.",
+  "url": "https://www.espn.com/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in",
+  "teams": [],
+  "facts": {
+   "id": "espnnews-50922319",
+   "team": null,
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50926177",
+  "source": "ESPN",
+  "author": "ESPN",
+  "time": "2026-12-31T03:29:31Z",
+  "text": "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'. Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
+  "url": "https://www.espn.com/video/clip/_/id/50926177/dion-dawkins-says-being-selected-sixth-consecutive-pro-bowl-honor",
+  "teams": [
+   "BUF"
+  ],
+  "facts": {
+   "id": "espnnews-50926177",
+   "team": "BUF",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50915524",
+  "source": "ESPN",
+  "author": "Ben Solak and Seth Walder",
+  "time": "2026-12-31T03:17:21Z",
+  "text": "2027 Pro Bowl roster snubs: 16 NFL players who should, could or would be in. Should Dak Prescott be a Pro Bowler? Do Sonny Styles, Khalil Shakir and Chuba Hubbard have cases? We picked all-star snubs after rosters were announced.",
+  "url": "https://www.espn.com/nfl/story/_/id/50915524/2027-nfl-pro-bowl-roster-snubs-misses-prescott-styles-hubbard",
+  "teams": [
+   "DAL",
+   "NYG",
+   "SF",
+   "MIA",
+   "TB",
+   "BUF",
+   "GB",
+   "KC",
+   "PHI",
+   "CAR",
+   "WAS",
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50915524",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50925593",
+  "source": "ESPN",
+  "author": "Todd Archer",
+  "time": "2026-12-31T02:33:11Z",
+  "text": "Dak Prescott ends speculation about future: 'I'm a Cowboy'. Cowboys quarterback Dak Prescott ended any speculation about where he wants to spend his future by telling the Dallas Morning News that he isn't leaving Dallas.",
+  "url": "https://www.espn.com/nfl/story/_/id/50925593/cowboy",
+  "teams": [
+   "DAL"
+  ],
+  "facts": {
+   "id": "espnnews-50925593",
+   "team": "DAL",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50924807",
   "source": "ESPN",
   "author": "Jordan Raanan",
@@ -6113,607 +7006,6 @@
   "facts": {
    "id": "espnnews-50874908",
    "team": "JAX",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50874692",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-24T19:50:33Z",
-  "text": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh. \u2014 The hangover effect in the NFL is real. The Pittsburgh Steelers know they can't afford one when they host newly minted NFC South champion...",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873144",
-  "teams": [
-   "PIT",
-   "CAR"
-  ],
-  "facts": {
-   "id": "espnnews-50874692",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50874565",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-24T19:03:33Z",
-  "text": "Packers-Bears rivalry has a different look for the second meeting of the season. \u2014 Micah Parsons missed Green Bay's first game of the season against Chicago. Same for Caleb Williams and Kyle Monangai of the Bears. Jeffery Simmons was playing for Tennessee the last time the teams faced each other.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873141",
-  "teams": [
-   "CHI",
-   "GB"
-  ],
-  "facts": {
-   "id": "espnnews-50874565",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50874562",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-24T19:01:33Z",
-  "text": "Bengals see Week 16 matchup against Colts as the start of their playoff drive. \u2014 The Cincinnati Bengals certainly understand how critical this week's game at Indianapolis could be.",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873145",
-  "teams": [
-   "IND",
-   "CIN"
-  ],
-  "facts": {
-   "id": "espnnews-50874562",
-   "team": "IND",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50874239",
-  "source": "ESPN",
-  "author": "Mike Clay",
-  "time": "2026-12-24T18:31:21Z",
-  "text": "Who will find the end zone? Top predicted TD scorers for Week 16. Mike Clay reveals his top predicted Week 16 TD scorers, including Derrick Henry, Kenneth Walker III and more.",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50874239/nfl-week-16-touchdown-betting-odds-scoring-predictions",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50874239",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50873723",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-24T18:26:58Z",
-  "text": "Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K. Cowboys wide receiver CeeDee Lamb voiced his frustration about continually being fined by the NFL this season, saying, \"If you don't want me here just say dat.\"",
-  "url": "https://www.espn.com/nfl/story/_/id/50873723/cowboys-ceedee-lamb-upset-fined-well-200k",
-  "teams": [
-   "DAL"
-  ],
-  "facts": {
-   "id": "espnnews-50873723",
-   "team": "DAL",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50874451",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-24T18:22:39Z",
-  "text": "Cousins and the Vikings have a turnover problem that will be tested by the ball-hawking Commanders. \u2014 The 15th-year veteran version of Kirk Cousins the Minnesota Vikings welcomed back in an emergency midseason trade has revived their foundational downfield passing attack with more outward...",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873147",
-  "teams": [
-   "MIN",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50874451",
-   "team": "MIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50871581",
-  "source": "ESPN",
-  "author": "Eric Moody",
-  "time": "2026-12-24T18:03:04Z",
-  "text": "Best bets and top prop plays for Rams-Seahawks on Christmas Day. Odds, analysis and picks to help you bet Rams-Seahawks on Friday night.",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50871581/nfl-week-16-odds-rams-seahawks-christmas-preview-bets",
-  "teams": [
-   "LA",
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50871581",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50857690",
-  "source": "ESPN",
-  "author": "Mike Clay",
-  "time": "2026-12-24T17:52:26Z",
-  "text": "Fantasy playbook: Week 16's lineup locks and projected scores for each game. An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50857690/fantasy-playbook-projections-lineup-locks-week-16-shadow",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50857690",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50874333",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-24T17:48:23Z",
-  "text": "DraftKings DFS cheat sheet: Best values for Sunday's main slate. Build a winning DFS lineup with our DraftKings NFL Week 16 cheat sheet identifying the best stacks and values",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50874333/draftkings-nfl-dfs-values-week-16",
-  "teams": [],
-  "facts": {
-   "id": "espnnews-50874333",
-   "team": null,
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50871444",
-  "source": "ESPN",
-  "author": "Eric Moody",
-  "time": "2026-12-24T17:10:29Z",
-  "text": "Best bets and top prop plays for Bills-Broncos on Christmas Day. Odds, analysis and picks to help you bet Bills-Broncos on Friday afternoon.",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50871444/nfl-week-16-odds-bills-broncos-christmas-preview-bets",
-  "teams": [
-   "BUF",
-   "DEN"
-  ],
-  "facts": {
-   "id": "espnnews-50871444",
-   "team": "BUF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50874204",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-24T17:06:33Z",
-  "text": "A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again. \u2014 Heading into the Christmas Day showdown with Josh Allen and the Buffalo Bills, Denver Broncos quarterback Bo Nix finally looks like he's all the...",
-  "url": "http://www.espn.com/nfl/preview?gameId=401873142",
-  "teams": [
-   "DEN",
-   "BUF"
-  ],
-  "facts": {
-   "id": "espnnews-50874204",
-   "team": "DEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50444161",
-  "source": "ESPN",
-  "author": "Seth Walder",
-  "time": "2026-12-24T16:29:32Z",
-  "text": "Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays. Odds, analysis and recommended plays to help you bet Thursday night's game between the Texans and Eagles.",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50444161/nfl-week-16-odds-texans-eagles-betting-preview-props",
-  "teams": [
-   "HOU",
-   "PHI"
-  ],
-  "facts": {
-   "id": "espnnews-50444161",
-   "team": "HOU",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50871121",
-  "source": "ESPN",
-  "author": "Matt Bowen",
-  "time": "2026-12-24T16:29:30Z",
-  "text": "Best bets and top prop plays for Packers-Bears on Christmas Day. Odds, analysis and picks to help you bet Friday's Packers-Bears tilt.",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50871121/nfl-week-16-odds-packers-bears-christmas-preview-bets",
-  "teams": [
-   "GB",
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50871121",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50873742",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-24T16:24:49Z",
-  "text": "Why Peter Schrager expects Bears to 'throttle' the Packers. Why Peter Schrager expects Bears to 'throttle' the Packers",
-  "url": "https://www.espn.com/video/clip/_/id/50873742/why-peter-schrager-expects-bears-throttle-packers",
-  "teams": [
-   "GB",
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50873742",
-   "team": "GB",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50871491",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-24T16:18:31Z",
-  "text": "Cooper DeJean's 'I scored a touchdown' story: Super Bowl LIX. Cooper DeJean's 'I scored a touchdown' story: Super Bowl LIX",
-  "url": "https://www.espn.com/video/clip/_/id/50871491/super-bowl-lix",
-  "teams": [
-   "PHI"
-  ],
-  "facts": {
-   "id": "espnnews-50871491",
-   "team": "PHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50873889",
-  "source": "ESPN",
-  "author": "Rich Cimini",
-  "time": "2026-12-24T16:02:11Z",
-  "text": "Jerome Barkum, whose TD ended Jets' playoff drought in 1981, dies at 76. Jerome Barkum, who played his entire 12-year career with the Jets and scored one of the most memorable TDs in franchise history, has died at the age of 76.",
-  "url": "https://www.espn.com/nfl/story/_/id/50873889/jerome-barkum-td-ended-jets-playoff-drought-dies",
-  "teams": [
-   "NYJ"
-  ],
-  "facts": {
-   "id": "espnnews-50873889",
-   "team": "NYJ",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50865388",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-24T15:53:50Z",
-  "text": "Who will win the NFC North? Best bets to take the division. Three weeks remain in the NFL regular season. Who will come out on top in the hotly contested NFC North?",
-  "url": "https://www.espn.com/espn/betting/story/_/id/50865388/nfl-bets-nfc-north-playoff-race-bears-lions-vikings",
-  "teams": [
-   "CHI",
-   "DET",
-   "MIN",
-   "GB"
-  ],
-  "facts": {
-   "id": "espnnews-50865388",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50869839",
-  "source": "ESPN",
-  "author": "Jordan Raanan",
-  "time": "2026-12-24T15:06:29Z",
-  "text": "'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker. Onetime New York Giants fullback and special-teamer John Tuggle is the subject of a new movie being released in theaters nationwide on Christmas Day.",
-  "url": "https://www.espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie",
-  "teams": [
-   "NYG"
-  ],
-  "facts": {
-   "id": "espnnews-50869839",
-   "team": "NYG",
-   "player": null,
-   "position": null,
-   "status": "released",
-   "starting_qb": null,
-   "confirmed": true,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50872839",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-24T15:05:40Z",
-  "text": "Why Louis Riddick expects Bills to represent AFC in the Super Bowl. Why Louis Riddick expects Bills to represent AFC in the Super Bowl",
-  "url": "https://www.espn.com/video/clip/_/id/50872839/why-louis-riddick-expects-bills-represent-afc-super-bowl",
-  "teams": [
-   "BUF",
-   "PIT",
-   "DAL"
-  ],
-  "facts": {
-   "id": "espnnews-50872839",
-   "team": "BUF",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50868827",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-24T15:03:16Z",
-  "text": "Tim Hightower final inductee of the Fantasy Football Hall of Fame class of 2026. Tim Hightower went three years between NFL games but made up for lost time with a historic stretch for the fantasy football playoffs in 2015.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50868827/fantasy-football-hall-fame-tim-hightower",
-  "teams": [
-   "NO"
-  ],
-  "facts": {
-   "id": "espnnews-50868827",
-   "team": "NO",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50872930",
-  "source": "ESPN",
-  "author": "ESPN",
-  "time": "2026-12-24T14:30:01Z",
-  "text": "How Shedeur Sanders can secure Browns' QB job moving forward. How Shedeur Sanders can secure Browns' QB job moving forward",
-  "url": "https://www.espn.com/video/clip/_/id/50872930/how-shedeur-sanders-secure-browns-qb-job-moving-forward",
-  "teams": [
-   "CLE"
-  ],
-  "facts": {
-   "id": "espnnews-50872930",
-   "team": "CLE",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50869438",
-  "source": "ESPN",
-  "author": "Courtney Cronin",
-  "time": "2026-12-24T14:10:34Z",
-  "text": "What's happened to the Bears' running game?. What was once the NFL's top rushing attack, led by D'Andre Swift and Kyle Monangai, has fallen into mediocrity.",
-  "url": "https://www.espn.com/nfl/story/_/id/50869438/bears-dandre-swift-kyle-monangai",
-  "teams": [
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50869438",
-   "team": "CHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50868562",
-  "source": "ESPN",
-  "author": "Matt Bowen",
-  "time": "2026-12-24T11:37:57Z",
-  "text": "Don't be afraid to play these four players (and sit another four) in the fantasy playoffs. There is no loyalty in fantasy football. It's about giving yourself the best chance to win this week.",
-  "url": "https://www.espn.com/fantasy/football/story/_/id/50868562/fantasy-football-playoffs-semifinal-start-sit-nfl-week-16",
-  "teams": [
-   "NO"
-  ],
-  "facts": {
-   "id": "espnnews-50868562",
-   "team": "NO",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50849746",
-  "source": "ESPN",
-  "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-  "time": "2026-12-24T11:35:19Z",
-  "text": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds. Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for the 16 games this week -- including three Christmas Day matchups.",
-  "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-  "teams": [
-   "NYG",
-   "DET",
-   "TB",
-   "ATL",
-   "PIT",
-   "NYJ",
-   "CIN",
-   "CLE",
-   "MIA",
-   "IND",
-   "LV",
-   "NE",
-   "ARI",
-   "NO",
-   "CAR",
-   "JAX",
-   "TEN",
-   "DEN",
-   "LA",
-   "MIN",
-   "DAL",
-   "KC",
-   "BAL",
-   "GB",
-   "HOU",
-   "WAS"
-  ],
-  "facts": {
-   "id": "espnnews-50849746",
-   "team": "NYG",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50851069",
-  "source": "ESPN",
-  "author": "DJ Bien-Aime",
-  "time": "2026-12-24T11:00:29Z",
-  "text": "Losses continue to pile up for Texans' inexplicable season. Houston has been eliminated from the playoffs and will have its first losing season under coach DeMeco Ryans.",
-  "url": "https://www.espn.com/nfl/story/_/id/50851069/texans-losing-season-demeco-ryans-cj-stroud",
-  "teams": [
-   "HOU"
-  ],
-  "facts": {
-   "id": "espnnews-50851069",
-   "team": "HOU",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50857703",
-  "source": "ESPN",
-  "author": "Tim McManus",
-  "time": "2026-12-24T11:00:09Z",
-  "text": "What awaits Nick Sirianni after most tumultuous season under his watch?. The coach's fate hangs in the balance as the Eagles sit at 4-10 ahead of Thursday's game against the Texans.",
-  "url": "https://www.espn.com/nfl/story/_/id/50857703/eagles-coach-nick-sirianni-most-tumultuous-season-2026",
-  "teams": [
-   "PHI"
-  ],
-  "facts": {
-   "id": "espnnews-50857703",
-   "team": "PHI",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50870457",
-  "source": "ESPN",
-  "author": "Alanis Thames",
-  "time": "2026-12-24T02:43:16Z",
-  "text": "Shane Day says Chargers 'need to fix' turnover issue. Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
-  "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue",
-  "teams": [
-   "LAC"
-  ],
-  "facts": {
-   "id": "espnnews-50870457",
-   "team": "LAC",
    "player": null,
    "position": null,
    "status": "other",
