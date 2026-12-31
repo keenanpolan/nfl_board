@@ -1,5 +1,47 @@
 [
  {
+  "id": "espnnews-50924807",
+  "source": "ESPN",
+  "author": "Jordan Raanan",
+  "time": "2026-12-31T01:09:02Z",
+  "text": "Giants' John Harbaugh: No tension with Cam Skattebo, who will be used 'a ton'. Cam Skattebo will be the Giants' starting running back Sunday despite comments he made to coach John Harbaugh on the sideline vs. the Lions.",
+  "url": "https://www.espn.com/nfl/story/_/id/50924807/giants-john-harbaugh-says-no-tension-cam-skattebo",
+  "teams": [
+   "NYG"
+  ],
+  "facts": {
+   "id": "espnnews-50924807",
+   "team": "NYG",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
+  "id": "espnnews-50924521",
+  "source": "ESPN",
+  "author": "Eric Woodyard",
+  "time": "2026-12-31T00:53:18Z",
+  "text": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears. Lions RB Jahmyr Gibbs, who said he had a \"little bone bruise\" on his hip, is on track to play in Sunday's NFC North title showdown with the Bears.",
+  "url": "https://www.espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
+  "teams": [
+   "DET"
+  ],
+  "facts": {
+   "id": "espnnews-50924521",
+   "team": "DET",
+   "player": null,
+   "position": null,
+   "status": "other",
+   "starting_qb": null,
+   "confirmed": false,
+   "summary": null
+  }
+ },
+ {
   "id": "espnnews-50923870",
   "source": "ESPN",
   "author": "Tim McManus",
@@ -6672,114 +6714,6 @@
   "facts": {
    "id": "espnnews-50870457",
    "team": "LAC",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50870060",
-  "source": "ESPN",
-  "author": "Brooke Pryor",
-  "time": "2026-12-24T01:11:22Z",
-  "text": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning. Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
-  "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs",
-  "teams": [
-   "PIT"
-  ],
-  "facts": {
-   "id": "espnnews-50870060",
-   "team": "PIT",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50869338",
-  "source": "ESPN",
-  "author": "Sarah Barshop",
-  "time": "2026-12-24T00:49:27Z",
-  "text": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks. Rams wide receiver Davante Adams will not be activated from injured reserve this week, sidelining him for Friday's game against the Seahawks.",
-  "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
-  "teams": [
-   "LA",
-   "SEA"
-  ],
-  "facts": {
-   "id": "espnnews-50869338",
-   "team": "LA",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50869763",
-  "source": "ESPN",
-  "author": "Jeff Legwold",
-  "time": "2026-12-24T00:26:37Z",
-  "text": "Five Broncos hit with illness ahead of Christmas Day game against Bills. As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
-  "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills",
-  "teams": [
-   "DEN",
-   "BUF"
-  ],
-  "facts": {
-   "id": "espnnews-50869763",
-   "team": "DEN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50869068",
-  "source": "ESPN",
-  "author": "Ben Baby",
-  "time": "2026-12-24T00:01:00Z",
-  "text": "Joe Burrow gives Christmas gift to offensive linemen centuries in the making. The Cincinnati Bengals QB had previously given samurai swords and fossils to his protectors.",
-  "url": "https://www.espn.com/nfl/story/_/id/50869068/joe-burrow-crystals-bengals-gift",
-  "teams": [
-   "CIN"
-  ],
-  "facts": {
-   "id": "espnnews-50869068",
-   "team": "CIN",
-   "player": null,
-   "position": null,
-   "status": "other",
-   "starting_qb": null,
-   "confirmed": false,
-   "summary": null
-  }
- },
- {
-  "id": "espnnews-50869470",
-  "source": "ESPN",
-  "author": "Rob Demovsky",
-  "time": "2026-12-23T23:55:07Z",
-  "text": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'. Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
-  "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation",
-  "teams": [
-   "GB",
-   "CHI"
-  ],
-  "facts": {
-   "id": "espnnews-50869470",
-   "team": "GB",
    "player": null,
    "position": null,
    "status": "other",
